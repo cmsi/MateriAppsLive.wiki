@@ -11,12 +11,12 @@
 
   1. $HOME/share/machikaneyama/in をカレントディレクトリにコピー
 
-     `cp -rp $HOME/share/machikaneyama/in`
+         cp -rp $HOME/share/machikaneyama/in
 
   2. out ディレクトリと data ディレクトリを作成
 
-     `mkdir out data`
+         mkdir out data
 
   3. 実行 (例)
 
-     `specx < in/co`
+         specx < in/co
