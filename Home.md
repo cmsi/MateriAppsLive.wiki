@@ -1,4 +1,4 @@
-Welcome to the materiapps wiki!
+Welcome to the MateriApps Live wiki!
 
 * [Known Problems](wiki/known-problems)
 * アプリケーション毎の情報
