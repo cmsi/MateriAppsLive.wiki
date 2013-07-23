@@ -1,3 +1,3 @@
 Welcome to the materiapps wiki!
 
-* [Frequently Asked Questions](FAQ)
+* [Known Problems](wiki/known-problems)
