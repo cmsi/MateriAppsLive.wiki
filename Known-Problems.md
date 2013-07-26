@@ -8,4 +8,4 @@
     1. Boot menu において上下矢印キーで言語・キーボードを選んだ後、TAB を入力
     2. 一番下にブートパラメータが表示されるので、最後に以下を追加した後、ブート
 
-     `acpi=none nomodeset nointremap vga=0x34c`
+            acpi=none nomodeset nointremap vga=0x34c
