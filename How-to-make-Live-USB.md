@@ -10,7 +10,7 @@
 
          Device    Boot      Start         End      Blocks   Id  System 
          /dev/sdb1   *           1        1014     1573712   17  Hidd HPFS/NTFS
-6. /dev/sdb2 を作成 (「n」→「p」→「1015」→リターン)
+6. sdb1 の後に persistent 領域(/dev/sdb2)を作成 (「n」→「p」→「1015」→リターン)
 7. 「w」を押して、パーティションテーブルを書き込み、終了
 8. ext4 ファイルシステムを作成
 
