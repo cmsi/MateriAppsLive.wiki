@@ -1,0 +1,11 @@
+* 起動後にキーボードのレイアウトを日本語に変更する
+
+         setxkbmap -layout jp
+
+* 起動後にキーボードのレイアウトを英語に変更する
+
+         setxkbmap -layout us
+
+* キーボードの CapsLock と Control を入れ替える
+
+         setxkbmap -option ctrl:wapcase
