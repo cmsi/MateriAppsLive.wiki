@@ -1,7 +1,8 @@
-Welcome to the MateriApps Live wiki!
+Welcome to the MateriApps LIVE! wiki!
 
 * [Known Problems](wiki/known-problems)
-* [Tips](wiki/tips)
+* [Tips for using MateriApps LIVE!](wiki/tips)
 * アプリケーション毎の情報
   * [Machikaneyama](wiki/Machikaneyama)
 * [USBの作成方法](wiki/How-to-make-Live-USB)
+* [Debian Live設定情報](wiki/SetUp)
