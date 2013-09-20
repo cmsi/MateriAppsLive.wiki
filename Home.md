@@ -7,4 +7,3 @@ Welcome to the MateriApps LIVE! wiki!
   * [Machikaneyama](wiki/Machikaneyama)
   * [xTAPP](wiki/xTAPP)
 * [USBの作成方法](wiki/How-to-make-Live-USB)
-* [Debian Live設定情報](wiki/SetUp)
