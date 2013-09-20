@@ -12,8 +12,8 @@
 
   3. SSH鍵の生成(パスワードなしでlocalhostにSSHできるように)
 
-        ssh-keygen -t rsa -P '' -f $HOME/.ssh/id_rsa
-        cp -p $HOME/.ssh/id_rsa $HOME/.ssh/authorized_keys
+        ssh-keygen -q -t rsa -P '' -f $HOME/.ssh/id_rsa
+        cp -p $HOME/.ssh/id_rsa.pub $HOME/.ssh/authorized_keys
         echo "Host *" >> $HOME/.ssh/config
         echo "    StrictHostKeyChecking no" >> $HOME/.ssh/config
 
