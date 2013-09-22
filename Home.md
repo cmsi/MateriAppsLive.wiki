@@ -5,6 +5,6 @@ Welcome to the MateriApps LIVE! wiki!
 * アプリケーション毎の情報
   * [GAMESS](wiki/GAMESS)
   * [Machikaneyama](wiki/Machikaneyama)
-  * [xTAPP](wiki/xTAPP)
+  * [xTAPP & Tapioca](wiki/xTAPP-&-Tapioca)
 * [USBの作成方法](wiki/How-to-make-Live-USB)
 * [Debian-Liveの設定情報](wiki/DebianLiveSetup)
