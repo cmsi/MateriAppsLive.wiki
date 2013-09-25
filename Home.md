@@ -9,6 +9,8 @@ Welcome to the MateriApps LIVE! wiki!
       * [xTAPP & Tapioca](wiki/xTAPP-&-Tapioca)
     * [Known Problems](wiki/KnownPoblems)
 * 開発者向け情報
-    * [Debian Liveからのカスタマイズ内容](wiki/DebianLiveCustomization)
+    * [Debian Liveの初期設定](wiki/DebianLiveSetup)
+    * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
+    * [Debian Liveのビルド方法](wiki/DebianLiveBuild)
     * gitのブランチ命名規則は[Successful Git Branching Model](http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html)に従う
     * [リリース手順](wiki/ReleaseProcedure)
