@@ -1,4 +1,4 @@
-# Debian Liveからのカスタマイズ内容
+# Debian Liveのカスタマイズ内容
 
 ### メニュー、デスクトップの設定
 
@@ -6,4 +6,4 @@
 
   auto/configを編集し, ブートパラメータに live-noconfig=debian-installer-launcher を追加 (参考: man 7 live-config)
 
-          lb config noauto --bootappend-live "boot=live live-noconfig=debian-installer-launcher"
+        lb config noauto --bootappend-live "boot=live live-noconfig=debian-installer-launcher"
