@@ -11,4 +11,4 @@ Welcome to the MateriApps LIVE! wiki!
 * 開発者向け情報
     * [Debian-Liveの設定情報](wiki/DebianLiveSetup)
     * gitのブランチ命名規則は[Successful Git Branching Model](http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html)に従う
-    * [リリース手順](wiki/ReleaseProcedure)
+    * [リリース手順](wiki/release-procedure)
