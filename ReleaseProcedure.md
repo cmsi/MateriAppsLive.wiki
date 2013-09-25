@@ -40,7 +40,7 @@
         git push origin 1.0
  
 * MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート
-* MateriAppsのニュース更新
+* MateriAppsのニュース更新、Forum告知
 * Twitterで告知
 
 ## Reference
