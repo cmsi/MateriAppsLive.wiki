@@ -7,6 +7,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [GAMESS](wiki/GAMESS)
       * [Machikaneyama](wiki/Machikaneyama)
       * [xTAPP & Tapioca](wiki/xTAPP-&-Tapioca)
+    * [Mac Bookサポート情報](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
 * 開発者向け情報
     * [Debian Liveの初期設定](wiki/DebianLiveSetup)
