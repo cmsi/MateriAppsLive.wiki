@@ -18,6 +18,11 @@
 
         # apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion
 
+* ドキュメント環境
+
+        # apt-get install texlive-lang-cjk
+
+
 * Debian Liveの設定のひな形
 
         $ git clone http://live.debian.net/git/live-images.git
