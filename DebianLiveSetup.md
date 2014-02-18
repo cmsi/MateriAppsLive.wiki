@@ -20,7 +20,7 @@
 
 * ドキュメント環境
 
-        # apt-get install texlive-lang-cjk
+        # apt-get install texlive-lang-cjk nkf
 
 
 * Debian Liveの設定のひな形
