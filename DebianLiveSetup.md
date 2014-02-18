@@ -14,6 +14,10 @@
 
         # apt-get install qemu wodim
 
+* 開発環境
+
+        # apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion
+
 * Debian Liveの設定のひな形
 
         $ git clone http://live.debian.net/git/live-images.git
