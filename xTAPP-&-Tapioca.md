@@ -6,11 +6,11 @@
 
 ## 実行方法
 
- * xTAPPのプログラム・ユーティリティーは全て、xtappというラッパーを通して起動するようになっている。(他のプログラムと名前がぶつかるのを避けるため)  例)
+ * xTAPPのプログラム・ユーティリティーは全てデフォルトでパスが通っている。
 
-        xtapp inipot …
+        inipot …
 
-・Tapiocaは、コマンドラインからtapiocaと打つか、右下のメニューから起動(MateriApps > tapioca)
+ * Tapiocaは、コマンドラインからtapiocaと入力するか、右下のメニューから起動(MateriApps > tapioca)
 
 ### 実行例1
 
@@ -18,7 +18,6 @@
        cp /usr/share/xtapp/check/* $HOME/xtapp
        cd $HOME/xtapp
        sh si.sh
-       gnuplot -p bandfig.gp
 
 ### 実行例2
 
