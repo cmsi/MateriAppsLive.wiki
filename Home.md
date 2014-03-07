@@ -6,7 +6,7 @@ Welcome to the MateriApps LIVE! wiki!
     * アプリケーション毎の情報
       * [GAMESS](wiki/GAMESS)
       * [Machikaneyama](wiki/Machikaneyama)
-      * [xTAPP & Tapioca](wiki/xTAPP-&-Tapioca)
+      * [xTAPP & Tapioca](wiki/xTAPPTapioca)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
 * 開発者向け情報
