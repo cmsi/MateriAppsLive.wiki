@@ -4,6 +4,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [USBの作成方法](wiki/HowToMakeLiveUSB)
     * [Tips for using MateriApps LIVE!](wiki/tips)
     * アプリケーション毎の情報
+      * [ALPS](wiki/ALPS)
       * [GAMESS](wiki/GAMESS)
       * [Machikaneyama](wiki/Machikaneyama)
       * [xTAPP & Tapioca](wiki/xTAPPTapioca)
