@@ -6,6 +6,11 @@
       For extensive use or production run, please register yourself at the MachKKR official
       web site and use the recent official source code.
 
+## Webページ
+
+* MateriApps: http://ma.cms-initiative.jp/ja/listapps/machikaneyama2002
+* AkaiKKR: http://kkr.phys.sci.osaka-u.ac.jp/jp/
+
 ## サンプルファイル
 
 * /usr/share/machkkr/in
