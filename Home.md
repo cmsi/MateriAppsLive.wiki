@@ -6,7 +6,7 @@ Welcome to the MateriApps LIVE! wiki!
     * アプリケーション毎の情報
       * [ALPS](wiki/ALPS)
       * [GAMESS](wiki/GAMESS)
-      * [Machikaneyama](wiki/Machikaneyama)
+      * [MachKKR](wiki/MachKKR) (旧 AkaiKKR, Machikaneyama2002)
       * [xTAPP & Tapioca](wiki/xTAPPTapioca)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
