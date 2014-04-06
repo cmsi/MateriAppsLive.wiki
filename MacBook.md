@@ -6,6 +6,7 @@ MateriApps LIVE! Release 1.1 (Sep. 2013)
 * MacBook Pro (Retina, 15-inch, Mid 2012)：× (boot中に停止)
 
 MateriApps LIVE! Release 1.2 (Mar. 2014)
+* MacBook Pro (Retina, 13-inch, Late 2013)：× (boot中に停止)
 * MacBook Pro (Retina, 15-inch, Late 2012)：◯ (解像度変更のオプションを追加する必要性あり)
 * MacBook Pro (Retina, 15-inch, Mid 2012)：× (boot中に停止)
 * MacBook Air (13-inch, mid 2013)：◯
