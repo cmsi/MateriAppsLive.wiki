@@ -1,9 +1,9 @@
-# MachKKR (旧 AkaiKKR, Machikaneyama2002)
+# AkaiKKR (Machikaneyama2002)
 
 ## ライセンス
 
-      This MachKKR binary package is built and distributed for trial use on MateriApps LIVE!
-      For extensive use or production run, please register yourself at the MachKKR official
+      This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE!
+      For extensive use or production run, please register yourself at the AkaiKKR official
       web site and use the recent official source code.
 
 ## Webページ
