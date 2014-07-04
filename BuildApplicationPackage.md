@@ -10,6 +10,12 @@ sudo aptitude full-upgrade
 sudo aptitude install cdbs debhelper
 sudo aptitude install build-essential cmake-curses-gui libhdf5-serial-dev libboost-all-dev libfftw3-dev python-h5py python-numpy python-matplotlib python-scipy gfortran openmpi-bin libsqlite3-dev liblapack-dev
 
+## AkaiKKR (20140704-1)
+
+  cd development/MateriAppsLive
+  git checkout akaikkr
+  cd $HOME
+  
 ## ALPS (20140623-r7482)
 
 1. source file package を作成し、$HOMEに配置・展開 (alps-20140623-r7482.tar.gz等)
