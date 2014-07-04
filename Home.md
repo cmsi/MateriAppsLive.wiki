@@ -4,9 +4,9 @@ Welcome to the MateriApps LIVE! wiki!
     * [USBの作成方法](wiki/HowToMakeLiveUSB)
     * [Tips for using MateriApps LIVE!](wiki/tips)
     * アプリケーション毎の情報
+      * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
       * [GAMESS](wiki/GAMESS)
-      * [MachKKR](wiki/MachKKR) (旧 AkaiKKR, Machikaneyama2002)
       * [xTAPP & Tapioca](wiki/xTAPPTapioca)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
