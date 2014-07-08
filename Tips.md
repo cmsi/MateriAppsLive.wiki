@@ -10,7 +10,7 @@
 
          setxkbmap -option ctrl:swapcaps
 
-* アカウント情報
+* アカウント情報 (スクリーンセーバーから復帰するには以下のパスワードを入力する)
 
          username: user
          password: live
