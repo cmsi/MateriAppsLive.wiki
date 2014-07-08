@@ -7,12 +7,10 @@
 初めての方へ
 「1. MateriApps LIVE!の起動方法」に従い起動してください。操作を誤るとご使用中のOSが上書きされる場合があります。
 
----
-
 ## 1. MateriApps LIVE!の起動方法
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます。
-![boot](GettingStarted-boot.png)
+![boot](GettingStarted-boot1.png)
 
 2. ブートデバイスメニューを開きます。
     * ブートデバイスメニューを開く方法は、各PCの環境に依存します。多くのPCでは、BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので、そのキーを押すことで開くことができます。
@@ -21,11 +19,17 @@
 4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=ja KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
 
     (注) メニュー一覧のInstall, Graphical Installは、選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされてしまいます。
+![boot](GettingStarted-boot2.png)
+
 5. 数分後にLinuxが起動し、ディスプレイに画面（右下図）が表示されます。
+![boot](GettingStarted-boot3.png)
+
 6. 画面左下のボタン（下図の□で囲まれたボタン）を選択し、「System Tools」-「xTerm」を選択します。
+![boot](GettingStarted-boot4.png)
+
 7. 各アプリを使用するためのターミナルが起動します。
- 
----
+![boot](GettingStarted-boot5.png)
+
 ## 2. インストールされているソフト
 
 MateriApps LIVE! では下記のソフトがインストールされています。
@@ -44,7 +48,6 @@ MateriApps LIVE! では下記のソフトがインストールされています
 * 追加予定アプリケーション（CMSIの公開アプリ）
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
----
 ## 3. アプリケーション毎の情報 
 
 各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、AkaiKKR, xTAPP&Tapiocaに関して記載します。
@@ -93,6 +96,7 @@ sh quartz.sh
 
     6. TAPIOCAの起動  
 TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
+![boot](GettingStarted-tapioca.png)
  
     7. 補足  
 xTAPPのプログラム・ユーティリティーは全てデフォルトでパスが通っています。
