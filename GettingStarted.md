@@ -15,16 +15,19 @@
 2. ブートデバイスメニューを開きます。
     * ブートデバイスメニューを開く方法は、各PCの環境に依存します。多くのPCでは、BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので、そのキーを押すことで開くことができます。
     * Mac OS Xでは、[Option (alt)]キーを押し続けることで開きます。
+    * Mac OS Xでは画像の乱れ及び、ブートが出来ないバージョンが確認されています。詳細は、[https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems)、[https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)
+をご覧ください。また、上記バージョン以外で起動・未起動の確認をされた場合は、[MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をご提供いただければ幸いです。
+
 3. ブートデバイスの一覧からUSBメモリを選択し起動します。
 4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=ja KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
 
-    (注) メニュー一覧のInstall, Graphical Installは、選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされてしまいます。
+    * __メニュー一覧のInstall, Graphical installは、選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされます。__
 ![boot](GettingStarted-boot2.png)
 
 5. 数分後にLinuxが起動し、ディスプレイに画面（右下図）が表示されます。
 ![boot](GettingStarted-boot3.png)
 
-6. 画面左下のボタン（下図の□で囲まれたボタン）を選択し、「System Tools」-「xTerm」を選択します。
+6. 画面左下のボタンを選択し、「System Tools」-「LXTerm」を選択します。
 ![boot](GettingStarted-boot4.png)
 
 7. 各アプリを使用するためのターミナルが起動します。
@@ -38,7 +41,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 * アプリケーション（太字のものがCMSIの公開アプリ）
     * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __xTAPP__
 * アプリケーション (セットアップツールのみ)
-    * GAMESS
+    * __GAMESS__
 * 可視化ツール
     * gnuplot, OpenDX, Paraview, Pymol, Tapioca
 * エディタ
