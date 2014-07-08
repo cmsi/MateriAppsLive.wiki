@@ -8,7 +8,7 @@
 
 * キーボードの CapsLock と Control を入れ替える
 
-         setxkbmap -option ctrl:wapcase
+         setxkbmap -option ctrl:swapcaps
 
 * アカウント情報
 
