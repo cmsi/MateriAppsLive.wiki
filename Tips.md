@@ -9,3 +9,8 @@
 * キーボードの CapsLock と Control を入れ替える
 
          setxkbmap -option ctrl:wapcase
+
+* アカウント情報
+
+         username: user
+         password: live
