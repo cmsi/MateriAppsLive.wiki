@@ -1,6 +1,7 @@
 Welcome to the MateriApps LIVE! wiki!
 
 * ユーザ向け情報
+    * [Getting Started](wiki/GettingStarted)
     * [USBの作成方法](wiki/HowToMakeLiveUSB)
     * [Tips for using MateriApps LIVE!](wiki/tips)
     * アプリケーション毎の情報
