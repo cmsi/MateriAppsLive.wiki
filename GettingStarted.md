@@ -9,7 +9,7 @@
 
 ---
 
-## MateriApps LIVE!の起動方法
+## 1. MateriApps LIVE!の起動方法
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます。
 2. ブートデバイスメニューを開きます。
@@ -24,7 +24,7 @@
 7. 各アプリを使用するためのターミナルが起動します。
  
 ---
-## インストールされているソフト
+## 2. インストールされているソフト
 
 MateriApps LIVE! では下記のソフトがインストールされています。
 
@@ -43,11 +43,11 @@ MateriApps LIVE! では下記のソフトがインストールされています
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
 ---
-## アプリケーション毎の情報 
+## 3. アプリケーション毎の情報 
 
 各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、AkaiKKR, xTAPP&Tapiocaに関して記載します。
 
-### AkaiKKR (旧Machikaneyama2002)
+### (1) AkaiKKR (旧Machikaneyama2002)
 
 1. セットアップ方法
     MachKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
@@ -64,7 +64,7 @@ specx < in/co
 
     その他、詳細なチュートリアルに関しては、随時アップロードする予定です。
 
-### xTAPP & TAPIOCA
+### (2) xTAPP & TAPIOCA
 
 1. セットアップ方法
     xTAPP、TAPIOCAに関しては、既にセットアップされているため特に作業は必要ありません。
