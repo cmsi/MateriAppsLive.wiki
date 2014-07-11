@@ -33,6 +33,8 @@
 7. 各アプリを使用するためのターミナルが起動します。
 ![boot](GettingStarted-boot5.png)
 
+8. MateriApps LIVE!の終了は、画面左下のボタンを選択し、「Logout」-「Shutdown」を選択します。
+
 ## 2. インストールされているソフト
 
 MateriApps LIVE! では下記のソフトがインストールされています。
