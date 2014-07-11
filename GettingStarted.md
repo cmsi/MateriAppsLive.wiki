@@ -19,8 +19,8 @@
 をご覧ください。また、上記バージョン以外で起動・未起動の確認をされた場合は、[MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をご提供いただければ幸いです。
 
 3. ブートデバイスの一覧からUSBメモリを選択し起動します。
-4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=ja KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
 
+4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=ja KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
     * __メニュー一覧のInstall, Graphical installは、選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされます。__
 ![boot](GettingStarted-boot2.png)
 
