@@ -17,3 +17,8 @@
          3. VirtualBoxを起動
          4. VirutalBoxマネージャーで「新規」をクリック。名前「Debian Live」、タイプ「Linux」、バージョン「Debian (64bit)」、メモリ容量1G程度、「仮想ハードディスクを追加しない」を選択し、「作成」。警告は無視する
          5. VirtualBoxマネージャーで「Debian Live」を選択し「起動」。仮想光学ドライブとしてUSBイメージを選択して起動する
+
+ * ParaView が起動できない
+    * 起動時に LANG=ja を選択した場合、エラーで ParaView が起動しない。ターミナルから以下のように起動すれば正常に立ち上がる
+
+            LANG=C paraview
