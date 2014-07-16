@@ -12,9 +12,9 @@ sudo aptitude install build-essential cmake-curses-gui libhdf5-serial-dev libboo
 
 ## AkaiKKR (20140704-1)
 
-  cd development/MateriAppsLive
-  git checkout akaikkr
-  cd $HOME
+    cd development/MateriAppsLive
+    git checkout akaikkr
+    cd $HOME
   
 ## ALPS (20140623-r7482)
 
