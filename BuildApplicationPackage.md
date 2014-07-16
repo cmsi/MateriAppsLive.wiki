@@ -12,9 +12,14 @@
 
 ## AkaiKKR (20140704-1)
 
-    cd development/MateriAppsLive
+    cd $HOME/development/MateriAppsLive
     git checkout akaikkr
-    cd $HOME
+    cp $HOME/debian-sources/akaikkr_20130914.orig.tar.gz .
+    tar zxvf ../akaikkr_20130914.orig.tar.gz
+    mv akaikkr_20130914.orig/* akaikkr
+    cd akaikkr
+    quilt push
+    dpkg-buildpackage
   
 ## ALPS (20140623-r7482)
 
