@@ -12,7 +12,7 @@
 ## 1. MateriApps LIVE!の起動方法
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます。
-![boot](GettingStarted-boot1.png)
+![boot](GettingStarted-boot1.jpg)
 
 2. ブートデバイスメニューを開きます。
     * ブートデバイスメニューを開く方法は、各PCの環境に依存します。多くのPCでは、BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので、そのキーを押すことで開くことができます。
@@ -23,17 +23,18 @@
 3. ブートデバイスの一覧からUSBメモリを選択し起動します。
 
 4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=en KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
-    * __メニュー一覧のInstall, Graphical installは、選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされます。__
-![boot](GettingStarted-boot2.png)
+    * __メニュー一覧のInstall, Graphical installは、決して選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされてしまいます。__
+
+   ![boot](GettingStarted-boot2.jpg)
 
 5. 数分後にLinuxが起動し、ディスプレイに画面（右下図）が表示されます。
-![boot](GettingStarted-boot3.png)
+![boot](GettingStarted-boot3.jpg)
 
 6. 画面左下のボタンを選択し、「System Tools」-「LXTerm」を選択します。
-![boot](GettingStarted-boot4.png)
+![boot](GettingStarted-boot4.jpg)
 
 7. 各アプリを使用するためのターミナルが起動します。
-![boot](GettingStarted-boot5.png)
+![boot](GettingStarted-boot5.jpg)
 
 8. MateriApps LIVE!の終了は、画面左下のボタンを選択し、「Logout」-「Shutdown」を選択します。
 
@@ -103,7 +104,7 @@ sh quartz.sh
 
     6. TAPIOCAの起動  
 TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
-![boot](GettingStarted-tapioca.png)
+![boot](GettingStarted-tapioca.jpg)
  
     7. 補足  
 xTAPPのプログラム・ユーティリティーは全てデフォルトでパスが通っています。
