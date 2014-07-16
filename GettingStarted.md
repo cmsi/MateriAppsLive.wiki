@@ -63,13 +63,13 @@ MateriApps LIVE! では下記のソフトがインストールされています
 ### (1) AkaiKKR (旧Machikaneyama2002)
 
 1. セットアップ方法
-    MachKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
+    AkaiKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
 
-    This MachKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the MachKKR official web site and use the recent official source code.
+    This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
 
 2. 実行方法
     1. /usr/share/akaikkr/in をカレントディレクトリにコピーします。  
-cp -rp /usr/share/machkkr/in ./
+cp -rp /usr/share/akaikkr/in ./
     2. out ディレクトリと data ディレクトリを作成します。  
 mkdir out data
     3. 実行コマンドを打ちます。(例)  
