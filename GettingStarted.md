@@ -2,17 +2,18 @@
 
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted に公開されています。
 
-1. MateriApps LIVE!の起動方法　
-2. インストールされているソフト
-3. MateriApps LIVE!上でのアプリの使用方法
+1. [MateriApps LIVE!の起動方法](#boot)
+2. [インストールされているソフト](#software)
+3. [MateriApps LIVE!上でのアプリの使用方法](#usage)
 
 初めての方へ
 「1. MateriApps LIVE!の起動方法」に従い起動してください。__操作を誤るとご使用中のOSが上書きされる場合がありますので十分に注意してください。__ 
 
-## 1. MateriApps LIVE!の起動方法
+## [1. MateriApps LIVE!の起動方法](id:boot)
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます。
-![boot](GettingStarted-boot1.jpg)
+
+   ![boot](GettingStarted-boot1.jpg)
 
 2. ブートデバイスメニューを開きます。
     * ブートデバイスメニューを開く方法は、各PCの環境に依存します。多くのPCでは、BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので、そのキーを押すことで開くことができます。
@@ -23,22 +24,22 @@
 3. ブートデバイスの一覧からUSBメモリを選択し起動します。
 
 4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=en KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
-    * __メニュー一覧のInstall, Graphical installは、決して選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされてしまいます。__
+   * __メニュー一覧のInstall, Graphical installは、決して選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされてしまいます。__
 
    ![boot](GettingStarted-boot2.jpg)
 
-5. 数分後にLinuxが起動し、ディスプレイに画面（右下図）が表示されます。
-![boot](GettingStarted-boot3.jpg)
-
+5. 一分程度でDebian/GNU Linuxが起動し、デスクトップ画面があらわれます。
 6. 画面左下のボタンを選択し、「System Tools」-「LXTerm」を選択します。
-![boot](GettingStarted-boot4.jpg)
+
+   ![boot](GettingStarted-boot4.jpg)
 
 7. 各アプリを使用するためのターミナルが起動します。
-![boot](GettingStarted-boot5.jpg)
+
+   ![boot](GettingStarted-boot5.jpg)
 
 8. MateriApps LIVE!の終了は、画面左下のボタンを選択し、「Logout」-「Shutdown」を選択します。
 
-## 2. インストールされているソフト
+## [2. インストールされているソフト](id:software)
 
 MateriApps LIVE! では下記のソフトがインストールされています。
 
@@ -56,60 +57,81 @@ MateriApps LIVE! では下記のソフトがインストールされています
 * 追加予定アプリケーション（CMSIの公開アプリ）
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
-## 3. アプリケーション毎の情報 
+## [3. アプリケーション毎の情報](id:usage)
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、AkaiKKR, xTAPP&Tapiocaに関して記載します。
+各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[xTAPP & TAPIOCA](#xtapp)について説明します。
 
-### (1) AkaiKKR (旧Machikaneyama2002)
+### [AkaiKKR (旧Machikaneyama2002)](id:akaikkr)
 
-1. セットアップ方法
+1. セットアップ方法  
     AkaiKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
 
-    This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
+       This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
 
 2. 実行方法
     1. /usr/share/akaikkr/in をカレントディレクトリにコピーします。  
-cp -rp /usr/share/akaikkr/in ./
+
+           cp -rp /usr/share/akaikkr/in ./
     2. out ディレクトリと data ディレクトリを作成します。  
-mkdir out data
+
+           mkdir out data
     3. 実行コマンドを打ちます。(例)  
-specx < in/co
+
+           specx < in/co
 
     その他、詳細なチュートリアルに関しては、随時アップロードする予定です。
 
-### (2) xTAPP & TAPIOCA
+### [ALPS](id:alps)
 
-1. セットアップ方法
+1. セットアップ方法  
+    ALPSに関しては、既にセットアップされているため特に作業は必要ありません。
+2. チュートリアル  
+    /usr/share/alps/tutorials にサンプルファイルが格納されています。
+3. 実行例
+    1. チュートリアルコピーします。
+    
+           cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
+    2. Pythonスクリプトを順番に実行
+
+           cd $HOME/mc-02-susceptibilities
+           python tutorial2a.py
+           python tutorial2b.py
+           python tutorial2c.py
+           python tutorial2d.py
+           python tutorial2full.py
+       Pythonスクリプトを実行する毎に結果がプロットされます。プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると、Pythonスクリプトが終了します。最後のスクリプトを実行すると、それまでの計算結果がまとめてプロットされます。
+
+       ![boot](GettingStarted-alps.jpg)
+
+
+### [xTAPP & TAPIOCA](id:xtapp)
+
+1. セットアップ方法  
     xTAPP、TAPIOCAに関しては、既にセットアップされているため特に作業は必要ありません。
 2. ディレクトリ構造
     下記のディレクトリにそれぞれサンプルが格納されています。
     * xTAPPのサンプル: /usr/share/xtapp/sample
     * 擬ポテンシャル: /usr/share/xtapp/pseudo-potential
     * Tapioca のサンプル: /usr/share/tapioca/sample
-3. 環境設定
-    1. $HOME/xtapp にxTAPP用のディレクトリを作成します。  
-mkdir $HOME/xtapp
-    2. $HOME/xtapp に予め用意されているサンプル用のシェルスクリプトをコピーします。  
-cp /usr/share/xtapp/check/* $HOME/xtapp
-    3. $HOME/xtappに移動します。  
-cd $HOME/xtapp
+3. 実行例
+    1. サンプル実行用ののディレクトリを作成します。
+    
+           mkdir $HOME/xtapp
+    2. $HOME/xtapp にあらかじめ用意されているサンプル用のシェルスクリプトをコピーします。
 
-    4. 実行例1　シリコンの計算  
-si.shを読み込むことで、シリコンの計算を行うことができます。  
-sh si.sh
+           cp /usr/share/xtapp/check/* $HOME/xtapp
+    3. $HOME/xtappに移動します。
 
-    5. 実行例2　αクオーツの計算  
-quartz.shを読み込むことで、αクオーツの計算を行うことができます。  
-sh quartz.sh
+           cd $HOME/xtapp
+    4. 実行例1: シリコンの計算
+        si.shを読み込むことで、シリコンの計算を行うことができます。
 
+           sh si.sh
+    5. 実行例2: αクオーツの計算  
+        quartz.shを読み込むことで、αクオーツの計算を行うことができます。
+
+           sh quartz.sh
     6. TAPIOCAの起動  
-TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
-![boot](GettingStarted-tapioca.jpg)
- 
-    7. 補足  
-xTAPPのプログラム・ユーティリティーは全てデフォルトでパスが通っています。
-inipot …
+         TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
 
-4. 実装上の注意点
-    * gfortranでは、環境変数による実ファイルとUNITの割り当ては自動的には行われません。しかし、MateriApps LIVE!版のxTAPPでは、giounitライブラリ([https://github.com/wistaria/giounit](https://github.com/wistaria/giounit)を利用して、Intelコンパイラなどの場合と同様に使えるようになっています。
-    * gfortranでは、ネームリストの右辺値が文字列の場合、二重引用符で囲まないとエラーになります。xTAPPのマニュアル・チュートリアルの中には、入力ファイルが二重引用符なしで書かれているものが残っており、注意が必要です。
+         ![boot](GettingStarted-tapioca.jpg)
