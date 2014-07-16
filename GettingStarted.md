@@ -69,36 +69,35 @@ MateriApps LIVE! では下記のソフトがインストールされています
        This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
 
 2. 実行方法
-    1. /usr/share/akaikkr/in をカレントディレクトリにコピーします。  
+    1. /usr/share/akaikkr/in をコピーします。  
 
-           cp -rp /usr/share/akaikkr/in ./
+            cp -rp /usr/share/akaikkr/in .
     2. out ディレクトリと data ディレクトリを作成します。  
 
-           mkdir out data
-    3. 実行コマンドを打ちます。(例)  
+            mkdir out data
+    3. AkaiKKRを実行します。(Coの例)  
 
-           specx < in/co
+            specx < in/co
 
     その他、詳細なチュートリアルに関しては、随時アップロードする予定です。
 
 ### [ALPS](id:alps)
 
-1. セットアップ方法  
-    ALPSに関しては、既にセットアップされているため特に作業は必要ありません。
-2. チュートリアル  
+1. チュートリアル  
     /usr/share/alps/tutorials にサンプルファイルが格納されています。
-3. 実行例
-    1. チュートリアルコピーします。
+2. 実行方法
+    1. チュートリアルをコピーします。
     
-           cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
+            cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
     2. Pythonスクリプトを順番に実行
 
-           cd $HOME/mc-02-susceptibilities
-           python tutorial2a.py
-           python tutorial2b.py
-           python tutorial2c.py
-           python tutorial2d.py
-           python tutorial2full.py
+            cd $HOME/mc-02-susceptibilities
+            python tutorial2a.py
+            python tutorial2b.py
+            python tutorial2c.py
+            python tutorial2d.py
+            python tutorial2full.py
+
        Pythonスクリプトを実行する毎に結果がプロットされます。プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると、Pythonスクリプトが終了します。最後のスクリプトを実行すると、それまでの計算結果がまとめてプロットされます。
 
        ![boot](GettingStarted-alps.jpg)
@@ -106,31 +105,27 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 ### [xTAPP & TAPIOCA](id:xtapp)
 
-1. セットアップ方法  
-    xTAPP、TAPIOCAに関しては、既にセットアップされているため特に作業は必要ありません。
-2. ディレクトリ構造
+1. サンプルファイル
     下記のディレクトリにそれぞれサンプルが格納されています。
     * xTAPPのサンプル: /usr/share/xtapp/sample
     * 擬ポテンシャル: /usr/share/xtapp/pseudo-potential
-    * Tapioca のサンプル: /usr/share/tapioca/sample
-3. 実行例
-    1. サンプル実行用ののディレクトリを作成します。
+    * TAPIOCAのサンプル: /usr/share/tapioca/sample
+3. 実行方法
+    1. サンプル実行用のディレクトリを作成します。
     
-           mkdir $HOME/xtapp
-    2. $HOME/xtapp にあらかじめ用意されているサンプル用のシェルスクリプトをコピーします。
+            mkdir $HOME/xtapp
+    2. サンプル用のシェルスクリプトをコピーします。
 
-           cp /usr/share/xtapp/check/* $HOME/xtapp
-    3. $HOME/xtappに移動します。
+            cp /usr/share/xtapp/check/* $HOME/xtapp
+            cd $HOME/xtapp
+    3. 実行例1: シリコンの計算
+        si.shを実行し、シリコンの計算を行います。
 
-           cd $HOME/xtapp
-    4. 実行例1: シリコンの計算
-        si.shを読み込むことで、シリコンの計算を行うことができます。
-
-           sh si.sh
+            sh si.sh
     5. 実行例2: αクオーツの計算  
-        quartz.shを読み込むことで、αクオーツの計算を行うことができます。
+        quartz.shを実行し、αクオーツの計算を行います。
 
-           sh quartz.sh
+            sh quartz.sh
     6. TAPIOCAの起動  
          TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
 
