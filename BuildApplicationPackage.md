@@ -7,7 +7,7 @@
 
 ## 必要パッケージのインストール
 
-    sudo aptitude install cdbs debhelper
+    sudo aptitude install cdbs debhelper devscripts
     sudo aptitude install build-essential cmake-curses-gui libhdf5-serial-dev libboost-all-dev libfftw3-dev python-h5py python-numpy python-matplotlib python-scipy gfortran openmpi-bin libsqlite3-dev liblapack-dev
 
 ## AkaiKKR (20140704-1)
