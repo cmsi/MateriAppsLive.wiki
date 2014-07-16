@@ -17,9 +17,9 @@
 
 ## MachKKR の実行方法
 
-  1. /usr/share/machkkr/in をカレントディレクトリにコピー
+  1. /usr/share/akaikkr/in をカレントディレクトリにコピー
 
-         cp -rp /usr/share/machkkr/in
+         cp -rp /usr/share/akaikkr/in
 
   2. out ディレクトリと data ディレクトリを作成
 
