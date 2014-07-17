@@ -22,6 +22,10 @@
 
         # apt-get install texlive-lang-cjk nkf
 
+* markdown関連
+
+        # apt-get install ruby1.9.1-dev
+        # gem install github-markdown
 
 * Debian Liveの設定のひな形
 
