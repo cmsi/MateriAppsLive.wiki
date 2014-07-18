@@ -9,7 +9,7 @@
 初めての方へ
 「1. MateriApps LIVE!の起動方法」に従い起動してください。__操作を誤るとご使用中のOSが上書きされる場合がありますので十分に注意してください。__ 
 
-## [1. MateriApps LIVE!の起動方法](id:boot)
+## <a name="boot"></a>1. MateriApps LIVE!の起動方法
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます。
 
@@ -39,7 +39,7 @@
 
 8. MateriApps LIVE!の終了は、画面左下のボタンを選択し、「Logout」-「Shutdown」を選択します。
 
-## [2. インストールされているソフト](id:software)
+## <a name="software"></a>2. インストールされているソフト
 
 MateriApps LIVE! では下記のソフトがインストールされています。
 
@@ -57,11 +57,11 @@ MateriApps LIVE! では下記のソフトがインストールされています
 * 追加予定アプリケーション（CMSIの公開アプリ）
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
-## [3. アプリケーション毎の情報](id:usage)
+## <a name="usage"></a>3. アプリケーション毎の情報
 
 各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[xTAPP & TAPIOCA](#xtapp)について説明します。
 
-### [AkaiKKR (旧Machikaneyama2002)](id:akaikkr)
+### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
 1. セットアップ方法  
     AkaiKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
@@ -81,7 +81,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
     その他、詳細なチュートリアルに関しては、随時アップロードする予定です。
 
-### [ALPS](id:alps)
+### <a name="alps"></a>ALPS
 
 1. チュートリアル  
     /usr/share/alps/tutorials にサンプルファイルが格納されています。
@@ -103,7 +103,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
        ![boot](GettingStarted-alps.jpg)
 
 
-### [xTAPP & TAPIOCA](id:xtapp)
+### <a name="xtapp"></a>xTAPP & TAPIOCA
 
 1. サンプルファイル
     下記のディレクトリにそれぞれサンプルが格納されています。
