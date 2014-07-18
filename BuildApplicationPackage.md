@@ -1,42 +1,71 @@
 # 各アプリケーションパッケージのビルド方法
 
+[AkaiKKR](#akaikkr), [ALPS](#alps), [feram](#feram)
+
 ## 下準備
 
-    sudo aptitude update
-    sudo aptitude full-upgrade
+```sh
+sudo aptitude update
+sudo aptitude full-upgrade
+```
 
 ## 必要パッケージのインストール
 
-    sudo aptitude install cdbs debhelper devscripts
-    sudo aptitude install build-essential cmake-curses-gui libhdf5-serial-dev libboost-all-dev libfftw3-dev python-h5py python-numpy python-matplotlib python-scipy gfortran openmpi-bin libsqlite3-dev liblapack-dev
+```sh
+sudo aptitude install cdbs debhelper devscripts
+sudo aptitude install build-essential cmake-curses-gui libhdf5-serial-dev libboost-all-dev libfftw3-dev python-h5py python-numpy python-matplotlib python-scipy gfortran openmpi-bin libsqlite3-dev liblapack-dev
+```
 
-## AkaiKKR (20140704-1)
+## [AkaiKKR](id:akaikkr) (20140704-1)
 
-    cd $HOME/development/MateriAppsLive
-    git checkout akaikkr
-    cp $HOME/debian-sources/akaikkr_20130914.orig.tar.gz .
-    tar zxvf ../akaikkr_20130914.orig.tar.gz
-    mv akaikkr_20130914.orig/* akaikkr
-    cd akaikkr
-    quilt push
-    dpkg-buildpackage
-    cd ..
-    reprepro --ask-passphrase -Vb $HOME/apt includedeb wheezy akaikkr_20130914-1_amd64.deb
-  
-## ALPS (20140623-r7482)
+```sh
+cd $HOME/development/MateriAppsLive
+git checkout akaikkr
+cp $HOME/debian-sources/akaikkr_20130914.orig.tar.gz .
+tar zxf ../akaikkr_20130914.orig.tar.gz
+mv akaikkr_20130914.orig/* akaikkr
+cd akaikkr
+quilt push
+dpkg-buildpackage
+cd ..
+reprepro --ask-passphrase -Vb $HOME/apt includedeb wheezy akaikkr_20130914-1_amd64.deb
+```
+ 
+## [ALPS](id:alps) (20140623-r7482)
 
 1. source file package を作成し、$HOMEに配置・展開 (alps-20140623-r7482.tar.gz等)
 
-        cd $HOME
-        tar zxvf alps-20140623-r7482.tar.gz
-        cp alps-20140623-r7482.tar.gz alps_20140623~r7482.orig.tar.gz
+    ```sh
+cd $HOME
+tar zxf alps-20140623-r7482.tar.gz
+cp alps-20140623-r7482.tar.gz alps_20140623~r7482.orig.tar.gz
+```
 2. repository の config/debian/sid/changelog を修正 ($HOME/development/alps/config/debian/sid/changelog)
 3. config/debian/sid を source file package の下の debian にコピー
 
-        cd alps-20140623-r7482
-        cp -rp $HOME/development/alps/config/debian/sid debian
+    ```sh
+cd alps-20140623-r7482
+cp -rp $HOME/development/alps/config/debian/sid debian
+```
 4. ビルド
 
-        dpkg-buildpackage -j4
-        cd ..
-        reprepro --ask-passphrase -Vb $HOME/apt include wheezy alps_20140623~r7482-1.dsc
+    ```sh
+dpkg-buildpackage -j4
+cd ..
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy alps_20140623~r7482-1.dsc
+```
+
+## [feram](id:feram) (0.22.04へのアップデート)
+
+```sh
+cd development/MateriAppsLive
+git checkout feram
+wget -O - http://sourceforge.net/projects/loto/files/feram/feram-0.22.04/feram-0.22.04.tar.xz/download | xzcat | gzip -c > feram_0.22.04.orig.tar.gz
+tar zxf feram_0.22.04.orig.tar.gz
+mv feram-0.22.04/* feram
+cd feram
+dch -v 0.22.04-1 # debian/changelog を適宜修正
+dpkg-buildpackage # make check に一時間以上かかる
+cd ..
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy feram_0.22.04-1.dsc
+```
