@@ -1,4 +1,4 @@
-# MateriApps LIVE! はじめの一歩
+# MateriApps LIVE! / はじめの一歩
 
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています。
 
