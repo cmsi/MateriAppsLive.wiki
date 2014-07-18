@@ -2,9 +2,7 @@
 
 ## ライセンス
 
-      This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE!
-      For extensive use or production run, please register yourself at the AkaiKKR official
-      web site and use the recent official source code.
+> This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! For extensive use or production run, please register yourself at the AkaiKKR officialweb site and use the recent official source code.
 
 ## Webページ
 
@@ -19,12 +17,17 @@
 
   1. /usr/share/akaikkr/in をカレントディレクトリにコピー
 
-         cp -rp /usr/share/akaikkr/in
-
+      ```sh
+cp -rp /usr/share/akaikkr/in
+```
   2. out ディレクトリと data ディレクトリを作成
 
-         mkdir out data
+      ```sh
+mkdir out data
+```
 
-  3. 実行 (例)
+  3. 実行例
 
-         specx < in/co
+      ```sh
+specx < in/co
+```
