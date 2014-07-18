@@ -82,5 +82,5 @@ sh update.sh
 dch -v YYYYMMDD-1 # debian/changelog を適宜修正
 dpkg-buildpackage
 cd ..
-reprepro --ask-passphrase -Vb $HOME/apt include wheezy materiappslive.dsc
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy materiappslive_20140718-1_amd64.changes
 ```
