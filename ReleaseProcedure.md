@@ -1,13 +1,14 @@
 # リリース手順
 ## リリースブランチの作成とテスト
 
-* developブランチからリリースブランチの作成. 例)
+* developブランチからリリースブランチを作成. 例)
 
-        git checkout -b release-1.0 develop
-
+   ```sh
+git checkout -b release-1.0 develop
+```
 * live/materiapps_versionにバージョン番号を設定し、commit
 * MateriApps LIVE!をビルドし、テスト・修正を行う
-  - 必要であれば何度かRC (Release Candidate)を作成 & 公開する
+  - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
 
 ## リリース
 
@@ -16,29 +17,35 @@
   - Webインターフェースでフォルダ(例: Release-1.0)を作成
   - rsync を使ってアップロード. 例) 
 
-            rsync -avP -e ssh MateriAppsLive-1.0.hybrid.iso frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
-
+     ```sh
+rsync -avP -e ssh MateriAppsLive-1.0.hybrid.iso frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
+```
   - ISOイメージファイル名: MateriAppsLive-(バージョン).hybrid.iso
-  - リリースノート(README.md)もWebインターフェースを用いて同じフォルダにアップロード
+  - リリースノート(README.md)をWebインターフェースを用いて同じフォルダにアップロード
 
 * masterにマージしtagを付ける. 例)
 
-        git checkout master
-        git merge --no-ff release-1.0
-        git tag -a 1.0
+   ```sh
+git checkout master
+git merge --no-ff release-1.0
+git tag -a 1.0
+```
 
 * developにマージした後, リリースブランチを削除. 例)
 
-        git checkout develop
-        git merge --no-ff release-1.0
-        git branch -d release-1.0
-
+   ```sh
+git checkout develop
+git merge --no-ff release-1.0
+git branch -d release-1.0
+```
 * githubにpush. 例)
 
-        git push origin develop
-        git push origin main
-        git push origin 1.0
- 
+   ```sh
+git push origin develop
+git push origin main
+git push origin 1.0
+git push origin :release-1.0
+```
 * MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート
 * MateriAppsのニュース更新、Forum告知
 * Twitterで告知
