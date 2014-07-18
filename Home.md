@@ -9,7 +9,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [ALPS](wiki/ALPS)
       * [feram](wiki/feram)
       * [GAMESS](wiki/GAMESS)
-      * [xTAPP & Tapioca](wiki/xTAPPTapioca)
+      * [xTAPP & TAPIOCA](wiki/xTAPPTapioca)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
 * 開発者向け情報

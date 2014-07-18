@@ -1,13 +1,13 @@
-# Getting Started
+# MateriApps LIVE! はじめの一歩
 
-このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted に公開されています。
+このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています。
 
 1. [MateriApps LIVE!の起動方法](#boot)
 2. [インストールされているソフト](#software)
 3. [MateriApps LIVE!上でのアプリの使用方法](#usage)
 
 初めての方へ
-「1. MateriApps LIVE!の起動方法」に従い起動してください。__操作を誤るとご使用中のOSが上書きされる場合がありますので十分に注意してください。__ 
+「[1. MateriApps LIVE!の起動方法](#boot)」に従い起動してください。__操作を誤るとご使用中のOSが上書きされる恐れがあります。十分ご注意ください。__ 
 
 ## <a name="boot"></a>1. MateriApps LIVE!の起動方法
 
@@ -59,16 +59,16 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[xTAPP & TAPIOCA](#xtapp)について説明します。
+各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーション毎の情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[xTAPP & TAPIOCA](#xtapp)について説明します。
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
-1. セットアップ方法  
+1. セットアップ方法
     AkaiKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
 
-       This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
+> This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
 
-2. 実行方法
+2. 実行例
     1. /usr/share/akaikkr/in をコピーします。  
 
             cp -rp /usr/share/akaikkr/in .
@@ -79,13 +79,13 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
             specx < in/co
 
-    その他、詳細なチュートリアルに関しては、随時アップロードする予定です。
+より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」ご覧ください。
 
 ### <a name="alps"></a>ALPS
 
 1. チュートリアル  
     /usr/share/alps/tutorials にサンプルファイルが格納されています。
-2. 実行方法
+2. 実行例
     1. チュートリアルをコピーします。
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
@@ -102,15 +102,15 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
        ![boot](GettingStarted-alps.jpg)
 
+より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」ご覧ください。
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
 1. サンプルファイル
     下記のディレクトリにそれぞれサンプルが格納されています。
     * xTAPPのサンプル: /usr/share/xtapp/sample
-    * 擬ポテンシャル: /usr/share/xtapp/pseudo-potential
     * TAPIOCAのサンプル: /usr/share/tapioca/sample
-3. 実行方法
+2. 実行例
     1. サンプル実行用のディレクトリを作成します。
     
             mkdir $HOME/xtapp
@@ -118,7 +118,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
             cp /usr/share/xtapp/check/* $HOME/xtapp
             cd $HOME/xtapp
-    3. 実行例1: シリコンの計算
+    3. 実行例1: シリコンの計算  
         si.shを実行し、シリコンの計算を行います。
 
             sh si.sh
@@ -130,3 +130,5 @@ MateriApps LIVE! では下記のソフトがインストールされています
          TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
 
          ![boot](GettingStarted-tapioca.jpg)
+
+より詳しい情報は MateriApp LIVE! wiki の「[xTAPP & TAPIOCAの情報](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)」ご覧ください。
