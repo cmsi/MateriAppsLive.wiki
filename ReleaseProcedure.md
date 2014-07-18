@@ -42,7 +42,7 @@ git branch -d release-1.0
 
    ```sh
 git push origin develop
-git push origin main
+git push origin master
 git push origin 1.0
 git push origin :release-1.0
 ```
