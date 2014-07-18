@@ -7,6 +7,7 @@ Welcome to the MateriApps LIVE! wiki!
     * アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
+      * [feram](wiki/feram)
       * [GAMESS](wiki/GAMESS)
       * [xTAPP & Tapioca](wiki/xTAPPTapioca)
     * [Mac Book動作状況](wiki/MacBook)
