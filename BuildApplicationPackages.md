@@ -1,6 +1,6 @@
 # 各アプリケーションパッケージのビルド方法
 
-[AkaiKKR](#akaikkr), [ALPS](#alps), [feram](#feram), [materiappslive](#live)
+[AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [materiappslive](#live)
 
 ## 下準備
 
@@ -53,6 +53,21 @@ cp -rp $HOME/development/alps/config/debian/sid debian
 dpkg-buildpackage -j4
 cd ..
 reprepro --ask-passphrase -Vb $HOME/apt include wheezy alps_20140623~r7482-1.dsc
+```
+
+## <a name="ermod"></a>ermod (0.2.4のビルド)
+
+```sh
+cd development/MateriAppsLive
+git checkout ermod
+cd $HOME
+wget http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/pool/main/e/ermod/ermod_0.2.4.orig.tar.gz
+tar zxf ermod_0.2.4.orig.tar.gz
+cp -rp development/MateriAppsLive/ermod/debian ermod-0.2.4
+cd ermod-0.2.4
+dpkg-buildpackage
+cd ..
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy feram_0.22.04-1.dsc
 ```
 
 ## <a name="feram"></a>feram (0.22.04へのアップデート)
