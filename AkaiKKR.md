@@ -13,7 +13,7 @@
 
 * /usr/share/machkkr/in
 
-## MachKKR の実行方法
+## AkaiKKR の実行方法
 
   1. /usr/share/akaikkr/in をカレントディレクトリにコピー
 
