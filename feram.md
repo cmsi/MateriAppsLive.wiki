@@ -1,5 +1,7 @@
 feram
 =====
+feramは強誘電体の高速分子動力学シミュレーターです。
+
 ## 実行方法
 `feram`コマンドにはパスが通っています。LXTerminalから`feram foo123.feram`と実行できます。
 
