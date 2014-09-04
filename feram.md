@@ -1,7 +1,7 @@
 feram
 =====
 ## 実行方法
-`feram`コマンドにはパスが通っています。LXTermから`feram foo123.feram`と実行できます。
+`feram`コマンドにはパスが通っています。LXTerminalから`feram foo123.feram`と実行できます。
 
 ## 例題
 `/usr/share/feram/example/`以下に例題が置かれています。
