@@ -29,7 +29,7 @@
    ![boot](GettingStarted-boot2.jpg)
 
 5. 一分程度でDebian/GNU Linuxが起動し、デスクトップ画面があらわれます。
-6. 画面左下のボタンを選択し、「System Tools」-「LXTerm」を選択します。
+6. 画面左下のボタンを選択し、「Accessories」-「LXTerminal」を選択します。
 
    ![boot](GettingStarted-boot4.jpg)
 
@@ -38,6 +38,7 @@
    ![boot](GettingStarted-boot5.jpg)
 
 8. MateriApps LIVE!の終了は、画面左下のボタンを選択し、「Logout」-「Shutdown」を選択します。
+ホームディレクトリなどに保存されたファイルはUSBメモリに退避されるので、次回の起動時にも使うことができます。
 
 ## <a name="software"></a>2. インストールされているソフト
 
