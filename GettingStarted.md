@@ -111,27 +111,28 @@ MateriApps LIVE! では下記のソフトがインストールされています
     /usr/share/smash/example にサンプルファイルが格納されています。
 2. 実行例
 
-   以下の例では、アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と、その HOMO 及び LUMO の可視化を実行する。可視化には、SMASHに付属するsmash-vtk-generator と、オープンソースソフトウェア ParaView を使用する。
+   以下の例では、アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と、その HOMO 及び LUMO の可視化を実行する。可視化には、SMASHに付属するsmash-vtk-generator と、オープンソースソフトウェア ParaView を使用する。
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
-           mkdir smash
-           cd smash
-           cp /usr/share/smash/example/anthracene.inp .
-          
+            mkdir smash
+            cd smash
+            cp /usr/share/smash/example/anthracene.inp .
    2. SMASHの実行
    
-           smash < anthracene.inp > anthracene.out
+            smash < anthracene.inp > anthracene.out
           
-      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成される。計算結果は、アウトプットはテキストファイルで開く事で確認できる。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネル ギー、軌道係数である。
+      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成される。計算結果は、アウトプットはテキストファイルで開く事で確認できる。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネル ギー、軌道係数である。
       
    3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成する
    
-           smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
-           smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
-   
+            smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
+            smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
    4. メニューから ParaView Viewer を起動する。
-   5. File ⇒ Load State を選択し、/usr/share/smash/vtk/mo-view.pvsm を開く   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示される   7. LUMO を表示したいときは、/usr/share/smash/vtk/mo-view.pvsm を開いた後、anthracene-HOMO.vtk を開く
+   5. File ⇒ Load State を選択し、/usr/share/smash/vtk/mo-view.pvsm を開く
+   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示される
+   7. LUMO を表示したいときは、/usr/share/smash/vtk/mo-view.pvsm を開いた後、
+anthracene-HOMO.vtk を開く
 
 より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください。
 
