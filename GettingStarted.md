@@ -60,7 +60,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します。
+各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[SMASH](#smash)、[xTAPP & TAPIOCA](#xtapp)について説明します。
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
@@ -115,20 +115,20 @@ MateriApps LIVE! では下記のソフトがインストールされています
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
-          mkdir smash
-          cd smash
-          cp /usr/share/smash/example/anthracene.inp .
+           mkdir smash
+           cd smash
+           cp /usr/share/smash/example/anthracene.inp .
           
    2. SMASHの実行
    
-          smash < anthracene.inp > anthracene.out
+           smash < anthracene.inp > anthracene.out
           
       アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成される。計算結果は、アウトプットはテキストファイルで開く事で確認できる。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネル ギー、軌道係数である。
       
    3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成する
    
-          smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
-          smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
+           smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
+           smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
    
    4. メニューから ParaView Viewer を起動する。
    5. File ⇒ Load State を選択し、/usr/share/smash/vtk/mo-view.pvsm を開く   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示される   7. LUMO を表示したいときは、/usr/share/smash/vtk/mo-view.pvsm を開いた後、anthracene-HOMO.vtk を開く
