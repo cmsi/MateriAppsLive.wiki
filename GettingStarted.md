@@ -46,7 +46,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 * Debian GNU/Linux 基本システム (含 LXDEデスクトップ, 日本語環境)
 * アプリケーション（太字のものがCMSIの公開アプリ）
-    * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __xTAPP__
+    * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
 * アプリケーション (セットアップツールのみ)
     * __GAMESS__
 * 可視化ツール
@@ -60,7 +60,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[xTAPP & TAPIOCA](#xtapp)について説明します。
+各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します。
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
@@ -80,7 +80,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
             specx < in/co
 
-より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」ご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」をご覧ください。
 
 ### <a name="alps"></a>ALPS
 
@@ -103,7 +103,37 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
        ![boot](GettingStarted-alps.jpg)
 
-より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」ご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください。
+
+### <a name="smash"></a>SMASH
+
+1. チュートリアル
+    /usr/share/smash/example にサンプルファイルが格納されています。
+2. 実行例
+
+   以下の例では、アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と、その HOMO 及び LUMO の可視化を実行する。可視化には、SMASHに付属するsmash-vtk-generator と、オープンソースソフトウェア ParaView を使用する。
+   
+   1. 実行用ディレクトリの作成とインプットのコピー
+   
+          mkdir smash
+          cd smash
+          cp /usr/share/smash/example/anthracene.inp .
+          
+   2. SMASHの実行
+   
+          smash < anthracene.inp > anthracene.out
+          
+      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成される。計算結果は、アウトプットはテキストファイルで開く事で確認できる。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネル ギー、軌道係数である。
+      
+   3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成する
+   
+          smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
+          smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
+   
+   4. メニューから ParaView Viewer を起動する。
+   5. File ⇒ Load State を選択し、/usr/share/smash/vtk/mo-view.pvsm を開く   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示される   7. LUMO を表示したいときは、/usr/share/smash/vtk/mo-view.pvsm を開いた後、anthracene-HOMO.vtk を開く
+
+より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください。
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
@@ -132,4 +162,4 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
          ![boot](GettingStarted-tapioca.jpg)
 
-より詳しい情報は MateriApp LIVE! wiki の「[xTAPP & TAPIOCAの情報](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)」ご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[xTAPP & TAPIOCAの情報](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)」をご覧ください。
