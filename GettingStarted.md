@@ -60,7 +60,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[SMASH](#smash)、[xTAPP & TAPIOCA](#xtapp)について説明します。
+各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[Gromacs](#gromacs)、[SMASH](#smash)、[xTAPP & TAPIOCA](#xtapp)について説明します。
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
@@ -104,6 +104,30 @@ MateriApps LIVE! では下記のソフトがインストールされています
        ![boot](GettingStarted-alps.jpg)
 
 より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください。
+
+### <a name="gromacs"></a>Gromacs
+
+1. チュートリアル
+    /usr/share/gromacs/tutor にサンプルファイルが格納されています。
+2. 実行例
+
+   以下では、水溶媒中のペプチド分子の分子動力学シミュレーションで、1) 構造ファイルの作成、2) 水溶媒の導入、3) エネルギーー最小化計算、4) ペプチド分子を固定しての水分子についての分子動力学シミュレーション、5) 水溶媒中のペプチドの分子動力学シミュレーション(本番)、6) 可視化ソフト ngmx を使用した結果の可視化を順に実行する。
+   
+   1. 実行用ディレクトリの作成とインプットのコピー
+   
+            mkdir gromacs
+            cp -r /usr/share/gromacs/tutor/* gromacs
+            cd gromacs/gmxdemo
+            chmod +x demo
+   2. デモの実行
+   
+            ./demo
+          
+      ペプチドの構造データは demo と同じディレクトリの cpeptide.pdb にある。計算の各段階 のコマンドについてはスクリプト demo を テキストファイルで開く事で確認できる。demo 実行後、説明にしたがって Enter を押していくとシミュレーションが終了し、最後に可視化ソフト ngmx の画面が表示される。
+
+   3. 可視化ソフト ngmx の操作
+
+      プログラムの起動後、出てきたダイアログボックス内の "Protein" と書かれている箇所のチェックを入れ、OK ボタンをクリック。系の境界と計算したペプチド分子が表示される。上部 "Display" メニューの "Animate" を選択。下にダイアログボックスが出現する。 ▶▶ボタンをクリックするとペプチドの動く様子が見られる。
 
 ### <a name="smash"></a>SMASH
 
