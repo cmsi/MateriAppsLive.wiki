@@ -111,7 +111,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
     /usr/share/smash/example にサンプルファイルが格納されています。
 2. 実行例
 
-   以下の例では、アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と、その HOMO 及び LUMO の可視化を実行する。可視化には、SMASHに付属するsmash-vtk-generator と、オープンソースソフトウェア ParaView を使用する。
+   以下の例では、アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と、その HOMO 及び LUMO の可視化を実行します。可視化には、SMASH に付属するsmash-vtk-generator と、オープンソースソフトウェア ParaView を使用します。
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
@@ -122,15 +122,15 @@ MateriApps LIVE! では下記のソフトがインストールされています
    
             smash < anthracene.inp > anthracene.out
           
-      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成される。計算結果は、アウトプットはテキストファイルで開く事で確認できる。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネル ギー、軌道係数である。
+      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成されます。計算結果は、アウトプットはテキストファイルで開く事で確認できます。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネルギー、軌道係数です。
       
-   3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成する
+   3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成
    
             smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
             smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
-   4. メニューから ParaView Viewer を起動する。
+   4. メニューから ParaView Viewer を起動
    5. File ⇒ Load State を選択し、/usr/share/smash/vtk/mo-view.pvsm を開く
-   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示される
+   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示されます
    7. LUMO を表示したいときは、/usr/share/smash/vtk/mo-view.pvsm を開いた後、
 anthracene-HOMO.vtk を開く
 
@@ -138,8 +138,7 @@ anthracene-HOMO.vtk を開く
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
-1. サンプルファイル
-    下記のディレクトリにそれぞれサンプルが格納されています。
+1. サンプルファイルは、それぞれ下記のディレクトリに格納されています。
     * xTAPPのサンプル: /usr/share/xtapp/sample
     * TAPIOCAのサンプル: /usr/share/tapioca/sample
 2. 実行例
