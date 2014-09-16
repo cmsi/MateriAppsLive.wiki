@@ -57,7 +57,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [Gromacs](#gromacs), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
@@ -104,11 +104,8 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 ### <a name="ermod"></a>ERmod
 
-1. チュートリアル
-    /usr/share/ermod/example/gromacs にサンプルファイルが格納されています. 
-2. 実行例
-
-   以下では, Gromacs用のサンプル(水中エタノール)の溶媒和自由エネルギーを計算します. 
+1. チュートリアル: /usr/share/ermod/example/gromacs にサンプルファイルが格納されています. 
+2. 実行例: 以下では, Gromacs用のサンプル(水中エタノール)の溶媒和自由エネルギーを計算します. 
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
@@ -134,19 +131,16 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
       refs の計算はけっこう時間がかかるので, 早めに終わらせたい場合は, parameters_er ファイル中の upljcut = 12, の次の行に maxins = 100 などと書いてください(数字は任意). maxins は溶媒の 1 スナップショットに対する溶質の挿入回数で, デフォルトでは 1000 です. これを減らすことで計算時間は速くなりますが, 精度は落ちます. 
 
-   5. 溶媒和自由エネルギーの計算
+   5. 溶媒和自由エネルギーの計算 (出力の一番最後が自由エネルギーの最終的な計算結果)
 
             cd ..
             slvfe
 
-      出力の一番最後が自由エネルギーの最終的な計算結果
-
-ERmod の動かし方や理論など, 詳細については http://sourceforge.net/p/ermod/wiki/Home/ を参照ください. 
+ERmod の動かし方や理論など、詳細については http://sourceforge.net/p/ermod/wiki/Home/ をご覧ください.
 
 ### <a name="gromacs"></a>Gromacs
 
-1. チュートリアル
-    /usr/share/gromacs/tutor にサンプルファイルが格納されています. 
+1. チュートリアル: /usr/share/gromacs/tutor にサンプルファイルが格納されています.
 2. 実行例
 
    以下では, 水溶媒中のペプチド分子の分子動力学シミュレーションで, 1) 構造ファイルの作成, 2) 水溶媒の導入, 3) エネルギーー最小化計算, 4) ペプチド分子を固定しての水分子についての分子動力学シミュレーション, 5) 水溶媒中のペプチドの分子動力学シミュレーション(本番), 6) 可視化ソフト ngmx を使用した結果の可視化を順に実行する. 
@@ -167,10 +161,27 @@ ERmod の動かし方や理論など, 詳細については http://sourceforge.n
 
       プログラムの起動後, 出てきたダイアログボックス内の "Protein" と書かれている箇所のチェックを入れ, OK ボタンをクリック. 系の境界と計算したペプチド分子が表示される. 上部 "Display" メニューの "Animate" を選択. 下にダイアログボックスが出現する.  ▶▶ボタンをクリックするとペプチドの動く様子が見られる.
 
+### <a name="openmx"></a>OpenMX
+
+1. チュートリアル: /usr/share/openmx/work にサンプルファイルが格納されています。
+2. 実行例
+
+   1. 実行用ディレクトリの作成とインプットのコピー
+   
+            mkdir openmx
+            cp /usr/share/openmx/work/Methane.dat openmx
+            cd openmx
+   2. OpenMX の実行
+   
+            openmx Methane.dat
+          
+   3. 結果の確認
+
+      http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
+
 ### <a name="smash"></a>SMASH
 
-1. チュートリアル
-    /usr/share/smash/example にサンプルファイルが格納されています.
+1. チュートリアル: /usr/share/smash/example にサンプルファイルが格納されています.
 2. 実行例
 
    以下の例では, アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と, その HOMO 及び LUMO の可視化を実行します. 可視化には, SMASH に付属するsmash-vtk-generator と, オープンソースソフトウェア ParaView を使用します.
