@@ -87,9 +87,9 @@ MateriApps LIVE! には下記のソフトがインストールされています
     1. チュートリアルをコピー
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
+            cd $HOME/mc-02-susceptibilities
     2. Pythonスクリプトを順番に実行
 
-            cd $HOME/mc-02-susceptibilities
             python tutorial2a.py
             python tutorial2b.py
             python tutorial2c.py
