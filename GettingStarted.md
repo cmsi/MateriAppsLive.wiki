@@ -60,7 +60,7 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[Gromacs](#gromacs)、[SMASH](#smash)、[xTAPP & TAPIOCA](#xtapp)について説明します。
+各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[ERmod](#ermod)、[Gromacs](#gromacs)、[SMASH](#smash)、[xTAPP & TAPIOCA](#xtapp)について説明します。
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
@@ -104,6 +104,47 @@ MateriApps LIVE! では下記のソフトがインストールされています
        ![boot](GettingStarted-alps.jpg)
 
 より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください。
+
+### <a name="ermod"></a>ERmod
+
+1. チュートリアル
+    /usr/share/ermod/example/gromacs にサンプルファイルが格納されています。
+2. 実行例
+
+   以下では、Gromacs用のサンプル(水中エタノール)の溶媒和自由エネルギーを計算します。
+   
+   1. 実行用ディレクトリの作成とインプットのコピー
+   
+            mkdir ermod
+            cp -r /usr/share/ermod/example/gromacs/* ermod
+            cd ermod
+   2. gen_structure の実行
+
+            /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
+   
+       "Molecule types in topology file: ETHANOL SOL" と出て、溶質はどちらか聞かれるので、ethanol と入力。soln ディレクトリと refs ディレクトリが出来ます。
+   3. 溶媒系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
+
+            cd soln
+            /usr/share/ermod/tools/gromacs/gen_input --traj ../solution_run.xtc --log ../solution_run.log
+            ermod
+
+   4. 溶質のMDトラジェクトリから構造を取り出し、テスト粒子として挿入することで、溶質ー溶媒間のエネルギー分布を計算
+
+            cd ../refs
+            /usr/share/ermod/tools/gromacs/gen_input --traj ../solvent_run.xtc --log ../solvent_run.log -- flexible ../solute_run.xtc
+            ermod
+
+      refs の計算はけっこう時間がかかるので、早めに終わらせたい場合は、parameters_er ファイル中の upljcut = 12, の次の行に maxins = 100 などと書いてください(数字は任意)。maxins は溶媒の 1 スナップショットに対する溶質の挿入回数で、デフォルトでは 1000 です。これを減らすことで計算時間は速くなりますが、精度は落ちます。
+
+   5. 溶媒和自由エネルギーの計算
+
+            cd ..
+            slvfe
+
+      出力の一番最後が自由エネルギーの最終的な計算結果
+
+ERmod の動かし方や理論など、詳細については http://sourceforge.net/p/ermod/wiki/Home/ を参照ください。
 
 ### <a name="gromacs"></a>Gromacs
 
