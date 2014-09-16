@@ -1,53 +1,50 @@
 # MateriApps LIVE! / はじめの一歩
 
-このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています。
+このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
 
 1. [MateriApps LIVE!の起動方法](#boot)
 2. [インストールされているソフト](#software)
 3. [MateriApps LIVE!上でのアプリの使用方法](#usage)
 
 初めての方へ
-「[1. MateriApps LIVE!の起動方法](#boot)」に従い起動してください。__操作を誤るとご使用中のOSが上書きされる恐れがあります。十分ご注意ください。__ 
+「[1. MateriApps LIVE!の起動方法](#boot)」に従い起動してください. __操作を誤るとご使用中のOSが上書きされる恐れがあります. 十分ご注意ください.__ 
 
 ## <a name="boot"></a>1. MateriApps LIVE!の起動方法
 
-1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます。
+1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます.
 
    ![boot](GettingStarted-boot1.jpg)
 
-2. ブートデバイスメニューを開きます。
-    * ブートデバイスメニューを開く方法は、各PCの環境に依存します。多くのPCでは、BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので、そのキーを押すことで開くことができます。
-    * Mac OS Xでは、[option (alt)]キーを押し続けることで開きます。
-    * Mac OS Xでは画像の乱れ及び、ブートが出来ないバージョンが確認されています。詳細は、[https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems)、[https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)
-をご覧ください。また、上記バージョン以外で起動・未起動の確認をされた場合は、[MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をお知らせください。
+2. ブートデバイスメニューを開きます.
+    * ブートデバイスメニューを開く方法は, 各PCの環境に依存します. 多くのPCでは, BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので, そのキーを押すことで開くことができます.
+    * Mac OS Xでは, [option (alt)]キーを押し続けることで開きます.
+    * Mac OS Xでは画像の乱れ及び, ブートが出来ないバージョンが確認されています. 詳細は, [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)をご覧ください. また, 上記バージョン以外で起動・未起動の確認をされた場合は, [MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をお知らせください.
 
-3. ブートデバイスの一覧からUSBメモリを選択し起動します。
-
-4. MateriApps LIVE!の起動メニューから、「Live (amd64 LANG=en KBD=jp)」を選択し、[enter]キーを押します。英語環境、英語版キーボードをご利用の場合は、amd64 LANG=en, KBD=usを選択してください。
-   * __メニュー一覧のInstall, Graphical installは、決して選択しないでください 。HDDの内容が消去され、既存の環境がDebian LINUX環境で上書きされてしまいます。__
+3. ブートデバイスの一覧からUSBメモリを選択し起動します.
+4. MateriApps LIVE!の起動メニューから, 「Live (amd64 LANG=en KBD=jp)」を選択し, [enter]キーを押します. 英語環境, 英語版キーボードをご利用の場合は, amd64 LANG=en, KBD=usを選択してください.
+   * __「Advanced options」メニュー内のInstall, Graphical installは, 決して選択しないでください . HDDの内容が消去され, 既存の環境がDebian LINUX環境で上書きされてしまいます.__
 
    ![boot](GettingStarted-boot2.jpg)
 
-5. 一分程度でDebian/GNU Linuxが起動し、デスクトップ画面があらわれます。
-6. 画面左下のボタンを選択し、「Accessories」-「LXTerminal」を選択します。
+5. 一分程度でDebian/GNU Linuxが起動し, デスクトップ画面があらわれます.
+6. 画面左下のメニューから, 「Accessories」-「LXTerminal」を選択します.
 
    ![boot](GettingStarted-boot4.jpg)
 
-7. 各アプリを使用するためのターミナルが起動します。
+7. 各アプリを使用するためのターミナルが起動します.
 
    ![boot](GettingStarted-boot5.jpg)
 
-8. MateriApps LIVE!の終了は、画面左下のボタンを選択し、「Logout」-「Shutdown」を選択します。
-ホームディレクトリなどに保存されたファイルはUSBメモリに退避されるので、次回の起動時にも使うことができます。
+8. MateriApps LIVE!の終了は, 画面右下の赤いボタンをクリックし, 「Shutdown」を選択します. ホームディレクトリなどに保存されたファイルはUSBメモリに退避されるので, 次回の起動時にも使うことができます.
 
 ## <a name="software"></a>2. インストールされているソフト
 
-MateriApps LIVE! では下記のソフトがインストールされています。
+MateriApps LIVE! には下記のソフトがインストールされています.
 
-* Debian GNU/Linux 基本システム (含 LXDEデスクトップ, 日本語環境)
-* アプリケーション（太字のものがCMSIの公開アプリ）
+* Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
+* アプリケーション(太字のものがCMSIの公開アプリ)
     * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
-* アプリケーション (セットアップツールのみ)
+* アプリケーション(セットアップツールのみ)
     * __GAMESS__
 * 可視化ツール
     * gnuplot, OpenDX, Paraview, Pymol, Tapioca
@@ -55,39 +52,39 @@ MateriApps LIVE! では下記のソフトがインストールされています
     * emacs, nano, vim
 * 開発ツール
     * gcc, g++, gfortran, python, ruby, python, cmake
-* 追加予定アプリケーション（CMSIの公開アプリ）
+* 追加予定アプリケーション(CMSIの公開アプリ)
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は、[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています。アプリのより詳細な情報は、MateriAppsの各アプリの説明をご覧ください 。ここでは、[AkaiKKR](#akaikkr)、[ALPS](#alps)、[ERmod](#ermod)、[Gromacs](#gromacs)、[SMASH](#smash)、[xTAPP & TAPIOCA](#xtapp)について説明します。
+各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [Gromacs](#gromacs), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
 1. セットアップ方法
-    AkaiKKRに関しては、既にセットアップされているため特に作業は必要ありません。ただし、以下のライセンス事項を遵守ください。
+
+    AkaiKKRに関しては, 既にセットアップされているため特に作業は必要ありません. ただし, 以下のライセンス事項を遵守ください.
 
 > This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
 
-2. 実行例
-    1. /usr/share/akaikkr/in をコピーします。  
+2. 実行例(Coの例)
+    1. /usr/share/akaikkr/in をコピー
 
             cp -rp /usr/share/akaikkr/in .
-    2. out ディレクトリと data ディレクトリを作成します。  
+    2. out ディレクトリと data ディレクトリを作成
 
             mkdir out data
-    3. AkaiKKRを実行します。(Coの例)  
+    3. AkaiKKRを実行
 
             specx < in/co
 
-より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」をご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」をご覧ください.
 
 ### <a name="alps"></a>ALPS
 
-1. チュートリアル  
-    /usr/share/alps/tutorials にサンプルファイルが格納されています。
+1. チュートリアル: /usr/share/alps/tutorials にサンプルファイルが格納されています.
 2. 実行例
-    1. チュートリアルをコピーします。
+    1. チュートリアルをコピー
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
     2. Pythonスクリプトを順番に実行
@@ -99,19 +96,19 @@ MateriApps LIVE! では下記のソフトがインストールされています
             python tutorial2d.py
             python tutorial2full.py
 
-       Pythonスクリプトを実行する毎に結果がプロットされます。プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると、Pythonスクリプトが終了します。最後のスクリプトを実行すると、それまでの計算結果がまとめてプロットされます。
+       Pythonスクリプトを実行する毎に結果がプロットされます. プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると, Pythonスクリプトが終了します. 最後のスクリプトを実行すると, それまでの計算結果がまとめてプロットされます.
 
        ![boot](GettingStarted-alps.jpg)
 
-より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください.
 
 ### <a name="ermod"></a>ERmod
 
 1. チュートリアル
-    /usr/share/ermod/example/gromacs にサンプルファイルが格納されています。
+    /usr/share/ermod/example/gromacs にサンプルファイルが格納されています. 
 2. 実行例
 
-   以下では、Gromacs用のサンプル(水中エタノール)の溶媒和自由エネルギーを計算します。
+   以下では, Gromacs用のサンプル(水中エタノール)の溶媒和自由エネルギーを計算します. 
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
@@ -122,20 +119,20 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
             /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
    
-       "Molecule types in topology file: ETHANOL SOL" と出て、溶質はどちらか聞かれるので、ethanol と入力。soln ディレクトリと refs ディレクトリが出来ます。
+       "Molecule types in topology file: ETHANOL SOL" と出て, 溶質はどちらか聞かれるので, ethanol と入力. soln ディレクトリと refs ディレクトリが出来ます. 
    3. 溶媒系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
 
             cd soln
             /usr/share/ermod/tools/gromacs/gen_input --traj ../solution_run.xtc --log ../solution_run.log
             ermod
 
-   4. 溶質のMDトラジェクトリから構造を取り出し、テスト粒子として挿入することで、溶質ー溶媒間のエネルギー分布を計算
+   4. 溶質のMDトラジェクトリから構造を取り出し, テスト粒子として挿入することで, 溶質ー溶媒間のエネルギー分布を計算
 
             cd ../refs
             /usr/share/ermod/tools/gromacs/gen_input --traj ../solvent_run.xtc --log ../solvent_run.log -- flexible ../solute_run.xtc
             ermod
 
-      refs の計算はけっこう時間がかかるので、早めに終わらせたい場合は、parameters_er ファイル中の upljcut = 12, の次の行に maxins = 100 などと書いてください(数字は任意)。maxins は溶媒の 1 スナップショットに対する溶質の挿入回数で、デフォルトでは 1000 です。これを減らすことで計算時間は速くなりますが、精度は落ちます。
+      refs の計算はけっこう時間がかかるので, 早めに終わらせたい場合は, parameters_er ファイル中の upljcut = 12, の次の行に maxins = 100 などと書いてください(数字は任意). maxins は溶媒の 1 スナップショットに対する溶質の挿入回数で, デフォルトでは 1000 です. これを減らすことで計算時間は速くなりますが, 精度は落ちます. 
 
    5. 溶媒和自由エネルギーの計算
 
@@ -144,15 +141,15 @@ MateriApps LIVE! では下記のソフトがインストールされています
 
       出力の一番最後が自由エネルギーの最終的な計算結果
 
-ERmod の動かし方や理論など、詳細については http://sourceforge.net/p/ermod/wiki/Home/ を参照ください。
+ERmod の動かし方や理論など, 詳細については http://sourceforge.net/p/ermod/wiki/Home/ を参照ください. 
 
 ### <a name="gromacs"></a>Gromacs
 
 1. チュートリアル
-    /usr/share/gromacs/tutor にサンプルファイルが格納されています。
+    /usr/share/gromacs/tutor にサンプルファイルが格納されています. 
 2. 実行例
 
-   以下では、水溶媒中のペプチド分子の分子動力学シミュレーションで、1) 構造ファイルの作成、2) 水溶媒の導入、3) エネルギーー最小化計算、4) ペプチド分子を固定しての水分子についての分子動力学シミュレーション、5) 水溶媒中のペプチドの分子動力学シミュレーション(本番)、6) 可視化ソフト ngmx を使用した結果の可視化を順に実行する。
+   以下では, 水溶媒中のペプチド分子の分子動力学シミュレーションで, 1) 構造ファイルの作成, 2) 水溶媒の導入, 3) エネルギーー最小化計算, 4) ペプチド分子を固定しての水分子についての分子動力学シミュレーション, 5) 水溶媒中のペプチドの分子動力学シミュレーション(本番), 6) 可視化ソフト ngmx を使用した結果の可視化を順に実行する. 
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
@@ -164,19 +161,19 @@ ERmod の動かし方や理論など、詳細については http://sourceforge.
    
             ./demo
           
-      ペプチドの構造データは demo と同じディレクトリの cpeptide.pdb にある。計算の各段階 のコマンドについてはスクリプト demo を テキストファイルで開く事で確認できる。demo 実行後、説明にしたがって Enter を押していくとシミュレーションが終了し、最後に可視化ソフト ngmx の画面が表示される。
+      ペプチドの構造データは demo と同じディレクトリの cpeptide.pdb にある. 計算の各段階 のコマンドについてはスクリプト demo を テキストファイルで開く事で確認できる. demo 実行後, 説明にしたがって Enter を押していくとシミュレーションが終了し, 最後に可視化ソフト ngmx の画面が表示される. 
 
    3. 可視化ソフト ngmx の操作
 
-      プログラムの起動後、出てきたダイアログボックス内の "Protein" と書かれている箇所のチェックを入れ、OK ボタンをクリック。系の境界と計算したペプチド分子が表示される。上部 "Display" メニューの "Animate" を選択。下にダイアログボックスが出現する。 ▶▶ボタンをクリックするとペプチドの動く様子が見られる。
+      プログラムの起動後, 出てきたダイアログボックス内の "Protein" と書かれている箇所のチェックを入れ, OK ボタンをクリック. 系の境界と計算したペプチド分子が表示される. 上部 "Display" メニューの "Animate" を選択. 下にダイアログボックスが出現する.  ▶▶ボタンをクリックするとペプチドの動く様子が見られる.
 
 ### <a name="smash"></a>SMASH
 
 1. チュートリアル
-    /usr/share/smash/example にサンプルファイルが格納されています。
+    /usr/share/smash/example にサンプルファイルが格納されています.
 2. 実行例
 
-   以下の例では、アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と、その HOMO 及び LUMO の可視化を実行します。可視化には、SMASH に付属するsmash-vtk-generator と、オープンソースソフトウェア ParaView を使用します。
+   以下の例では, アントラセン(C14H10)の Hatree-Fock 法(6-31G 基底)によるエネルギー計算と, その HOMO 及び LUMO の可視化を実行します. 可視化には, SMASH に付属するsmash-vtk-generator と, オープンソースソフトウェア ParaView を使用します.
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
@@ -187,44 +184,43 @@ ERmod の動かし方や理論など、詳細については http://sourceforge.
    
             smash < anthracene.inp > anthracene.out
           
-      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成されます。計算結果は、アウトプットはテキストファイルで開く事で確認できます。内容は、計算条件、原子座標、基底関数、SCF 繰り返し計算過程、軌道エネルギー、軌道係数です。
+      アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成されます. 計算結果は, アウトプットはテキストファイルで開く事で確認できます. 内容は, 計算条件, 原子座標, 基底関数, SCF 繰り返し計算過程, 軌道エネルギー, 軌道係数です.
       
    3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成
    
             smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
             smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
    4. 左下のメニューから ParaView Viewer を起動
-   5. File メニューから Load State を選択し、/usr/share/smash/vtk/mo-view.pvsm を開く
-   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと、HOMO が表示されます
-   7. LUMO を表示したいときは、/usr/share/smash/vtk/mo-view.pvsm を開いた後、
-anthracene-HOMO.vtk を開く
+   5. File メニューから Load State を選択し, /usr/share/smash/vtk/mo-view.pvsm を開く.
+   6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと, HOMO が表示されます.
+   7. LUMO を表示したいときは, /usr/share/smash/vtk/mo-view.pvsm を開いた後, anthracene-HOMO.vtk を開く
 
-より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください.
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
-1. サンプルファイルは、それぞれ下記のディレクトリに格納されています。
+1. サンプルファイルは, それぞれ下記のディレクトリに格納されています.
     * xTAPPのサンプル: /usr/share/xtapp/sample
     * TAPIOCAのサンプル: /usr/share/tapioca/sample
 2. 実行例
-    1. サンプル実行用のディレクトリを作成します。
+    1. サンプル実行用のディレクトリを作成
     
             mkdir $HOME/xtapp
-    2. サンプル用のシェルスクリプトをコピーします。
+    2. サンプル用のシェルスクリプトをコピー
 
             cp /usr/share/xtapp/check/* $HOME/xtapp
             cd $HOME/xtapp
     3. 実行例1: シリコンの計算  
-        si.shを実行し、シリコンの計算を行います。
+        si.shを実行し, シリコンの計算を行います.
 
             sh si.sh
     5. 実行例2: αクオーツの計算  
-        quartz.shを実行し、αクオーツの計算を行います。
+        quartz.shを実行し, αクオーツの計算を行います.
 
             sh quartz.sh
-    6. TAPIOCAの起動  
-         TAPIOCAは、コマンドラインからtapiocaと入力するか、左下のメニューから起動(MateriApps > tapioca)します。
+    6. TAPIOCAの起動
+         TAPIOCAは, コマンドラインからtapiocaと入力するか, 左下のメニューから起動(MateriApps > tapioca)します.
 
          ![boot](GettingStarted-tapioca.jpg)
 
-より詳しい情報は MateriApp LIVE! wiki の「[xTAPP & TAPIOCAの情報](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)」をご覧ください。
+より詳しい情報は MateriApp LIVE! wiki の「[xTAPP & TAPIOCAの情報](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)」をご覧ください.
