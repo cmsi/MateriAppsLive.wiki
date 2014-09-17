@@ -1,8 +1,10 @@
 * Q: ParaView が起動できない
 
-  A: 起動時に LANG=ja を選択した場合、エラーで ParaView が起動しない。ターミナルから以下のように起動すれば正常に立ち上がる
+  A1: 起動時に LANG=ja を選択した場合、エラーで ParaView が起動しない。ターミナルから以下のように起動すれば正常に立ち上がる
 
          LANG=C paraview
+
+  A2: MateriApps LIVE! 1.4 では修正されています
 
 * Q: 少し古い MacBook、iMac では USB からブートできない
 
