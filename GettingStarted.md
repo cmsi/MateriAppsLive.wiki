@@ -126,7 +126,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
    4. 溶質のMDトラジェクトリから構造を取り出し, テスト粒子として挿入することで, 溶質ー溶媒間のエネルギー分布を計算
 
             cd ../refs
-            /usr/share/ermod/tools/gromacs/gen_input --traj ../solvent_run.xtc --log ../solvent_run.log -- flexible ../solute_run.xtc
+            /usr/share/ermod/tools/gromacs/gen_input --traj ../solvent_run.xtc --log ../solvent_run.log --flexible ../solute_run.xtc
             ermod
 
       refs の計算はけっこう時間がかかるので, 早めに終わらせたい場合は, parameters_er ファイル中の upljcut = 12, の次の行に maxins = 100 などと書いてください(数字は任意). maxins は溶媒の 1 スナップショットに対する溶質の挿入回数で, デフォルトでは 1000 です. これを減らすことで計算時間は速くなりますが, 精度は落ちます. 
@@ -204,7 +204,7 @@ ERmod の動かし方や理論など、詳細については http://sourceforge.
    4. 左下のメニューから ParaView Viewer を起動
    5. File メニューから Load State を選択し, /usr/share/smash/vtk/mo-view.pvsm を開く.
    6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと, HOMO が表示されます.
-   7. LUMO を表示したいときは, /usr/share/smash/vtk/mo-view.pvsm を開いた後, anthracene-HOMO.vtk を開く
+   7. LUMO を表示したいときは, /usr/share/smash/vtk/mo-view.pvsm を開いた後, anthracene-LUMO.vtk を開く
 
 より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください.
 
