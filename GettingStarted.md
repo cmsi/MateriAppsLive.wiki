@@ -57,7 +57,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
@@ -137,6 +137,23 @@ MateriApps LIVE! には下記のソフトがインストールされています
             slvfe
 
 ERmod の動かし方や理論など、詳細については http://sourceforge.net/p/ermod/wiki/Home/ をご覧ください.
+
+### <a name="fearm"></a>feram
+feramは強誘電体の高速分子動力学シミュレーターです。
+http://loto.sourceforge.net/feram/ がホームページです。
+
+1. /usr/share/feram/example/以下に例題が置かれています。
+2. `feram`コマンドにはパスが通っています。LXTerminalから`feram foo123.feram`と実行できます。
+3. 例（ヒステリシスループを描く）
+
+        cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
+        cd 27example-BaTiO3-new-param-E_wave
+        numactl --show
+        numactl --cpunodebind 0 feram 360cos.feram &
+        top   # Toggle SMP view with "1", Quit with "q"
+        numactl --cpunodebind 1 feram 360sin.feram &
+        ./hysteresis.gp
+        evince hysteresis.eps
 
 ### <a name="gromacs"></a>Gromacs
 
