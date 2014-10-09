@@ -148,10 +148,7 @@ http://loto.sourceforge.net/feram/ がホームページです。
 
         cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
         cd 27example-BaTiO3-new-param-E_wave
-        numactl --show
-        numactl --cpunodebind 0 feram 360cos.feram &
-        top   # Toggle SMP view with "1", Quit with "q"
-        numactl --cpunodebind 1 feram 360sin.feram &
+        feram 360cos.feram 360sin.feram
         ./hysteresis.gp
         evince hysteresis.eps
 
