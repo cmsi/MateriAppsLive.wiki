@@ -139,12 +139,12 @@ MateriApps LIVE! には下記のソフトがインストールされています
 ERmod の動かし方や理論など、詳細については http://sourceforge.net/p/ermod/wiki/Home/ をご覧ください.
 
 ### <a name="fearm"></a>feram
-feramは強誘電体の高速分子動力学シミュレーターです。
-http://loto.sourceforge.net/feram/ がホームページです。
+feramは強誘電体の高速分子動力学シミュレーターです．
+http://loto.sourceforge.net/feram/ がホームページです．
 
-1. /usr/share/feram/example/以下に例題が置かれています。
-2. `feram`コマンドにはパスが通っています。LXTerminalから`feram foo123.feram`と実行できます。
-3. 例（ヒステリシスループを描く）
+1. /usr/share/feram/example/以下に例題が置かれています．
+2. `feram`コマンドにはパスが通っています．LXTerminalから`feram foo123.feram`と実行できます．
+3. 実行例（数十分のシミュレーションの後，ヒステリシスループを描きます．）
 
         cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
         cd 27example-BaTiO3-new-param-E_wave
