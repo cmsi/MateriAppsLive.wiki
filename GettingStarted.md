@@ -117,7 +117,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
             /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
    
        "Molecule types in topology file: ETHANOL SOL" と出て, 溶質はどちらか聞かれるので, ethanol と入力. soln ディレクトリと refs ディレクトリが出来ます. 
-   3. 溶媒系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
+   3. 溶液系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
 
             cd soln
             /usr/share/ermod/tools/gromacs/gen_input --traj ../solution_run.xtc --log ../solution_run.log
