@@ -15,9 +15,9 @@ CAUTION: Please follow the procedures written in the section [1. How to run Mate
    ![boot](GettingStarted-boot1.jpg)
 
 2. Open a boot device menu. 
-    * a. A method for opening the boot device menu depends on your computational environment. Usually, the boot device menu opens by pressing a F2 or F12 button during startup of your computer.
-    * b. For Mac OS X, the boot device menu opens by pressing [option (Alt)] key.
-    * c. For some models of Mac machines or versions of Mac OS X, there is a known problem that the boot menu does not open even by pressing [option (Alt)] key. For more information, please access to the following website:  [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook).When you find other problems, please report the environment of your machine (models, and versions of the Mac OS) to us.
+    * A method for opening the boot device menu depends on your computational environment. Usually, the boot device menu opens by pressing a F2 or F12 button during startup of your computer.
+    * For Mac OS X, the boot device menu opens by pressing [option (Alt)] key.
+    * For some models of Mac machines or versions of Mac OS X, there is a known problem that the boot menu does not open even by pressing [option (Alt)] key. For more information, please access to the following website:  [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook).When you find other problems, please report the environment of your machine (models, and versions of the Mac OS) to us.
 
 3. Select and launch the USB memory in the list of the boot devices.
 4. Select [Live (amd64 LANG=en KBD=us)] in the start screen and press the [Enter] key.
