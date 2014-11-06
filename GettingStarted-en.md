@@ -2,57 +2,57 @@
 
 The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en
 
-1. [How to boot MateriApps LIVE!](#boot)
+1. [How to run MateriApps LIVE!](#boot)
 2. [Installed Applications](#software)
 3. [How to use MateriApps LIVE! Applications](#usage)
 
 初めての方へ
-「[1. MateriApps LIVE!の起動方法](#boot)」に従い起動してください. __操作を誤るとご使用中のOSが上書きされる恐れがあります. 十分ご注意ください.__ 
+CAUTION: Please follow the procedures written in the section [1. How to run MateriApps LIVE!](#boot). Incorrect procedures may damage your operation system.
 
-## <a name="boot"></a>1. MateriApps LIVE!の起動方法
+## <a name="boot"></a>1. How to run MateriApps LIVE!
 
-1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます.
+1. Insert the MateriApps LIVE! USB into a USB port after power of your computer is turned off.
 
    ![boot](GettingStarted-boot1.jpg)
 
-2. ブートデバイスメニューを開きます.
-    * ブートデバイスメニューを開く方法は, 各PCの環境に依存します. 多くのPCでは, BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので, そのキーを押すことで開くことができます.
-    * Mac OS Xでは, [option (alt)]キーを押し続けることで開きます.
-    * Mac OS Xでは画像の乱れ及び, ブートが出来ないバージョンが確認されています. 詳細は, [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)をご覧ください. また, 上記バージョン以外で起動・未起動の確認をされた場合は, [MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をお知らせください.
+2. Open a boot device menu. 
+    * a. A method for opening the boot device menu depends on your computational environment. Usually, the boot device menu opens by pressing a F2 or F12 button during startup of your computer.
+    * b. For Mac OS X, the boot device menu opens by pressing [option (Alt)] key.
+    * c. For some models of Mac machines or versions of Mac OS X, there is a known problem that the boot menu does not open even by pressing [option (Alt)] key. For more information, please access to the following website:  [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook).When you find other problems, please report the environment of your machine (models, and versions of the Mac OS) to us.
 
-3. ブートデバイスの一覧からUSBメモリを選択し起動します.
-4. MateriApps LIVE!の起動メニューから, 「Live (amd64 LANG=en KBD=jp)」を選択し, [enter]キーを押します. 英語環境, 英語版キーボードをご利用の場合は, amd64 LANG=en, KBD=usを選択してください.
-   * __「Advanced options」メニュー内のInstall, Graphical installは, 決して選択しないでください . HDDの内容が消去され, 既存の環境がDebian LINUX環境で上書きされてしまいます.__
+3. Select and launch the USB memory in the list of the boot devices.
+4. Select [Live (amd64 LANG=en KBD=us)] in the start screen and press the [Enter] key.
+   * __CAUTION: DO NOT select [Install, Graphical install] in [Advanced options]. This procedure deletes all data in your HDD and overwrites Debian Linux onto your operation system.__
 
    ![boot](GettingStarted-boot2.jpg)
 
-5. 一分程度でDebian/GNU Linuxが起動し, デスクトップ画面があらわれます.
-6. 画面左下のメニューから, 「Accessories」-「LXTerminal」を選択します.
+5. Debian/GNU Linux starts in a few minutes, and the desktop screen appears.
+6. Select [Accessories]-[LXTerminal] from the menu bar at the lower-left corner of the desktop.
 
    ![boot](GettingStarted-boot4.jpg)
 
-7. 各アプリを使用するためのターミナルが起動します.
+7. The applications is started on this terminal.
 
    ![boot](GettingStarted-boot5.jpg)
 
-8. MateriApps LIVE!の終了は, 画面右下の赤いボタンをクリックし, 「Shutdown」を選択します. ホームディレクトリなどに保存されたファイルはUSBメモリに退避されるので, 次回の起動時にも使うことができます.
+8. To shut down MateriApps LIVE!., press the red button which is located at the lower-right corner of the desktop and select [Shutdown]. You can keep your data files saved in the home directory, and can use them also in the next time you launch the system. The files are stored in the USB memory.
 
-## <a name="software"></a>2. インストールされているソフト
+## <a name="software"></a>2. List of installed applications
 
-MateriApps LIVE! には下記のソフトがインストールされています.
+The following applications are installed in MateriApps Live!:
 
-* Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
-* アプリケーション(太字のものがCMSIの公開アプリ)
-    * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
-* アプリケーション(セットアップツールのみ)
+* Debian GNU/Linux basic system (including LXDE desktop, Japanese environment)
+* Applications (bold texts represent the applications introduced on the CMSI website.)
+    * ABINIT, __AkaiKKR__ (former Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
+* Application (a setup tool)
     * __GAMESS__
-* 可視化ツール
+* Visualization tools
     * gnuplot, OpenDX, Paraview, Pymol, Tapioca
-* エディタ
+* Editors
     * emacs, nano, vim
-* 開発ツール
+* Development tools
     * gcc, g++, gfortran, python, ruby, python, cmake
-* 追加予定アプリケーション(CMSIの公開アプリ)
+* Additional plans (applications on CMSI)
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
