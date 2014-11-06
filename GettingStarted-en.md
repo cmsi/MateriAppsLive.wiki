@@ -53,7 +53,7 @@ The following applications are installed in MateriApps Live!:
 * Development tools
     * gcc, g++, gfortran, python, ruby, python, cmake
 * Additional plans (applications on CMSI)
-    * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
+    * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, etc.
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
