@@ -6,7 +6,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 2. [Installed Applications](#software)
 3. [How to use MateriApps LIVE! Applications](#usage)
 
-CAUTION: Please follow the procedures written in the section [1. How to run MateriApps LIVE!](#boot). Incorrect procedures may damage your operation system.
+CAUTION: Please follow the procedures written in the section "[1. How to run MateriApps LIVE!](#boot)". Incorrect procedures may damage your operation system.
 
 ## <a name="boot"></a>1. How to run MateriApps LIVE!
 
