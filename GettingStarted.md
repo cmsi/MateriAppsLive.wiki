@@ -43,7 +43,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 * Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
 * アプリケーション(太字のものがCMSIの公開アプリ)
-    * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
+    * ABINIT, __AkaiKKR__, __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
 * アプリケーション(セットアップツールのみ)
     * __GAMESS__
 * 可視化ツール
@@ -59,7 +59,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
-### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
+### <a name="akaikkr"></a>AkaiKKR
 
 1. セットアップ方法
 
