@@ -55,40 +55,40 @@ The following applications are installed in MateriApps Live!:
 * Additional plans (applications on CMSI)
     * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, etc.
 
-## <a name="usage"></a>3. アプリケーション毎の情報
+## <a name="usage"></a>3. Information of each application
 
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
 
-1. セットアップ方法
+1. How to setup AkaiKKR
 
-    AkaiKKRに関しては, 既にセットアップされているため特に作業は必要ありません. ただし, 以下のライセンス事項を遵守ください.
+    No additional setup is needed. Please observe the followint license upon using AkaiKKR.
 
 > This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
 
-2. 実行例(Coの例)
-    1. /usr/share/akaikkr/in をコピー
+2. Example (Co)
+    1. Copy /usr/share/akaikkr/in.
 
             cp -rp /usr/share/akaikkr/in .
-    2. out ディレクトリと data ディレクトリを作成
+    2. Make out and data directories
 
             mkdir out data
-    3. AkaiKKRを実行
+    3. Run AkaiKKR
 
             specx < in/co
 
-より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」をご覧ください.
+For more detailed information, please look at "[AkaiKKR Information](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)" in MateriApp LIVE! wiki.
 
 ### <a name="alps"></a>ALPS
 
-1. チュートリアル: /usr/share/alps/tutorials にサンプルファイルが格納されています.
-2. 実行例
-    1. チュートリアルをコピー
+1. Tutorials: Sample files are available in /usr/share/alps/tutorials
+2. Example
+    1. Copy tutorial files
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
             cd $HOME/mc-02-susceptibilities
-    2. Pythonスクリプトを順番に実行
+    2. Execute Python scripts
 
             python tutorial2a.py
             python tutorial2b.py
@@ -96,11 +96,11 @@ The following applications are installed in MateriApps Live!:
             python tutorial2d.py
             python tutorial2full.py
 
-       Pythonスクリプトを実行する毎に結果がプロットされます. プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると, Pythonスクリプトが終了します. 最後のスクリプトを実行すると, それまでの計算結果がまとめてプロットされます.
+       At the end of each Python script, calculation results will be plotted.  The Python scripts finishes after closing the window by clicking the top-right 'X' mark. By executing the last script, all the results will be plotted in one figure.
 
        ![boot](GettingStarted-alps.jpg)
 
-より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください.
+For more detailed information, please look at "[ALPS Information](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)" in MateriApp LIVE! wiki.
 
 ### <a name="ERmod"></a>ERmod
 
@@ -138,12 +138,12 @@ The following applications are installed in MateriApps Live!:
 For more detailed information, tutorial, and theory, please refer to http://sourceforge.net/p/ermod/wiki/Home/.
 
 ### <a name="fearm"></a>feram
-feramは強誘電体の高速分子動力学シミュレーターです．
-http://loto.sourceforge.net/feram/ がホームページです．
 
-1. /usr/share/feram/example/以下に例題が置かれています．
-2. `feram`コマンドにはパスが通っています．LXTerminalから`feram foo123.feram`と実行できます．
-3. 実行例（数十分のシミュレーションの後，ヒステリシスループを描きます．）
+feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More information is available at feram homepage http://loto.sourceforge.net/feram/.
+
+1. Examples are provided in /usr/share/feram/example/.
+2. `feram` command is placed in the search path. It can be executed as `feram foo123.feram` in LXTerminal.
+3. Example (hysteresis loop will be drawn after simulation for tens of minutes)
 
         cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
         cd 27example-BaTiO3-new-param-E_wave
@@ -172,25 +172,25 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
    3. Operate the visualization software ngmx.
 
-      After ngmx starts up, check the “Protein” on the popping dialog box and click the OK button. The boundary of the system and the calculated peptide molecule will display. Choose “Animate” inside “Display” menu on the upper menu bar. A dialog box will display on the bottom of the window. Click ▶▶ button and you will watch the move of the peptide molecule.
+      After ngmx starts up, check the “Protein” on the popping dialog box and click the OK button. The boundary of the system and the calculated peptide molecule will display. Choose “Animate” inside “Display” menu on the upper menu bar. A dialog box will display on the bottom of the window. Click ">>" button and you will watch the move of the peptide molecule.
 
 ### <a name="openmx"></a>OpenMX
 
-1. チュートリアル: /usr/share/openmx/work にサンプルファイルが格納されています。
-2. 実行例
+1. Tutorial: Sample files are available in /usr/share/openmx/work/.
+2. Example
 
-   1. 実行用ディレクトリの作成とインプットのコピー
+   1. Make a directory for execution and copy an input file
    
             mkdir openmx
             cp /usr/share/openmx/work/Methane.dat openmx
             cd openmx
-   2. OpenMX の実行
+   2. Run OpenMX
    
             openmx Methane.dat
           
-   3. 結果の確認
+   3. Check of execution results
 
-      http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
+      Please compare the results with those on http://www.openmx-square.org/openmx_man3.7/node16.html.
 
 ### <a name="smash"></a>SMASH
 
@@ -223,28 +223,28 @@ For more detailed information, please look at "[SMASH Information](https://githu
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
-1. サンプルファイルは, それぞれ下記のディレクトリに格納されています.
-    * xTAPPのサンプル: /usr/share/xtapp/sample
-    * TAPIOCAのサンプル: /usr/share/tapioca/sample
-2. 実行例
-    1. サンプル実行用のディレクトリを作成
+1. Sample files are available in the following directories
+    * xTAPP samples: /usr/share/xtapp/sample
+    * TAPIOCA samples: /usr/share/tapioca/sample
+2. Examples
+    1. Make directory for execution
     
             mkdir $HOME/xtapp
-    2. サンプル用のシェルスクリプトをコピー
+    2. Copy sample shell scripts
 
             cp /usr/share/xtapp/check/* $HOME/xtapp
             cd $HOME/xtapp
-    3. 実行例1: シリコンの計算  
-        si.shを実行し, シリコンの計算を行います.
+    3. Example 1: simulation of silicon
+        Execute si.sh
 
             sh si.sh
-    5. 実行例2: αクオーツの計算  
-        quartz.shを実行し, αクオーツの計算を行います.
+    5. Example 2: simulation of alpha-quarts
+        Execute quartz.sh
 
             sh quartz.sh
-    6. TAPIOCAの起動
-         TAPIOCAは, コマンドラインからtapiocaと入力するか, 左下のメニューから起動(MateriApps > tapioca)します.
+    6. Execution of TAPIOCA
+        Type 'tapioca' in the terminal or execute from bottom-left menu (MateriApps > tapioca).
 
          ![boot](GettingStarted-tapioca.jpg)
 
-より詳しい情報は MateriApp LIVE! wiki の「[xTAPP & TAPIOCAの情報](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)」をご覧ください.
+For more detailed information, "[Information of xTAPP & TAPIOCA](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)" in MateriApp LIVE! wiki.
