@@ -6,6 +6,12 @@
 
          dd if=MateriAppsLive-1.0.hybrid.iso of=/dev/sdb bs=4M
 
+   補足：Macの場合はオプションが少し異なり、
+
+         dd if=MateriAppsLive-1.0.hybrid.iso of=/dev/sdb bs=4m
+
+   となる.
+
 4. persistence用パーティションを作成するためにfdiskを起動
 
          fdisk /dev/sdb
