@@ -1,16 +1,27 @@
 # ライブUSBの作成方法
 
 1. 4GB以上(8GB以上を推奨)のUSBメモリを準備
-2. ISOイメージをダウンロード. (以下、MateriAppsLive-1.0.hybrid.isoとする)
-3. ddを用いて、USBメモリへ書き込む. (書き込む前に、デバイス名が正しいか十分確認すること!)
+2. ISOイメージをダウンロード. (以下、MateriAppsLive-1.4.hybrid.isoとする)
+3. ddを用いて、USBメモリへ書き込む. (書き込む前に、デバイス名が正しいか十分確認すること! **dd時にデバイス名を間違えるとHDDの内容が全て消えます!**)
+    * Linuxの場合
 
-         dd if=MateriAppsLive-1.0.hybrid.iso of=/dev/sdb bs=4M
+            df (もしくは fdisk -l)
 
-   補足：Macの場合はオプションが少し異なり、
+      で、デバイス名を確認する(ここでは /dev/sdb とする)。次に dd を用いて、ISOディスクイメージをUSBメモリに書き込む
 
-         dd if=MateriAppsLive-1.0.hybrid.iso of=/dev/sdb bs=4m
+          dd if=MateriAppsLive-1.4.hybrid.iso of=/dev/sdb bs=4M
 
-   となる.
+    * Mac OS Xの場合
+
+            diskutil list
+
+      で、デバイス名を確認する(ここでは /dev/disk1 とする)。書き込む前に /dev/disk1s1 を unmount する
+
+          diskutil umount /dev/disk1s1
+
+      次に dd を用いて、ISOディスクイメージをUSBメモリに書き込む (bs=4m の m が小文字であることに注意)
+
+          dd if=MateriAppsLive-1.4.hybrid.iso of=/dev/disk1 bs=4m
 
 4. persistence用パーティションを作成するためにfdiskを起動
 
