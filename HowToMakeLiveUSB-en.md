@@ -44,7 +44,7 @@
             Device    Boot      Start         End      Blocks   Id  System 
             /dev/sdb1   *           1        1014     1573712   17  Hidd HPFS/NTFS
 
-      3. Make a persistent partition (/dev/sdb2) after /dev/sdb1. (「n」→「p」→「1015」→リターン)
+      3. Make a persistent partition (/dev/sdb2) after /dev/sdb1. (「n」→「p」→「1015」→Return)
       4. Write the partition table into the USB by pusshing w key, and exit from fdisk.
       5. Make ext4 file system.
 
