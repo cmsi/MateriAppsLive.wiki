@@ -43,7 +43,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 * Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
 * アプリケーション(太字のものがCMSIの公開アプリ)
-    * ABINIT, __AkaiKKR__ (旧Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
+    * ABINIT, __AkaiKKR__, __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
 * アプリケーション(セットアップツールのみ)
     * __GAMESS__
 * 可視化ツール
@@ -59,7 +59,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
-### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
+### <a name="akaikkr"></a>AkaiKKR
 
 1. セットアップ方法
 
@@ -117,7 +117,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
             /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
    
        "Molecule types in topology file: ETHANOL SOL" と出て, 溶質はどちらか聞かれるので, ethanol と入力. soln ディレクトリと refs ディレクトリが出来ます. 
-   3. 溶媒系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
+   3. 溶液系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
 
             cd soln
             /usr/share/ermod/tools/gromacs/gen_input --traj ../solution_run.xtc --log ../solution_run.log
@@ -211,7 +211,7 @@ http://loto.sourceforge.net/feram/ がホームページです．
           
       アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成されます. 計算結果は, アウトプットはテキストファイルで開く事で確認できます. 内容は, 計算条件, 原子座標, 基底関数, SCF 繰り返し計算過程, 軌道エネルギー, 軌道係数です.
       
-   3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LIMO.vtk)を作成
+   3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LUMO.vtk)を作成
    
             smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
             smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO

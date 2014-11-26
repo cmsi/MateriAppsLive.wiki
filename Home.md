@@ -1,11 +1,11 @@
 Welcome to the MateriApps LIVE! wiki!
 
-* ユーザ向け情報
-    * [Getting Started / はじめの一歩](wiki/GettingStarted)
+* For Users/ ユーザ向け情報
+    * [Getting Started (in English)](wiki/GettingStarted-en) / [はじめの一歩(日本語)](wiki/GettingStarted)
     * [Using MateriApps LIVE! by VMware Player](wiki/Using-MateriApps-LIVE!-by-VMWare)
-    * [USBの作成方法](wiki/HowToMakeLiveUSB)
+    * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
     * [Tips for using MateriApps LIVE!](wiki/tips)
-    * アプリケーション毎の情報
+    * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
       * [feram](wiki/feram)
@@ -13,7 +13,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [xTAPP & TAPIOCA](wiki/xTAPPTapioca)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
-* 開発者向け情報
+* For Developers / 開発者向け情報
     * [Debian Liveの初期設定](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
     * [各アプリケーションパッケージのビルド方法](wiki/BuildApplicationPackages)
