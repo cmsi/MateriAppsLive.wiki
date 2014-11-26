@@ -1,4 +1,4 @@
-#Using MateriApps LIVE! by VMware Player
+#VMware PlayerでのMateriApps LIVE!の利用方法
 
 MateriApps LIVE!をVMware Playerで使用する方法に関して説明しています。
 
