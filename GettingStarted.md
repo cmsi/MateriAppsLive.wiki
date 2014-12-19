@@ -83,7 +83,8 @@ MateriApps LIVE! には下記のソフトがインストールされています
 ### <a name="alps"></a>ALPS
 
 1. チュートリアル: /usr/share/alps/tutorials にサンプルファイルが格納されています.
-2. 実行例
+2. 実行例 ([チュートリアル MC-02 古典MC、looper QMCコードによる磁化率の計算](http://alps.comp-phys.org/mediawiki/index.php/ALPS_2_Tutorials:MC-02_Susceptibilities/ja))
+
     1. チュートリアルをコピー
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
