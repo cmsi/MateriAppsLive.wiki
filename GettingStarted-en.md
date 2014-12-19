@@ -83,7 +83,7 @@ For more detailed information, please look at "[AkaiKKR Information](https://git
 ### <a name="alps"></a>ALPS
 
 1. Tutorials: Sample files are available in /usr/share/alps/tutorials
-2. Example
+2. Example ([Tutorial MC-02 Calculating magnetic susceptibilities by the classical MC and looper QMC codes](http://alps.comp-phys.org/mediawiki/index.php/ALPS_2_Tutorials:Overview))
     1. Copy tutorial files
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
