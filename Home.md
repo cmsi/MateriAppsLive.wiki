@@ -2,7 +2,8 @@ Welcome to the MateriApps LIVE! wiki!
 
 * For Users/ ユーザ向け情報
     * [Getting Started (in English)](wiki/GettingStarted-en) / [はじめの一歩(日本語)](wiki/GettingStarted)
-    * [Using MateriApps LIVE! by VMware Player](wiki/Using-MateriApps-LIVE!-by-VMWare)
+    * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-by-VMWare)
+    * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-VirtualBox)
     * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
     * [Tips for using MateriApps LIVE!](wiki/tips)
     * Information of each application / アプリケーション毎の情報
