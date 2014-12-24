@@ -3,7 +3,7 @@
 MateriApps LIVE!をVMware Playerで使用する方法に関して説明しています。
 
 1. [VMware PlayerのLive起動](#boot)
-2. [VMWareへのインストール](#install)
+2. [VMWare　Playerへのインストール](#install)
 
 ## <a name="boot"></a>1. VMware PlayerのLive起動
 
@@ -40,7 +40,7 @@ MateriApps LIVE!をVMware Playerで使用する方法に関して説明してい
 以上が、VMware Playerを使ったMateriApps LIVE!の起動方法となります。
 
 
-## <a name="install"></a>2. VMWareへのインストール
+## <a name="install"></a>2. VMWare Playerへのインストール
 1. VMware Player上でMateriApps LIVE!をライブ起動します。
 ![fig10](MALIVE-install-1.png)
 
