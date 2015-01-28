@@ -67,7 +67,7 @@ cp -rp development/MateriAppsLive/ermod/debian ermod-0.2.4
 cd ermod-0.2.4
 dpkg-buildpackage
 cd ..
-reprepro --ask-passphrase -Vb $HOME/apt include wheezy feram_0.22.04-1.dsc
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy ermod-0.2.4-1.dsc
 ```
 
 ## <a name="feram"></a>feram (0.22.04へのアップデート)
@@ -83,6 +83,22 @@ dch -v 0.22.04-1 # debian/changelog を適宜修正
 dpkg-buildpackage # make check に一時間以上かかる
 cd ..
 reprepro --ask-passphrase -Vb $HOME/apt include wheezy feram_0.22.04-1.dsc
+```
+
+## <a name="xtapp"></a>xtapp
+
+```sh
+cd development/MateriAppsLive
+git checkout xtapp
+cd $HOME
+wget http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/pool/main/x/xtapp/xtapp_140916.orig.tar.gz
+rm -rf xtapp
+tar zxf xtapp_140916.orig.tar.gz
+cp -rp development/MateriAppsLive/xtapp/debian xtapp
+cd xtapp
+dpkg-buildpackage
+cd ..
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy xtapp_140916-3_amd64.changes
 ```
 
 ## <a name="live"></a>materiappslive
