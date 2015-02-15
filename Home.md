@@ -12,6 +12,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [feram](wiki/feram)
       * [GAMESS](wiki/GAMESS)
       * [xTAPP & TAPIOCA](wiki/xTAPPTapioca)
+    * [MateriApps LIVE!アプリケーションを通常のDebian Wheezy (amd64)にインストールする方法](wiki/UsingMateriAppsInDebianWheezy)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
 * For Developers / 開発者向け情報
