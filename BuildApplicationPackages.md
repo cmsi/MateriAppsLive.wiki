@@ -70,19 +70,19 @@ cd ..
 reprepro --ask-passphrase -Vb $HOME/apt include wheezy ermod-0.2.4-1.dsc
 ```
 
-## <a name="feram"></a>feram (0.22.04へのアップデート)
+## <a name="feram"></a>feram (0.22.06へのアップデート)
 
 ```sh
 cd development/MateriAppsLive
 git checkout feram
-wget -O - http://sourceforge.net/projects/loto/files/feram/feram-0.22.04/feram-0.22.04.tar.xz/download | xzcat | gzip -c > feram_0.22.04.orig.tar.gz
-tar zxf feram_0.22.04.orig.tar.gz
-mv feram-0.22.04/* feram
+wget -O - http://sourceforge.net/projects/loto/files/feram/feram-0.22.06/feram-0.22.06.tar.xz/download | xzcat | gzip -c > feram_0.22.06.orig.tar.gz
+tar zxf feram_0.22.06.orig.tar.gz
+mv feram-0.22.06/* feram
 cd feram
-dch -v 0.22.04-1 # debian/changelog を適宜修正
+dch -v 0.22.06-1 # debian/changelog を適宜修正
 dpkg-buildpackage # make check に一時間以上かかる
 cd ..
-reprepro --ask-passphrase -Vb $HOME/apt include wheezy feram_0.22.04-1.dsc
+reprepro --ask-passphrase -Vb $HOME/apt include wheezy feram_0.22.06-1.dsc
 ```
 
 ## <a name="xtapp"></a>xtapp
