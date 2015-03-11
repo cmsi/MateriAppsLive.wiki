@@ -17,4 +17,8 @@ MateriApps LIVE! Release 1.4 (Sep. 2014)
 
 * MacBook Air (Early 2008（初代）)：×（USBからブート不可。外部メディアからのブートは（純正の）DVDドライブからのみ可能か。）
 
+MateriApps LIVE! Release 1.5 (Mar. 2015)
+
+* MacBook Pro (Retina, 13-inch, Late 2012)：◯ (解像度変更のオプション vga=0x37e を追加する必要性あり)
+
 情報をお待ちしています
