@@ -19,6 +19,6 @@ MateriApps LIVE! Release 1.4 (Sep. 2014)
 
 MateriApps LIVE! Release 1.5 (Mar. 2015)
 
-* MacBook Pro (Retina, 13-inch, Late 2012)：◯ (解像度変更のオプション vga=0x37e を追加する必要性あり)
+* MacBook Pro (Retina, 13-inch, Late 2012)：◯ (解像度変更のオプション vga=0x37e を追加する必要性あり。無線LANが使えない。)
 
 情報をお待ちしています
