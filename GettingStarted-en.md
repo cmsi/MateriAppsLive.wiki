@@ -44,7 +44,7 @@ The following applications are installed in MateriApps Live!:
 
 * Debian GNU/Linux basic system (including LXDE desktop, Japanese environment)
 * Applications (bold texts represent the applications introduced on the CMSI website.)
-    * ABINIT, __AkaiKKR__ (former Machikaneyama), __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
+    * ABINIT, __AkaiKKR__ (former Machikaneyama), __ALPS__, CP2K, __feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
 * Application (a setup tool)
     * __GAMESS__
 * Visualization tools

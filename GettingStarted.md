@@ -43,7 +43,7 @@ MateriApps LIVE! には下記のソフトがインストールされています
 
 * Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
 * アプリケーション(太字のものがCMSIの公開アプリ)
-    * ABINIT, __AkaiKKR__, __ALPS__, CP2K, __Feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
+    * ABINIT, __AkaiKKR__, __ALPS__, CP2K, __feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
 * アプリケーション(セットアップツールのみ)
     * __GAMESS__
 * 可視化ツール

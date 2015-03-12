@@ -35,7 +35,7 @@ $ sudo aptitude update
 
 5. 準備完了
 
-6. 例えば Feram をインストールするには、以下のように実行すればよい
+6. 例えば feram をインストールするには、以下のように実行すればよい
    ```sh
 $ sudo aptitude install ferm
 ```
