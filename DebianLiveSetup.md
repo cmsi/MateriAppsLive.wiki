@@ -5,6 +5,7 @@
 * live-buildと関連ツール
 
         # apt-get install live-build live-boot live-config
+        # apt-get install cdbs debhelper devscripts
 
 * キャッシュ
 
@@ -16,7 +17,8 @@
 
 * 開発環境
 
-        # apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion
+        # apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion libsqlite3-dev liblapack-dev
+        # apt-get install python-h5py python-numpy python-matplotlib python-scipy
 
 * ドキュメント環境
 
