@@ -9,13 +9,6 @@ sudo aptitude update
 sudo aptitude full-upgrade
 ```
 
-## 必要パッケージのインストール
-
-```sh
-sudo aptitude install cdbs debhelper devscripts
-sudo aptitude install build-essential cmake-curses-gui libhdf5-serial-dev libboost-all-dev libfftw3-dev python-h5py python-numpy python-matplotlib python-scipy gfortran openmpi-bin libsqlite3-dev liblapack-dev
-```
-
 ## <a name="akaikkr"></a>AkaiKKR (20140704-1)
 
 ```sh
