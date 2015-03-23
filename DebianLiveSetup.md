@@ -5,7 +5,7 @@
 * live-buildと関連ツール
 
         # apt-get install live-build live-boot live-config
-        # apt-get install cdbs debhelper devscripts
+        # apt-get install cdbs debhelper devscripts quilt
 
 * キャッシュ
 
