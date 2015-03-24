@@ -14,14 +14,14 @@ sudo aptitude full-upgrade
 ```sh
 cd $HOME/development/MateriAppsLive
 git checkout akaikkr
-cp $HOME/debian-sources/akaikkr_20130914.orig.tar.gz .
+cp $HOME/Debian/debian-sources/akaikkr_20130914.orig.tar.gz .
 tar zxf ../akaikkr_20130914.orig.tar.gz
 mv akaikkr_20130914.orig/* akaikkr
 cd akaikkr
 quilt push
-dpkg-buildpackage
+dpkg-buildpackage -b
 cd ..
-reprepro --ask-passphrase -Vb $HOME/apt includedeb wheezy akaikkr_20130914-1_amd64.deb
+sh $HOME/Debian/reprepro.sh akaikkr_20130914-1_*.changes
 ```
  
 ## <a name="alps"></a>ALPS (20140623-r7482)
