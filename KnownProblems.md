@@ -4,7 +4,7 @@
 
          LANG=C paraview
 
-  A2: MateriApps LIVE! 1.4 では修正されています
+  A2: MateriApps LIVE! 1.4 以降では修正済
 
 * Q: 少し古い MacBook、iMac では USB からブートできない
 
