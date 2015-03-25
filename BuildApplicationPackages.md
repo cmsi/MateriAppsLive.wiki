@@ -108,3 +108,9 @@ dpkg-buildpackage
 cd ..
 reprepro --ask-passphrase -Vb $HOME/apt include wheezy materiappslive_20140718-1_amd64.changes
 ```
+
+## all package のアップデート
+
+```sh
+sh $HOME/Debian/repos-sync.sh
+```
