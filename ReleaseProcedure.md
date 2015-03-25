@@ -7,20 +7,20 @@
 git checkout -b release-1.0 develop
 ```
 * live/materiapps_versionにバージョン番号を設定し、commit
-* MateriApps LIVE!をビルドし、テスト・修正を行う
+* MateriApps LIVE! (64bit, 32bit)をビルドし、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
 
 ## リリース
 
 * README.mdをアップデート、commit
-* 公開版ISOイメージを作成、SourceForgeへアップロード
+* 公開版ISOイメージ(64bit, 32bit)を作成、SourceForgeへアップロード
   - Webインターフェースでフォルダ(例: Release-1.0)を作成
   - rsync を使ってアップロード. 例) 
 
      ```sh
-rsync -avP -e ssh MateriAppsLive-1.0.hybrid.iso frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
+rsync -avP -e ssh MateriAppsLive-1.7-*.hybrid.iso frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
 ```
-  - ISOイメージファイル名: MateriAppsLive-(バージョン).hybrid.iso
+  - ISOイメージファイル名: MateriAppsLive-(バージョン)-(アーキテクチャ).hybrid.iso
   - リリースノート(README.md)をWebインターフェースを用いて同じフォルダにアップロード
 
 * masterにマージしtagを付ける. 例)
