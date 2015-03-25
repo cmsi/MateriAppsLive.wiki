@@ -21,7 +21,7 @@ $ sudo aptitude update
 
    ```sh
 $ wget http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
-# sudo dpkg -i materiapps-keyring_20150214-1_all.deb
+$ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
 ```
 
 4. 再度、Debian パッケージのリストを更新
@@ -38,4 +38,3 @@ $ sudo aptitude update
    ```sh
 $ sudo aptitude install feram
 ```
-
