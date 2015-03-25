@@ -20,10 +20,9 @@ $ sudo aptitude update
 3. MateriApps LIVE!のGPG公開鍵をインストール
 
    ```sh
-$ sudo aptitude install materiapps-keyring
+$ wget http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
+# sudo dpkg -i materiapps-keyring_20150214-1_all.deb
 ```
-
-   実行すると"Untrusted packageをインストールしてよいか？"と聞いてくるので、"Yes"と答える
 
 4. 再度、Debian パッケージのリストを更新
 
@@ -37,7 +36,6 @@ $ sudo aptitude update
 
 6. 例えば feram をインストールするには、以下のように実行すればよい
    ```sh
-$ sudo aptitude install ferm
+$ sudo aptitude install feram
 ```
-
 
