@@ -4,8 +4,9 @@
 
 1. https://www.virtualbox.org/wiki/Downloads から最新の「VirtualBox」をダウンロード・インストール
 2. MateriApps LIVE!のOVAイメージ(*.ova)をハードディスクにダウンロードする
-3. OVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+3. ダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 4. インポート完了後、「起動」
+5. ユーザ名: user パスワード: live でログインする
 
 ### ISOイメージを使う方法
 
