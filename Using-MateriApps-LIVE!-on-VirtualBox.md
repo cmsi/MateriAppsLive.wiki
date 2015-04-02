@@ -14,6 +14,8 @@
     4. 「自動マウント」「永続化する」をチェックし、「OK」。
     5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/mnt/sf_... の下に見える
 
+* [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki/)
+
 ### ISOイメージを使う方法
 
 1. https://www.virtualbox.org/wiki/Downloads から最新の「VirtualBox」をダウンロード・インストール
