@@ -18,17 +18,17 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 
 ## USBに含まれるファイル
 
-* VirtualBox-*-OSX.dmg : [VirtualBox](https://www.virtualbox.org)インストーラ for Mac OS X
-* VirtualBox-*-Win.exe : [VirtualBox](https://www.virtualbox.org)インストーラ for Windows
-* MateriAppsLive-ltx-*-x86_64.ova : VirtualBox仮想ディスクイメージ(64bit版)
-* MateriAppsLive-ltx-*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
+* VirtualBox-\*-OSX.dmg : [VirtualBox](https://www.virtualbox.org)インストーラ for Mac OS X
+* VirtualBox-\*-Win.exe : [VirtualBox](https://www.virtualbox.org)インストーラ for Windows
+* MateriAppsLive-ltx-\*-x86_64.ova : VirtualBox仮想ディスクイメージ(64bit版)
+* MateriAppsLive-ltx-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
 * README.html : このファイル
 * github.css : HTMLスタイルファイル
 
 ## セットアップ
 
 1. VirtualBoxインストーラを起動し、インストール
-2. MateriAppsLive-ltx-*-x86_64.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック。(64bit版仮想ディスクイメージでうまくいかない場合には、32bit版 MateriAppsLive-ltx-*-i386.ova を試してみてください)
+2. MateriAppsLive-ltx-\*-x86_64.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック。(64bit版仮想ディスクイメージでうまくいかない場合には、32bit版 MateriAppsLive-ltx-\*-i386.ova を試してみてください)
 4. インポート完了後、「起動」
 5. ユーザ名: user パスワード: live でログインする
 
