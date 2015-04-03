@@ -34,6 +34,10 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
+## 終了の方法
+
+1. 画面右下の赤いボタンをクリックしたのち、「Shutdown」ボタンを押す
+
 ## ホストOS (Mac OS X あるいは Windows)と MateriApps LIVE! との間でファイルをやりとりする
 
 1. VirtualBoxマネージャーWindowを開き、MateriAppsLive を選択、「設定」をクリック
