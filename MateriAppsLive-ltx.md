@@ -40,6 +40,12 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 4. 「自動マウント」「永続化する」をチェックし、「OK」をクリック
 5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/media/sf_... の下に見える (...の箇所は、ホストOSのフォルダー名)
 
+## 日本語入力の方法
+
+1. 適当なアプリケーションを起動(leafpad等)する
+2. 画面右下の CPU Usage Monitor グラフのすぐ右にあるアイコンをクリックして、出現したメニューから Mozc をクリック
+3. Shift+space (もしくは、半角/全角キー)で日本語入力/英語入力を切り替えられる
+
 ## 参考資料
 
 * MateriApps LIVE!はじめの一歩 https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted
