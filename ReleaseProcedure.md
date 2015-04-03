@@ -21,7 +21,8 @@ git checkout -b release-1.0 develop
 rsync -avP -e ssh MateriAppsLive-1.7-*.hybrid.iso frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
 ```
   - ISOイメージファイル名: MateriAppsLive-(バージョン)-(アーキテクチャ).hybrid.iso
-  - リリースノート(README.md)をWebインターフェースを用いて同じフォルダにアップロード
+  - リリースノート(README.md)をWebインターフェースを用いてアップロード
+  - Default Download を変更
 
 * masterにマージしtagを付ける. 例)
 
@@ -46,7 +47,7 @@ git push origin master
 git push origin 1.0
 git push origin :release-1.0
 ```
-* MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート
+* MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート (ダウンロードリンクの修正も忘れずに)
 * MateriAppsのニュース更新、Forum告知
 * Twitterで告知
 
