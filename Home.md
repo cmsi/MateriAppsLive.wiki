@@ -15,6 +15,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [MateriApps LIVE!アプリケーションを通常のDebian Wheezy (amd64)にインストールする方法](wiki/UsingMateriAppsInDebianWheezy)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
+    * [MateriAppsLive-ltxについて](wiki/MateriAppsLive-ltx)
 * For Developers / 開発者向け情報
     * [Debian Liveの初期設定](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
