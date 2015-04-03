@@ -6,11 +6,12 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 
 ## USBに含まれるファイル
 
-* README.html: このファイル
 * VirtualBox-4.3.26-98988-OSX.dmg : Oracle VM VirtualBox インストーラ for Mac OS X
 * VirtualBox-4.3.26-98988-Win.exe : Oracle VM VirtualBox インストーラ for Windows
 * MateriAppsLive-ltx-1.6-x86_64.ova : VirtualBox仮想ディスクイメージ(64bit版)
 * MateriAppsLive-ltx-1.6-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
+* README.html : このファイル
+* github.css : HTMLスタイルファイル
 
 ## セットアップ
 
