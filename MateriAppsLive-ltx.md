@@ -34,7 +34,7 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 
 ## ホストOS (Mac OS X あるいは Windows)と MateriApps LIVE! との間でファイルをやりとりする
 
-1. VirtualBoxマネージャーWindowを開、MateriAppsLive を選択、「設定」をクリック
+1. VirtualBoxマネージャーWindowを開き、MateriAppsLive を選択、「設定」をクリック
 2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
 3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
 4. 「自動マウント」「永続化する」をチェックし、「OK」をクリック
