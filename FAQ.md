@@ -1,6 +1,16 @@
 # FAQ よくある質問
 
-* キーボード・入力
+* ログイン関連
+  * ログインやスクリーンセーバーからの復帰に必要なユーザ名とパスワードが分からない
+
+         username: user
+         password: live
+
+  * MateriApps LIVE!の終了方法は
+
+    画面右下の赤いボタンをクリックしたのち、「Shutdown」ボタンを押す
+
+* キーボード・入力関連
   * 起動後にキーボードのレイアウトを日本語に変更したい
 
          setxkbmap -layout jp
@@ -13,7 +23,9 @@
 
          setxkbmap -option ctrl:swapcaps
 
-* アカウント情報 (スクリーンセーバーから復帰するには以下のパスワードを入力する)
+  * 日本語入力の方法(viの場合)
+    1. 画面右下の CPU Usage Monitor グラフのすぐ右にあるアイコンをクリックして、出現したメニューから Mozc を選択
+    2. Shift+space (もしくは、半角/全角キー)で日本語入力/英語入力を切り替えられる
+    * vi内で日本語を入力するには、あらかじめ英語入力で "I" (Insert Mode)に切り替えておく必要があることに注意
 
-         username: user
-         password: live
+  * 日本語入力の方法(emacsの場合)
