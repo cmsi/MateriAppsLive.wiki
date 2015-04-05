@@ -1,12 +1,15 @@
-* 起動後にキーボードのレイアウトを日本語に変更する
+# FAQ よくある質問
+
+* キーボード・入力
+  * 起動後にキーボードのレイアウトを日本語に変更したい
 
          setxkbmap -layout jp
 
-* 起動後にキーボードのレイアウトを英語に変更する
+  * 起動後にキーボードのレイアウトを英語に変更したい
 
          setxkbmap -layout us
 
-* キーボードの CapsLock と Control を入れ替える
+  * キーボードの CapsLock と Control を入れ替えたい
 
          setxkbmap -option ctrl:swapcaps
 
