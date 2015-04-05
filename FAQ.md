@@ -2,9 +2,8 @@
 
 * ログイン関連
   * ログインやスクリーンセーバーからの復帰に必要なユーザ名とパスワードが分からない
-
-         username: user
-         password: live
+    * Login (ユーザ名): ```user```
+    * Password (パスワード): ```live```
 
   * MateriApps LIVE!の終了方法が分からない
 
