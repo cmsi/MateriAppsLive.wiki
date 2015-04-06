@@ -24,6 +24,8 @@
 
          setxkbmap -option ctrl:swapcaps
 
+***
+
 * 日本語入力
   * viで日本語入力したい
     1. 画面右下の CPU Usage Monitor グラフのすぐ右にあるアイコンをクリックして、出現したメニューから Mozc を選択
