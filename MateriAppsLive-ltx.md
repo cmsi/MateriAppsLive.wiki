@@ -4,22 +4,22 @@
 
 MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)に日本語LaTeX環境を追加した VirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、LaTeX、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
- * MateriAppsとは?
+ * [MateriApps](http://ma.cms-initiative.jp)とは?
 
-    日本国内において、計算物質科学シミュレーションのための、高性能・高精度な手法・ソフトウェアが数多く開発されています。しかしながら、実験家・企業研究者にその存在が伝わっておらず、主として海外製の公開ソフトウェア・商用ソフトウェアが使われているのが現状です。物質科学シミュレーションのポータルサイトMateriAppsでは、これまでにあまり知られていなかった国内外で開発された物質科学アプリケーション、あるいは今後開発されるアプリケーションを紹介しています。特に、公開されているソフトウェアについては、充実したマニュアル・チュートリアルなど、利用者が直接ダウンロードして気軽に試すことのできる環境を提供しています。
+    日本国内において、計算物質科学シミュレーションのための、高性能・高精度な手法・ソフトウェアが数多く開発されています。しかしながら、実験家・企業研究者にその存在が伝わっておらず、主として海外製の公開ソフトウェア・商用ソフトウェアが使われているのが現状です。物質科学シミュレーションのポータルサイトMateriAppsでは、これまでにあまり知られていなかった国内外で開発された物質科学アプリケーション、あるいは今後開発されるアプリケーションを紹介しています。
 
- * MateriApps LIVE!とは?
+ * [MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)とは?
 
-    公開ソフトウェアを試そうとしたとき、ソフトウェアのインストールそのものが大きな障害となっているのも事実です。CMSIでは、国内の代表的なスーパーコンピュータへの代表的なアプリケーションのインストールなども進めていますが、必ずしも全ての人々がそのような環境を利用できるわけではありません。MateriApps LIVE!は、手持ちのノートPCなどを用いて、気軽に計算物質科学アプリケーションを試せる環境を提供します。MateriAppsアプリケーション、OS (Debian GNU/Linux)、エディタ、可視化ツールなど、チュートリアルを始めるのに必要な環境が全て一つのイメージファイルに収められており、USBメモリや仮想マシンからブートするだけで簡単に使うことができます。
+    公開ソフトウェアを試そうとしたとき、ソフトウェアのインストールそのものが大きな障害となっているのも事実です。MateriApps LIVE!は、手持ちのノートPCなどを用いて、気軽に計算物質科学アプリケーションを試せる環境を提供します。MateriAppsアプリケーション、OS (Debian GNU/Linux)、エディタ、可視化ツールなど、チュートリアルを始めるのに必要な環境が全て一つのイメージファイルに収められており、USBメモリや仮想マシンからブートするだけで簡単に使うことができます。
 
- * VirtualBox とは?
+ * [VirtualBox](https://www.virtualbox.org)とは?
 
-    オープンソースの仮想化ソフトウェア。Mac OS XやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができる。サポートされるホストOSはLinux、Mac OS X、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、Mac OS X、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作する。GNU General Public License (GPL) Version2の下で公開・配布されている。
+    オープンソースの仮想化ソフトウェア。Mac OS XやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、Mac OS X、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、Mac OS X、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
 
 ## USBに含まれるファイル
 
-* VirtualBox-\*-OSX.dmg : [VirtualBox](https://www.virtualbox.org)インストーラ for Mac OS X
-* VirtualBox-\*-Win.exe : [VirtualBox](https://www.virtualbox.org)インストーラ for Windows
+* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for Mac OS X
+* VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
 * MateriAppsLive-ltx-\*-x86_64.ova : VirtualBox仮想ディスクイメージ(64bit版)
 * MateriAppsLive-ltx-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
 * README.html : このファイル
