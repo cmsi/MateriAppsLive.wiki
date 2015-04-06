@@ -46,5 +46,3 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 
 * MateriApps LIVE!: FAQ よくある質問 https://github.com/cmsi/MateriAppsLive/wiki/FAQ
 * MateriApps LIVE!: はじめの一歩 https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted
-* MateriApps - 物質科学シミュレーションのポータルサイト http://ma.cms-initiative.jp/ja
-* VirtualBox https://www.virtualbox.org
