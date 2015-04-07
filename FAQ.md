@@ -3,6 +3,7 @@
 * [ログイン・ログアウト](#login)
 * [キーボード](#keyboard)
 * [日本語入力](#japanese)
+* [ターミナル](#terminal)
 
 ***
 
@@ -44,3 +45,9 @@
     2. Ctrl + \\ (バックスラッシュ) を入力
     3. "Input method: " ときかれるので、"japanese" と入力 ("j" と打ったのち TAB で補完できる)
     4. Ctrl + \\ (バックスラッシュ) で日本語入力/英語入力を切り替えられる
+
+***
+
+* <a name="terminal"></a>ターミナル
+  * メニューには、Xterm, UXTerminal, LXTerminal, Terminal などたくさんの種類のターミナルがあるが、どれを使えばよいか？
+    * Accessories の中にある LXTerminal がフォントなどがきれいでおすすめ
