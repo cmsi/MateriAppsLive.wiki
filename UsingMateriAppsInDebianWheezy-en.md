@@ -1,5 +1,5 @@
-How to Install MateriApps LIVE! Applications onto Debian Wheezy
-===============================================================
+How to Install MateriApps LIVE! Applications into Normal Debian Wheezy
+======================================================================
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy)\]
 
