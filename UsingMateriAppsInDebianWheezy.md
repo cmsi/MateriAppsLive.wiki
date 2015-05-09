@@ -1,4 +1,4 @@
-MateriApps LIVE!アプリケーションを通常のDebian Wheezyにインストールする方法
+MateriAppsアプリケーションを通常のDebian Wheezyにインストールする方法
 ===================================================================================
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy-eb)/日本語\]
