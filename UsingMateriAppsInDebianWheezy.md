@@ -1,6 +1,8 @@
 MateriApps LIVE!アプリケーションを通常のDebian Wheezyにインストールする方法
 ===================================================================================
 
+\[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy-eb)/日本語\]
+
 1. /etc/apt/sources.listに以下の3行を追加
 
    ```
@@ -32,9 +34,7 @@ $ sudo aptitude update
 
    今回は警告は出ないはず
 
-5. 準備完了
-
-6. MateriAppsアプリケーションのインストール例
+5. MateriAppsアプリケーションのインストール例
    1. alps
 
       ```sh
