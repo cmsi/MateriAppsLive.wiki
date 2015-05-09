@@ -1,4 +1,4 @@
-MateriApps LIVE!アプリケーションを通常のDebian Wheezy (amd64)にインストールする方法
+MateriApps LIVE!アプリケーションを通常のDebian Wheezyにインストールする方法
 ===================================================================================
 
 1. /etc/apt/sources.listに以下の3行を追加
@@ -34,7 +34,14 @@ $ sudo aptitude update
 
 5. 準備完了
 
-6. 例えば feram をインストールするには、以下のように実行すればよい
-   ```sh
+6. MateriAppsアプリケーションのインストール例
+   1. alps
+
+      ```sh
+$ sudo aptitude install task-alps
+```
+   2. feram
+
+      ```sh
 $ sudo aptitude install feram
 ```
