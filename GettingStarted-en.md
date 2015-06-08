@@ -118,7 +118,7 @@ For more detailed information, please look at "[ALPS Information](https://github
 
              /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
 
-       User is asked which molecule is the solute. In the example case, ethanol is the solute, so you should type "ethanol". You can find new directories named "soln" and "refs".
+       User is asked which molecule is the solute. In the example case, ethanol is the solute, so you should type "Ethanol". You can find new directories named "soln" and "refs".
    3. Calculate an energy distribution function between solute and solvent from the MD trajectory in solution system (including ethanol and water).
    
             cd soln
