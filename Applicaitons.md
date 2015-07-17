@@ -1,13 +1,18 @@
 # MateriApps LIVE! に含まれるアプリケーションとツール
 
 ### 電子状態計算(固体物理分野)
-* AkaiKKR
+* AkaiKKR ([AkaiKKR @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr))
 
-  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ。広範な物理系に対して密度汎関数法に基づく電子状態計算・バンド計算を行う。結晶などの周期系だけでなく、コヒーレントポテンシャル近似(CPA)を用いて不純物系や不規則置換合金、混晶といった不規則系の電子状態・磁性の計算を行うことが可能。([MateriAppsへ](http://ma.cms-initiative.jp/ja/listapps/akaikkr/akaikkr))
+  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ。広範な物理系に対して密度汎関数法に基づく電子状態計算・バンド計算を行う。結晶などの周期系だけでなく、コヒーレントポテンシャル近似(CPA)を用いて不純物系や不規則置換合金、混晶といった不規則系の電子状態・磁性の計算を行うことが可能 
 
-  This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
+  ライセンス: 本MateriApps LIVE!に含まれるバイナリは、試用環境として著者の許諾を得た上で配布されています。本格的に利用する場合は、AkaiKKR公式ページからユーザ登録の上、最新版ソースコードをダウンロードの上、ご利用ください
 
-* OpenMX
+* OpenMX ([OpenMX @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/openmx))
+
+  原子局在基底と擬ポテンシャルを用いた第一原理計算プログラム。結晶・界面・溶液などの広範な物理系に対して、局在基底を利用した高速の電子状態計算を行う。大規模系に対して分子動力学計算や構造最適化を速やかに実行でき、ハイブリッド並列も実装する。ノンコリニア磁性や非平衡グリーン関数法による電気伝導計算にも対応。
+
+  ライセンス: GNU-GPL
+
 * Quantum ESPRESSO
 * xTAPP
 
