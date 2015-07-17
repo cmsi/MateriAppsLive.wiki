@@ -5,7 +5,7 @@
 
   グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)]
 
-  注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、AkaiKKR 公式ページからユーザ登録(無料)の上ご利用ください
+  注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
 
 * OpenMX
 
