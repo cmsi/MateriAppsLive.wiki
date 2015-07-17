@@ -1,35 +1,32 @@
 # MateriApps LIVE! に含まれるアプリケーションとツール
 
 ### 電子状態計算(固体物理分野)
-* AkaiKKR ([AkaiKKR @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr))
 
-  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ。広範な物理系に対して密度汎関数法に基づく電子状態計算・バンド計算を行う。結晶などの周期系だけでなく、コヒーレントポテンシャル近似(CPA)を用いて不純物系や不規則置換合金、混晶といった不規則系の電子状態・磁性の計算を行うことが可能 
+* AkaiKKR
 
-  ライセンス: 本 MateriApps LIVE! に含まれるバイナリは、試用環境として著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、AkaiKKR 公式ページからユーザ登録の上、最新版ソースコードをダウンロードの上、ご利用ください
+  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)]
 
-  パッケージ名: akaikkr
+  注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、AkaiKKR 公式ページからユーザ登録(無料)の上ご利用ください
 
-* OpenMX ([OpenMX @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/openmx))
+* OpenMX
 
-  原子局在基底と擬ポテンシャルを用いた第一原理計算プログラム。結晶・界面・溶液などの広範な物理系に対して、局在基底を利用した高速の電子状態計算を行う。大規模系に対して分子動力学計算や構造最適化を速やかに実行でき、ハイブリッド並列も実装する。ノンコリニア磁性や非平衡グリーン関数法による電気伝導計算にも対応
-
-  パッケージ名: openmx
+  原子局在基底と擬ポテンシャルを用いた第一原理計算プログラム... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/openmx)]
 
 * Quantum ESPRESSO
 
-  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ。広範な物理系に対して、密度汎関数法に基づく電子状態計算を高精度で行うことができる。基本プログラムのほかに多数のコアパッケージ・プラグインが含まれ、無償ながら研究・開発に利用できる多く充実した機能を持つ。MPIによる並列計算にも対応している
-
-  パッケージ名: quantum-espresso
+  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/quantum-espresso)]
 
 * xTAPP
 
-  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ。金属、半導体、酸化物、表面・界面など広範な対象に対して、バンド計算・電子状態計算を高精度で行うことができる。出入力の補助ツール・可視化プログラムが整備されているほか、OpenMP・MPI・GPGPUに対応しており京コンピュータを含む超高並列型計算機で利用可能
+  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/xtapp)]
 
 ### 電子状態計算(量子化学分野)
 
 * GAMESS
 
+  非経験的量子化学計算を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/gamess_us)]
   
+  注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[GAMESS 公式ページ](http://www.msg.chem.iastate.edu/gamess/download.html)からユーザ登録を行い、ダウンロードパスワードを取得した上で、自動インストールスクリプト(gamess-setup)を起動してください
 
 * SMASH
 
