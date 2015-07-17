@@ -1,4 +1,4 @@
-# MateriApps LIVE! に含まれるアプリケーションとツール
+# MateriApps LIVE! に含まれる物質科学アプリケーションとツール
 
 ### 電子状態計算(固体物理分野)
 * AkaiKKR
