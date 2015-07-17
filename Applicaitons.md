@@ -1,7 +1,6 @@
 # MateriApps LIVE! に含まれるアプリケーションとツール
 
 ### 電子状態計算(固体物理分野)
-
 * AkaiKKR
 
   グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)]
@@ -21,7 +20,6 @@
   擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/xtapp)]
 
 ### 電子状態計算(量子化学分野)
-
 * GAMESS
 
   非経験的量子化学計算を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/gamess_us)]
@@ -30,32 +28,51 @@
 
 * SMASH
 
-  オープンソースの大規模並列量子化学計算ソフトウェア。ナノサイズ分子のエネルギー及び最適化構造を、分割せずにまるごと計算することが可能。利用できる環境は「京」コンピュータからPCまでで、シンプルなインプット、実行方法が特徴。さらに、頻繁に用いられるルーチンを容易に抜き出せるプログラム構造になっている
-
+  オープンソースの大規模並列量子化学計算ソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/smash)]
+  
 ### 分子動力学計算
-
 * ERmod
+
+  ソフト分子集団系の自由エネルギーを計算するソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/ermod)
 
 * Gromacs
 
+  生体分子向けにデザインされたオープンソースの分子動力学パッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/gromacs)]
+
 ### 強相関系・有効模型計算
 * ALPS
-* feram ([feram @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/feram))
 
-  強誘電体を対象とした高速分子動力学シミュレーター。双極子相互作用を効率よく取り扱うことで、原子変位に関する分子動力学計算を高速に行うことができる。バルクの強誘電体はもとより、FeRAM（強誘電体ランダムアクセスメモリ）などの応用上重要となる厚さ数百nmまでの強誘電体薄膜キャパシタの物性を、形状や不活性層の効果などを制御しながらシュミレーションを行うことが可能。
+  磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)]
+
+* feram
+
+  強誘電体を対象とした高速分子動力学シミュレーター...  [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/feram)]
 
 ### 連続体シミュレーション
 
 ### 可視化・モデリング・データ解析・補助ツール
 * Avogadro
-* c-tools
-* Paraview
-* Tapioca
+
+  量子化学計算用の分子モデリング/編集を行うオープンソースアプリケーション
+
+* C-Tools
+
+  密度汎関数理論に基づく第一原理計算アプリケーション(DFTコード)の入力ファイル作成の補助ツール
+
+* ParaView
+
+  2次元・3次元データの解析・可視化を行うオープンソースアプリケーション
+
 * Rasmol
+
+  Protein Data Bank (PDB)フォーマット用のシンプルなオープンソースの蛋白質可視化アプリケーション
+
+* Tapioca
+
+  第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール
+
 * Vesta ([VESTA @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/vesta))
 
-  Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト。30通りの構造データフォーマット、17通りの3次元グリッドデータフォーマットの入力に対応すると共に、13通りの構造データフォーマット、6通りのグリッドデータフォーマットの出力に対応する
+  Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト
 
-  ライセンス: VESTA はフリーソフトウェアではありません。使用条件については、[ライセンス](http://jp-minerals.org/vesta/jp/download.html)をご覧ください。本 MateriApps LIVE! に含まれるバイナリは、著者の許諾を得た上で収録・配布されています
-
-  パッケージ名: vesta
+  注意事項: VESTA はフリーソフトウェアではありません。使用条件について詳しくは、[VESTA 公式ページ](http://jp-minerals.org/vesta/jp/download.html)をご覧ください。MateriApps LIVE! に含まれる VESTA は、著者の許諾を得た上で収録・配布されています
