@@ -53,26 +53,26 @@
 ### 可視化・モデリング・データ解析・補助ツール
 * Avogadro
 
-  量子化学計算用の分子モデリング/編集を行うオープンソースアプリケーション
+  量子化学計算用の分子モデリング/編集を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/avogadro)]
 
 * C-Tools
 
-  密度汎関数理論に基づく第一原理計算アプリケーション(DFTコード)の入力ファイル作成の補助ツール
+  密度汎関数理論に基づく第一原理計算アプリケーション(DFTコード)の入力ファイル作成の補助ツール... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/C-Tools)]
 
 * ParaView
 
-  2次元・3次元データの解析・可視化を行うオープンソースアプリケーション
+  2次元・3次元データの解析・可視化を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/paraview)]
 
 * Rasmol
 
-  Protein Data Bank (PDB)フォーマット用のシンプルなオープンソースの蛋白質可視化アプリケーション
+  Protein Data Bank (PDB)フォーマット用のシンプルなオープンソースの蛋白質可視化アプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/rasmol)]
 
 * Tapioca
 
-  第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール
+  第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/tapioca)]
 
-* Vesta ([VESTA @ MateriApps](http://ma.cms-initiative.jp/ja/listapps/vesta))
+* Vesta
 
-  Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト
+  Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vesta)]
 
   注意事項: VESTA はフリーソフトウェアではありません。使用条件について詳しくは、[VESTA 公式ページ](http://jp-minerals.org/vesta/jp/download.html)をご覧ください。MateriApps LIVE! に含まれる VESTA は、著者の許諾を得た上で収録・配布されています
