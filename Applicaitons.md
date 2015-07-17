@@ -78,7 +78,7 @@
 
   第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/tapioca)]
 
-* Vesta
+* VESTA
 
   Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vesta)]
 
