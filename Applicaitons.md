@@ -59,10 +59,17 @@
 
   密度汎関数理論に基づく第一原理計算アプリケーション(DFTコード)の入力ファイル作成の補助ツール... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/C-Tools)]
 
+* OpenDX
+
+  オープンソースの可視化ツール
+
 * ParaView
 
   2次元・3次元データの解析・可視化を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/paraview)]
 
+* Pymol
+
+  生体高分子の可視化を行うアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/pymol)]
 * Rasmol
 
   Protein Data Bank (PDB)フォーマット用のシンプルなオープンソースの蛋白質可視化アプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/rasmol)]
