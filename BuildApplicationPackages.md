@@ -1,6 +1,6 @@
 # 各アプリケーションパッケージのビルド方法
 
-[AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [materiappslive](#live)
+[AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [materiappslive](#live), [vesta](#vesta)
 
 ## 下準備
 
@@ -107,4 +107,17 @@ dch -v YYYYMMDD-1 # debian/changelog を適宜修正
 dpkg-buildpackage
 cd ..
 reprepro --ask-passphrase -Vb $HOME/apt include wheezy materiappslive_20140718-1_amd64.changes
+```
+
+## <a name="vesta"></a>VESTA
+
+```sh
+cd development/MateriAppsLive
+git checkout vesta
+cd vesta/debian
+sh setup-amd64.sh (あるいは setup-i386.sh)
+cd ..
+dpkg-buildpackage
+cd ..
+sh ~/Debian/includedeb.sh vesta*.deb
 ```
