@@ -4,7 +4,11 @@
 
 $HOME/malive にMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.5-x86_64.hybrid.iso)、Packerテンプレート([malive_64.json](https://github.com/cmsi/MateriAppsLive/blob/develop/packer/malive_64.json))、Debianプレコンフィグレーションファイル([preseed.cfg](https://github.com/cmsi/MateriAppsLive/blob/develop/packer/preseed.cfg))を準備
 
-## Packerのインストール
+## VirtualBoxのインストール・アップデート
+
+1. https://www.virtualbox.org から VirtualBox の最新版をダウンロード・インストール
+
+## Packerのインストール・アップデート
 
 1. https://www.packer.io/downloads.html から Packer の最新版をダウンロード
 2. /opt/packer の下に展開
