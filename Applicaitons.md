@@ -33,7 +33,7 @@
 ### 分子動力学計算
 * ERmod
 
-  ソフト分子集団系の自由エネルギーを計算するソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/ermod)
+  ソフト分子集団系の自由エネルギーを計算するソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/ermod)]
 
 * Gromacs
 
