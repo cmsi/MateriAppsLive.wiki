@@ -1,11 +1,17 @@
 # MateriApps LIVE! に含まれる物質科学アプリケーションとツール
 
 ### 電子状態計算(固体物理分野)
+* ABINIT
+
+  擬ポテンシャル法と平面波基底を用いたオープンソースの第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/abinit)]
+
 * AkaiKKR
 
   グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)]
 
   注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
+
+* CP2K
 
 * OpenMX
 
@@ -83,3 +89,7 @@
   Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vesta)]
 
   注意事項: VESTA はフリーソフトウェアではありません。使用条件について詳しくは、[VESTA 公式ページ](http://jp-minerals.org/vesta/jp/download.html)をご覧ください。MateriApps LIVE! に含まれる VESTA は、著者の許諾を得た上で収録・配布されています
+
+* XCrySDen
+
+  UNIX系プラットフォームで動作する結晶構造ならびにグリッドデータの可視化のためのオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/xcrisden)]
