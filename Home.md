@@ -6,6 +6,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
     * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
     * [FAQ よくある質問](wiki/FAQ)
+    * Applications and Tools in MateriApps LIVE! / [MateriApps LIVE! に含まれるアプリケーションとツール](Applicaitons)
     * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
