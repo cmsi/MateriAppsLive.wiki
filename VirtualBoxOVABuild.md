@@ -19,7 +19,7 @@ $ packer version
 
 ```sh
 $ cd $HOME
-$ packer malive/malive_64.json
+$ packer build malive/malive_64.json
 ```
 
 $HOME/output-virtualbox-iso の下に OVA形式の仮想ディスクイメージが作成される。(作成の様子 YouTube -https://youtu.be/lTRf4k97cms)
