@@ -1,0 +1,95 @@
+# Applications and Tools in MateriApps LIVE!
+
+### Electronic structure calculation (condensed-matter physics)
+* ABINIT
+
+  An open-source package for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/abinit)]
+
+* AkaiKKR
+
+  A first-principles all-electron code package that calculates the electronic structure of condensed matters using the Green’s function method (KKR)... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/akaikkr)]
+
+  N.B. This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the [AkaiKKR official web site](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi) and use the recent official source code.
+
+* CP2K
+
+  A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems
+  
+* OpenMX
+
+  First-principles software based on the pseudo-atomic localized basis functions... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/openmx)]
+
+* Quantum ESPRESSO
+
+  An open-source program for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/quantum-espresso)]
+
+* xTAPP
+
+  A first-principles plane-wave pseudo-potential code... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/xtapp)]
+
+### Electronic structure calculation (quantum chemistry)
+* GAMESS
+
+  An open-source application for ab initio quantum chemical calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/gamess_us)]
+  
+  N.B. MateriApps LIVE! contains a setup tool for installing GAMESS automatically. Please register yourself at [GAMESS official web site](http://www.msg.chem.iastate.edu/gamess/download.html) and obtain a password for downloading, before executing the automatic installer (gamess-setup).
+
+* SMASH
+
+  An open source software for massively parallel quantum chemistry calculations... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/smash)]
+  
+### Molecular dynamics
+* ERmod
+
+  Software for calculating the free energy in soft, molecular aggregate... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/ermod)]
+
+* Gromacs
+
+  An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/gromacs)]
+
+### Strongly correlated systems/effective model calculation
+* ALPS
+
+  A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/alps)]
+
+* feram
+
+  A fast molecular dynamics simulator for ferroelectrics...  [[MateriApps](http://ma.cms-initiative.jp/en/listapps/feram)]
+
+### Visualization, modeling, data analysis, supplementary tools
+* Avogadro
+
+  An open-source application of molecular modeling/editing for quantum chemical calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/avogadro)]
+
+* C-Tools
+
+  A tool for producing input files of various applications for density functional theory (DFT) calculations... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/C-Tools)]
+
+* OpenDX
+
+  An open-source visualization tool
+
+* ParaView
+
+  An open-source application for analysis and visualization of two- and three-dimensional data... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/paraview)]
+
+* Pymol
+
+  An application for visualization of biopolymers... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/pymol)]
+* Rasmol
+
+  A simple open-source application for visualization compatible to Protein Data Bank (PDB) format... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/rasmol)]
+
+* Tapioca
+
+  A tool of input-file preparation and visualization for xTAPP, an application of the first-principle calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/tapioca)]
+
+* VESTA
+
+  A piece of software for obtaining crystal structure and visualizing three-dimensional data that runs on Windows, Linux, and Mac OS X platforms... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/vesta)]
+
+  N.B. VESTA is not a 'free' software. Please refer to [VESTA official web page](http://jp-minerals.org/vesta/jp/download.html) for more details about terms of use. The VESTA binary package included in MateriApps LIVE! is built and distributed under a permission from the authors.
+
+* XCrySDen
+
+  An open-source application for visualization of crystal structures and grid data that runs on most UNIX and UNIX-like platforms... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/xcrisden)]
