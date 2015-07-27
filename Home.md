@@ -2,11 +2,8 @@ Welcome to the MateriApps LIVE! wiki!
 
 * For Users/ ユーザ向け情報
     * [Getting Started (in English)](wiki/GettingStarted-en) / [はじめの一歩(日本語)](wiki/GettingStarted)
-    * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
-    * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
-    * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
-    * [FAQ よくある質問](wiki/FAQ)
     * [Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en) / [MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)
+    * [FAQ よくある質問](wiki/FAQ)
     * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
@@ -16,7 +13,11 @@ Welcome to the MateriApps LIVE! wiki!
     * [How to Install MateriApps Applications on Normal Debian Wheezy](wiki/UsingMateriAppsInDebianWheezy-en) / [MateriApps アプリケーションを通常のDebian Wheezyにインストールする方法](wiki/UsingMateriAppsInDebianWheezy)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
-    * [MateriAppsLive-ltxについて](wiki/MateriAppsLive-ltx)
+    * [MateriApps LIVE! OVA版について](wiki/MateriAppsLive-ova)
+    * [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
+    * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
+    * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
+    * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
 * For Developers / 開発者向け情報
     * [Debian Liveの初期設定](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
