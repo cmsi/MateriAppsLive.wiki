@@ -1,4 +1,4 @@
-# Applications and Tools in MateriApps LIVE!
+# Applications and Tools in MateriApps LIVE! / MateriApps LIVE! に含まれるアプリケーションとツール
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools)\]
 
