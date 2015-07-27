@@ -13,7 +13,7 @@
 
 ## <a name="boot"></a>2. MateriApps LIVE!の起動方法
 
-以下では, USBメモリからブートする方法を説明します. VirtualBoxでの, MateriApps LIVE! OVA版の使い方については、[MateriApps LIVE! OVA版](MateriAppsLive-ova)をご覧ください.
+以下では, USBメモリからブートする方法を説明します. VirtualBoxでの, MateriApps LIVE! OVA版の使い方については、[MateriApps LIVE! OVA版](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova)をご覧ください.
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます.
 
