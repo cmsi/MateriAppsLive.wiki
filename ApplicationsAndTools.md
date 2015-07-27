@@ -94,10 +94,10 @@
 
   UNIX系プラットフォームで動作する結晶構造ならびにグリッドデータの可視化のためのオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/xcrisden)]
 
-### OS, 開発環境
+### OS, 開発ツール, 他
 
 * Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
 * エディタ
     * emacs, nano, vim
 * 開発ツール
-    * gcc, g++, gfortran, python, ruby, python, cmake
+    * gcc, g++, gfortran, python, ruby, python, cmake, subversion, git, 他

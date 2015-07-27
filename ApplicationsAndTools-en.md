@@ -7,7 +7,7 @@
 
 * AkaiKKR
 
-  A first-principles all-electron code package that calculates the electronic structure of condensed matters using the Green’s function method (KKR)... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/akaikkr)]
+  A first-principles all-electron code package that calculates the electronic structure of condensed matters using the Green's function method (KKR)... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/akaikkr)]
 
   N.B. This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the [AkaiKKR official web site](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi) and use the recent official source code.
 
@@ -93,3 +93,11 @@
 * XCrySDen
 
   An open-source application for visualization of crystal structures and grid data that runs on most UNIX and UNIX-like platforms... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/xcrisden)]
+
+### Operating System, Development Tools, etc
+
+* Debian GNU/Linux basic system (including LXDE desktop, Japanese environment)
+* Editors
+    * emacs, nano, vim
+* Development tools
+    * gcc, g++, gfortran, python, ruby, python, cmake, subversion, git, etc
