@@ -1,6 +1,6 @@
 # Applications and Tools in MateriApps LIVE!
 
-### Electronic structure calculation (condensed-matter physics)
+### Electronic structure calculation (solid state physics)
 * ABINIT
 
   An open-source package for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/abinit)]
