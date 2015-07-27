@@ -4,14 +4,16 @@
 
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
 
-1. [MateriApps LIVE!の起動方法](#boot)
-2. [インストールされているソフト](#software)
+1. [インストールされているソフト](ApplicationsAndTools)
+2. [MateriApps LIVE!の起動方法](#boot)
 3. [MateriApps LIVE!上でのアプリの使用方法](#usage)
 
 初めての方へ
-「[1. MateriApps LIVE!の起動方法](#boot)」に従い起動してください. __操作を誤るとご使用中のOSが上書きされる恐れがあります. 十分ご注意ください.__ 
+「[2. MateriApps LIVE!の起動方法](#boot)」に従い起動してください. __操作を誤るとご使用中のOSが上書きされる恐れがあります. 十分ご注意ください.__ 
 
-## <a name="boot"></a>1. MateriApps LIVE!の起動方法
+## <a name="boot"></a>2. MateriApps LIVE!の起動方法
+
+以下では, USBメモリからブートする方法を説明します. VirtualBoxでの, MateriApps LIVE! OVA版の使い方については、[MateriApps LIVE! OVA版](MateriAppsLive-ova)をご覧ください.
 
 1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます.
 
@@ -38,24 +40,6 @@
    ![boot](GettingStarted-boot5.jpg)
 
 8. MateriApps LIVE!の終了は, 画面右下の赤いボタンをクリックし, 「Shutdown」を選択します. ホームディレクトリなどに保存されたファイルはUSBメモリに退避されるので, 次回の起動時にも使うことができます.
-
-## <a name="software"></a>2. インストールされているソフト
-
-MateriApps LIVE! には下記のソフトがインストールされています.
-
-* Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
-* アプリケーション(太字のものがCMSIの公開アプリ)
-    * ABINIT, __AkaiKKR__, __ALPS__, CP2K, __feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
-* アプリケーション(セットアップツールのみ)
-    * __GAMESS__
-* 可視化ツール
-    * gnuplot, OpenDX, Paraview, Pymol, Tapioca
-* エディタ
-    * emacs, nano, vim
-* 開発ツール
-    * gcc, g++, gfortran, python, ruby, python, cmake
-* 追加予定アプリケーション(CMSIの公開アプリ)
-    * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, 他
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 

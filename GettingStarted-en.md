@@ -4,13 +4,15 @@
 
 The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en.
 
-1. [How to run MateriApps LIVE!](#boot)
-2. [Installed Applications](#software)
+1. [Installed Applications](ApplicationsAndTools-en)
+2. [How to run MateriApps LIVE!](#boot)
 3. [How to use MateriApps LIVE! Applications](#usage)
 
-CAUTION: Please follow the procedures written in the section "[1. How to run MateriApps LIVE!](#boot)". Incorrect procedures may damage your operation system.
+CAUTION: Please follow the procedures written in the section "[2. How to run MateriApps LIVE!](#boot)". Incorrect procedures may damage your operation system.
 
-## <a name="boot"></a>1. How to run MateriApps LIVE!
+## <a name="boot"></a>2. How to run MateriApps LIVE!
+
+In the followings, we explain the way to boot MateriApps LIVE! from USB stick. Please refer to [MteriApps LIVE! OVA version](MateriAppsLive-ova), for the usage of MateriApps LIVE! OVA version in VirtualBox.
 
 1. Insert the MateriApps LIVE! USB into a USB port after power of your computer is turned off.
 
@@ -38,24 +40,6 @@ When you find other problems, please report the environment of your machine (mod
    ![boot](GettingStarted-boot5.jpg)
 
 8. To shut down MateriApps LIVE!., press the red button which is located at the lower-right corner of the desktop and select [Shutdown]. You can keep your data files saved in the home directory, and can use them also in the next time you launch the system. The files are stored in the USB memory.
-
-## <a name="software"></a>2. List of installed applications
-
-The following applications are installed in MateriApps Live!:
-
-* Debian GNU/Linux basic system (including LXDE desktop, Japanese environment)
-* Applications (bold texts represent the applications introduced on the CMSI website.)
-    * ABINIT, __AkaiKKR__ (former Machikaneyama), __ALPS__, CP2K, __feram__, __ERmod__, Gromacs, __OpenMX__, Quantum Espresso, __SMASH__, __xTAPP__
-* Application (a setup tool)
-    * __GAMESS__
-* Visualization tools
-    * gnuplot, OpenDX, Paraview, Pymol, Tapioca
-* Editors
-    * emacs, nano, vim
-* Development tools
-    * gcc, g++, gfortran, python, ruby, python, cmake
-* Additional plans (applications on CMSI)
-    * CLUPAN, DSQSS, FU, MDACP, Modylas, phonopy, RS-DFT, RSPACE, etc.
 
 ## <a name="usage"></a>3. Information of each application
 
