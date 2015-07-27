@@ -1,5 +1,9 @@
 # Applications and Tools in MateriApps LIVE!
 
+\[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools)\]
+
+The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en.
+
 ### Electronic structure calculation (solid state physics)
 * ABINIT
 

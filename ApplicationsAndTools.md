@@ -1,5 +1,9 @@
 # MateriApps LIVE! に含まれる物質科学アプリケーションとツール
 
+\[[English](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en)/日本語\]
+
+このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools にて公開されています.
+
 ### 電子状態計算(固体物理分野)
 * ABINIT
 
