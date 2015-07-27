@@ -12,7 +12,7 @@ CAUTION: Please follow the procedures written in the section "[2. How to run Mat
 
 ## <a name="boot"></a>2. How to run MateriApps LIVE!
 
-In the followings, we explain the way to boot MateriApps LIVE! from USB stick. Please refer to [MteriApps LIVE! OVA version](MateriAppsLive-ova), for the usage of MateriApps LIVE! OVA version in VirtualBox.
+In the followings, we explain the way to boot MateriApps LIVE! from USB stick. Please refer to [MteriApps LIVE! OVA version](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova), for the usage of MateriApps LIVE! OVA version in VirtualBox.
 
 1. Insert the MateriApps LIVE! USB into a USB port after power of your computer is turned off.
 
