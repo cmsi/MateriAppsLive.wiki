@@ -33,5 +33,5 @@
 ### その他
 
 * ホストはネットワークにつながっているのに、仮想マシンから外部に接続できない
-    * 仮想マシンをいったん終了し、VirtualBoxを再起動してみてください
+    * 仮想マシンをいったん終了し、VirtualBoxを再起動
 * MateriApps LIVE! - FAQ よくある質問 https://github.com/cmsi/MateriAppsLive/wiki/FAQ
