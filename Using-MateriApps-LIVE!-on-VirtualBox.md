@@ -28,7 +28,7 @@
     5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/mnt/sf_... の下に見える
 
 2. USBフラッシュメモリを仮想マシンに接続する
-    * 参考: https://sites.google.com/site/owlnetvista/virtualpc200725
+    * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
 
 ### その他
 
