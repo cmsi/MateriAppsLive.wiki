@@ -1,6 +1,6 @@
 # VMDのセットアップ方法
 
-  1. ユーザ登録をまだ行っていない場合は http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD からユーザ名・パスワード等を取得する。
+  1. ユーザ登録をまだ行っていない場合は http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD でユーザ名・パスワード等を登録する
   2. MateriApps LIVE!を起動
   3. 「MateriApps」メニューから「VMD Setup」を実行 (ターミナルでvmd-setupを直接実行しても良い)
   4. ユーザ名とパスワードを入力し、「Install」をクリック
