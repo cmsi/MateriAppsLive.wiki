@@ -96,7 +96,7 @@
 
 * VMD
 
-  タンパク質、核酸、脂質二重層などの生体系のモデリング、可視化、解析のためのソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vmd/vmd)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
+  タンパク質、核酸、脂質二重層などの生体系のモデリング、可視化、解析のためのソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vmd)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
   
   注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[VMD 公式ページ](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD)からユーザ登録を行い、ユーザ名とパスワードを設定した上で、自動インストールスクリプト(vmd-setup)を起動してください
 
