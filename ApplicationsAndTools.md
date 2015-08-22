@@ -11,7 +11,7 @@
 
 * AkaiKKR
 
-  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)] [[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
+  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
 
   注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
 
@@ -27,12 +27,12 @@
 
 * xTAPP
 
-  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/xtapp)]
+  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/xtapp)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
 
 ### 電子状態計算(量子化学分野)
 * GAMESS
 
-  非経験的量子化学計算を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/gamess_us)]
+  非経験的量子化学計算を行うオープンソースアプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/gamess_us)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/GAMESS)]
   
   注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[GAMESS 公式ページ](http://www.msg.chem.iastate.edu/gamess/download.html)からユーザ登録を行い、ダウンロードパスワードを取得した上で、自動インストールスクリプト(gamess-setup)を起動してください
 
@@ -52,11 +52,11 @@
 ### 強相関系・有効模型計算
 * ALPS
 
-  磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)]
+  磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
 * feram
 
-  強誘電体を対象とした高速分子動力学シミュレーター...  [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/feram)]
+  強誘電体を対象とした高速分子動力学シミュレーター...  [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/feram)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
 
 ### 連続体シミュレーション
 
@@ -86,7 +86,7 @@
 
 * Tapioca
 
-  第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/tapioca)]
+  第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/tapioca)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
 
 * VESTA
 
@@ -96,7 +96,7 @@
 
 * VMD
 
-  タンパク質、核酸、脂質二重層などの生体系のモデリング、可視化、解析のためのソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vmd/vmd)]
+  タンパク質、核酸、脂質二重層などの生体系のモデリング、可視化、解析のためのソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vmd/vmd)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
   
   注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[VMD 公式ページ](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD)からユーザ登録を行い、ユーザ名とパスワードを設定した上で、自動インストールスクリプト(vmd-setup)を起動してください
 
