@@ -11,7 +11,7 @@
 
 * AkaiKKR
 
-  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)]
+  グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/akaikkr)] [[MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
 
   注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
 
@@ -93,6 +93,12 @@
   Windows, Linux, Mac OS X で動作する結晶構造ならびにグリッドデータの可視化ソフト... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vesta)]
 
   注意事項: VESTA はフリーソフトウェアではありません。使用条件について詳しくは、[VESTA 公式ページ](http://jp-minerals.org/vesta/jp/download.html)をご覧ください。MateriApps LIVE! に含まれる VESTA は、著者の許諾を得た上で収録・配布されています
+
+* VMD
+
+  タンパク質、核酸、脂質二重層などの生体系のモデリング、可視化、解析のためのソフトウェア... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/vmd/vmd)]
+  
+  注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[VMD 公式ページ](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD)からユーザ登録を行い、ユーザ名とパスワードを設定した上で、自動インストールスクリプト(vmd-setup)を起動してください
 
 * XCrySDen
 
