@@ -96,7 +96,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * VMD
 
-  An open-source application for modeling, visualization, and analysis of biomolecule systems such as proteins, nuclear acids, and lipid bilayers... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/vmd/vmd)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
+  An open-source application for modeling, visualization, and analysis of biomolecule systems such as proteins, nuclear acids, and lipid bilayers... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/vmd)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
   
   N.B. MateriApps LIVE! contains a setup tool for installing VMD automatically. Please register yourself at [VMD official web site](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) and set your username and password before executing the automatic installer (vmd-setup).
 
