@@ -24,6 +24,7 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
 * MateriAppsLive-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
 * README.html : このファイル
 * github.css : HTMLスタイルファイル
+* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト。Windows では vbconfig.bat、Mac OS X では vbconfig.command をダブルクリック。ポップアップを再度表示するには、VirtualBox の「ヘルプ」メニュー ⇒「Reset All Warnings」
 
 ## セットアップ
 
