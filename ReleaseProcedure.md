@@ -13,7 +13,10 @@ git checkout -b release-1.0 develop
 ## リリース
 
 * README.mdをアップデート、commit
-* 公開版ISOイメージ(64bit, 32bit)を作成、SourceForgeへアップロード
+* materiappslive パッケージを更新
+* OVA版、LTX版のREADME.htmlを更新
+* バージョン番号の確認: 
+* 公開版ISOイメージ(64bit, 32bit)、OVA版、LTX版を作成、SourceForgeへアップロード
   - Webインターフェースでフォルダ(例: Release-1.0)を作成
   - rsync を使ってアップロード. 例) 
 
