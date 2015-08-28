@@ -36,11 +36,15 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
 
 ## ホストOS (Mac OS X あるいは Windows)と MateriApps LIVE! との間でファイルをやりとりする
 
-1. VirtualBoxマネージャーWindowを開き、MateriAppsLive を選択、「設定」をクリック
-2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
-3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
-4. 「自動マウント」をチェックし、「OK」をクリック
-5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/media/sf_... の下に見える (...の箇所は、ホストOSのフォルダー名)
+1. ホストOSとの間でファイルをやりとりする
+    1. Oracle VM VirtualBoxマネージャーで MateriAppsLive を選択し、「設定」
+    2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
+    3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
+    4. 「自動マウント」をチェックし、「OK」。
+    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/mnt/sf_... の下に見える
+
+2. USBフラッシュメモリを仮想マシンに接続する
+    * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
 
 ## 参考資料
 
