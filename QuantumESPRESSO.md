@@ -22,3 +22,5 @@ http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/index.html に良いチュー
   * XCrySDen で Quantum ESPRESSO の入力ファイルを可視化するには「--pwi」オプションを指定する必要あり。例)
 
           xcrysden --pwi graphene.scf.in
+* Sec.7
+  * gnuplot 用の出力を生成するには「output_format=0」を指定する
