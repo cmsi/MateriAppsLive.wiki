@@ -8,3 +8,13 @@ http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/index.html に良いチュー
   * 実行時にパスの指定は不要。例えば「~/espresso-5.0.2/bin/pw.x」のかわりに「pw.x」だけでOK
   * 3.2.band計算の入力ファイル「graphene.nscf.in」内の擬ポテンシャルファイルの拡張子は大文字「UPF」にする必要あり
   * gnuplot の出力(band.eps等)を表示するには「evince」を利用
+* Sec.4
+  * この節以降のシェルスクリプトのループの書き方は MateriApps LIVE! に含まれる shell では正しく動作しない。例えば4.2のconv_cutoff.sh中の
+
+        for ((cutwfc=10; cutwfc<=50; cutwfc+=10)) do
+
+    は
+
+        for cutwfc in 10 20 30 40 50; do
+
+    と修正する。また、「$PWSCF/pw.x」は「pw.x」でよい
