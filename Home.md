@@ -3,6 +3,7 @@ Welcome to the MateriApps LIVE! wiki!
 * For Users/ ユーザ向け情報
     * [Getting Started (in English)](wiki/GettingStarted-en) / [はじめの一歩(日本語)](wiki/GettingStarted)
     * [Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en) / [MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)
+    * [バージョンアップ](wiki/versionup)
     * [FAQ よくある質問](wiki/FAQ)
     * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
