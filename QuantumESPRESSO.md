@@ -1,6 +1,6 @@
 # Quantum ESPRESSO のチュートリアル
 
-http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/index.html に良いチュートリアルがあります。以下 MateriApps LIVE! でこのチュートリアルを実行する場合の諸注意です。
+http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/index.html によくまとまったチュートリアルがあります(是常氏による)。以下 MateriApps LIVE! でこのチュートリアルを実行する場合の諸注意です。
 
 * Sec.1, Sec.2 この節の作業は不要です
 * Sec.3
