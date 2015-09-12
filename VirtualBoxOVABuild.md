@@ -1,9 +1,5 @@
 # VirtualBox用OVAイメージの作成
 
-## ディレクトリの準備
-
-$HOME/malive にMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.5-x86_64.hybrid.iso)、Packerテンプレート([malive_64.json](https://github.com/cmsi/MateriAppsLive/blob/develop/packer/malive_64.json))、Debianプレコンフィグレーションファイル([preseed.cfg](https://github.com/cmsi/MateriAppsLive/blob/develop/packer/preseed.cfg))を準備
-
 ## VirtualBoxのインストール・アップデート
 
 1. https://www.virtualbox.org から VirtualBox の最新版をダウンロード・インストール
@@ -18,16 +14,28 @@ $HOME/malive にMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.5-x86_6
 ```sh
 $ packer version
 ```
+## MateriApps LIVE! ISOイメージの準備
+
+$HOME/malive にMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.8-x86_64.hybrid.iso, MateriAppsLive-1.8-i386.hybrid.iso) を準備
+
+## Packer設定ファイルの準備
+
+```sh
+$ /somewhere_to_MateriAppsLive/packer/setup.sh 1.8 malive
+```
+
+Packerテンプレート(malive-x86_64.json, malive-i386.json, malive-ltx-x86_64.json, malive-ltx-i386.json)と、Debianプレコンフィグレーションファイル(preseed.cfg)が$HOME/maliveに作成される
 
 ## Packerの実行
 
+x86_64版を作成する場合
+
 ```sh
 $ cd $HOME
-$ packer build malive/malive_64.json
+$ packer build malive/malive-x86_64.json
 ```
 
 $HOME/output-virtualbox-iso の下に OVA形式の仮想ディスクイメージが作成される。(作成の様子 YouTube -https://youtu.be/lTRf4k97cms)
-
 
 ## 参考になったページ
 
