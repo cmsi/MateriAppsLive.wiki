@@ -1,13 +1,13 @@
-# FAQ よくある質問
+# FAQ Frequently Asked Questions / よくある質問
 
-* [ログイン・ログアウト](#login)
-* [キーボード](#keyboard)
-* [日本語入力](#japanese)
-* [ターミナル](#terminal)
+* [Login and Logout / ログイン・ログアウト](#login)
+* [Keyboard / キーボード](#keyboard)
+* [Japanese Input / 日本語入力](#japanese)
+* [Teminal / ターミナル](#terminal)
 
 ***
 
-* <a name="login"></a>ログイン・ログアウト
+* <a name="login"></a>Login and Logout / ログイン・ログアウト
   * ログインやスクリーンセーバーからの復帰に必要なユーザ名とパスワードが分からない
     * Login (ユーザ名): ```user```
     * Password (パスワード): ```live```
@@ -18,7 +18,7 @@
 
 ***
 
-* <a name="keyboard"></a>キーボード
+* <a name="keyboard"></a>Keyboard / キーボード
   * 起動後にキーボードのレイアウトを日本語に変更したい
 
          setxkbmap -layout jp
@@ -33,7 +33,7 @@
 
 ***
 
-* <a name="japanese"></a>日本語入力
+* <a name="japanese"></a>Japanese Input/ 日本語入力
   * viで日本語入力したい
     1. 画面右下の CPU Usage Monitor グラフのすぐ右にあるアイコンをクリックして、出現したメニューから Mozc を選択
     2. Shift+space (もしくは、半角/全角キー)で日本語入力/英語入力を切り替えられる
@@ -48,6 +48,6 @@
 
 ***
 
-* <a name="terminal"></a>ターミナル
+* <a name="terminal"></a>Terminal / ターミナル
   * メニューには、Xterm, UXTerminal, LXTerminal, Terminal などたくさんの種類のターミナルがあるが、どれを使えばよいか？
     * Accessories の中にある LXTerminal がフォントなどがきれいでおすすめ
