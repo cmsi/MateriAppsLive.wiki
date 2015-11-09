@@ -27,7 +27,7 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
 * README-en.html : This file
 * vbconfig.\* : Script for disabling noisy popup menus in VirtualBox. Please execute vbconfig.bat (vbconfig.command) by double click on Windows (Mac OS X). To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
 
-## How to setup
+## How to setup MateriApps LIVE!
 
 1. Open VirtualBox Installer and install VirtualBox software.
 2. Starts VirtualBox by double clicking MateriAppsLive-\*-x86_64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
@@ -37,19 +37,19 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
     * Password: `live`
 * In case that the 64bit version of OVA file cannot be imported or fails to start, please try the 32bit version MateriAppsLive-\*-i386.ova instead.
 
-## ホストOS (Mac OS X あるいは Windows)と MateriApps LIVE! との間でファイルをやりとりする
+## How to transfer files from/to and MateriApps LIVE!
 
-1. ホストOSとの間でファイルをやりとりする
-    1. Oracle VM VirtualBoxマネージャーで MateriAppsLive を選択し、「設定」
-    2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
-    3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
-    4. 「自動マウント」をチェックし、「OK」。
-    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/mnt/sf_... の下に見える
+1. Transfer files between Host OS (Mac OS X or Windows) and MateriApps LIVE!
+    1. Choose MateriAppsLive On Oracle VM VirtualBox Maneger panel and click "Settings"
+    2. Open "Shared Folders" tab, and click "+" icon on the right to add a new shared folder definition
+    3. Click "v" sign on the right of "Folder Path:" field, and choose "Other". In the file dialog box, select a folder being shared between Host OS and MateriApps LIVE!
+    4. Enable "Auto-mount" check box and press "OK" button.
+    5. After booting (rebooting) the virtual machine, you can see the folder selected in step 3 under /mnt/sf_... in MateriApps LIVE!
 
-2. USBフラッシュメモリを仮想マシンに接続する
-    * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
+2. Connect a USB stick memory to MateriApps LIVE!
+    * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
 
-## 参考資料
+## References
 
-* MateriApps LIVE!: FAQ よくある質問 https://github.com/cmsi/MateriAppsLive/wiki/FAQ
-* MateriApps LIVE!: はじめの一歩 https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted
+* MateriApps LIVE!: FAQ https://github.com/cmsi/MateriAppsLive/wiki/FAQ
+* MateriApps LIVE!: Getting Started https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en
