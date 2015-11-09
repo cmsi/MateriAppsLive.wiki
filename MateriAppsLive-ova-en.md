@@ -1,10 +1,10 @@
-# MateriApps LIVE! OVA Version
+# MateriApps LIVE! OVA Edition
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova)\]
 
 The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova-en.
 
-MateriApps LIVE! OVA version is a virtual disk image of [MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/) for VirtualBox. It is being developed and distributed as a hands-on environment of materials science application programs and also as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran), etc.
+MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/) for VirtualBox. It is being developed and distributed as a hands-on environment of materials science application programs and also as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran), etc.
 
  * What's [MateriApps](http://ma.cms-initiative.jp)?
 
@@ -16,25 +16,26 @@ MateriApps LIVE! OVA version is a virtual disk image of [MateriApps LIVE!](http:
 
  * What's [VirtualBox](https://www.virtualbox.org)?
 
-    VirtualBox is an open-source virtualizer. 。Mac OS XやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、Mac OS X、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、Mac OS X、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
+    VirtualBox is open-source software providing a virtual machine environment. VirtualBox can be installed on Linux、Mac OS X、Windows、Solaris. It supports most popular operating systems on x86/x64 architecture, such as FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、Mac OS X、Solaris, etc, as guest OS. VirtualBox is distributed under GNU General Public License (GPL) Version2.
 
-## USBに含まれるファイル
+## Contents of USB stick memory
 
-* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for Mac OS X
-* VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-\*-x86_64.ova : VirtualBox仮想ディスクイメージ(64bit版)
-* MateriAppsLive-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
-* README.html : このファイル
-* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト。Windows では vbconfig.bat、Mac OS X では vbconfig.command をダブルクリック。ポップアップを再度表示するには、VirtualBox の「ヘルプ」メニュー ⇒「Reset All Warnings」
+* VirtualBox-\*-OSX.dmg : VirtualBox Installer for Mac OS X
+* VirtualBox-\*-Win.exe : VirtualBox Installer for Windows
+* MateriAppsLive-\*-x86_64.ova : MateriApps LIVE! Virtual Disk Image (64bit version)
+* MateriAppsLive-\*-i386.ova : MateriApps LIVE! Virtual Disk Image (32bit version)
+* README-en.html : This file
+* vbconfig.\* : Script for disabling noisy popup menus in VirtualBox. Please execute vbconfig.bat (vbconfig.command) by double click on Windows (Mac OS X). To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
 
-## セットアップ
+## How to setup
 
-1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-\*-x86_64.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック。(64bit版仮想ディスクイメージでうまくいかない場合には、32bit版 MateriAppsLive-\*-i386.ova を試してみてください)
-4. インポート完了後、「起動」ボタンを押す
-5. ログイン画面で以下の内容を入力してログイン
-    * Login(ユーザ名): `user`
-    * Password(パスワード): `live`
+1. Open VirtualBox Installer and install VirtualBox software.
+2. Starts VirtualBox by double clicking MateriAppsLive-\*-x86_64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
+3. Once the import of disk image has been completed, click "Start" button.
+4. Login to MateriApps LIVE! by the following username and password
+    * Login(user name): `user`
+    * Password: `live`
+* In case that the 64bit version of OVA file cannot be imported or fails to start, please try the 32bit version MateriAppsLive-\*-i386.ova instead.
 
 ## ホストOS (Mac OS X あるいは Windows)と MateriApps LIVE! との間でファイルをやりとりする
 
