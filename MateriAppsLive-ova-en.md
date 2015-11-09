@@ -37,7 +37,7 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
     * Password: `live`
 * In case that the 64bit version of OVA file cannot be imported or fails to start, please try the 32bit version MateriAppsLive-\*-i386.ova instead.
 
-## How to transfer files from/to and MateriApps LIVE!
+## How to transfer files from/to MateriApps LIVE!
 
 1. Transfer files between Host OS (Mac OS X or Windows) and MateriApps LIVE!
     1. Choose MateriAppsLive On Oracle VM VirtualBox Maneger panel and click "Settings"
