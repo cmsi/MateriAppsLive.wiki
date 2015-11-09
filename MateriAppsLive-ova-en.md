@@ -51,5 +51,5 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
 
 ## References
 
-* MateriApps LIVE!: FAQ https://github.com/cmsi/MateriAppsLive/wiki/FAQ
+* MateriApps LIVE!: FAQ Frequently Asked Questions https://github.com/cmsi/MateriAppsLive/wiki/FAQ
 * MateriApps LIVE!: Getting Started https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en
