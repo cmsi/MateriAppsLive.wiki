@@ -4,7 +4,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [Getting Started (in English)](wiki/GettingStarted-en) / [はじめの一歩(日本語)](wiki/GettingStarted)
     * [Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en) / [MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)
     * [バージョンアップ](wiki/versionup)
-    * [FAQ よくある質問](wiki/FAQ)
+    * [FAQ Frequently Asked Questions / よくある質問](wiki/FAQ)
     * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
@@ -16,7 +16,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [How to Install MateriApps Applications on Normal Debian Wheezy](wiki/UsingMateriAppsInDebianWheezy-en) / [MateriApps アプリケーションを通常のDebian Wheezyにインストールする方法](wiki/UsingMateriAppsInDebianWheezy)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
-    * [About MateriApps LIVE! OVA Version](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! OVA版について](wiki/MateriAppsLive-ova)
+    * [About MateriApps LIVE! OVA Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! OVA版について](wiki/MateriAppsLive-ova)
     * [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
     * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
