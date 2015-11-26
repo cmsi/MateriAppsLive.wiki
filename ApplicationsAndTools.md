@@ -54,6 +54,10 @@
 
   磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
+* DSQSS
+
+  格子上で定義された量子多体系の計算プログラム... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/dsqss)]
+
 * feram
 
   強誘電体を対象とした高速分子動力学シミュレーター...  [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/feram)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
