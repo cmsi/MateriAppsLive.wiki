@@ -14,7 +14,6 @@ git checkout -b release-1.0 develop
 
 * README.mdをアップデート、commit
 * materiappslive パッケージを更新
-* ova/Install.key を更新、ova/Install.pdf を作成
 * OVA版、LTX版のREADME.htmlを更新
 * バージョン番号の確認: 
 * 公開版ISOイメージ(64bit, 32bit)、OVA版、LTX版を作成、SourceForgeへアップロード
@@ -52,6 +51,7 @@ git push origin 1.0
 git push origin :release-1.0
 ```
 * MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート (ダウンロードリンクの修正も忘れずに)
+* malive-tutorial/setup/setup.key を更新、osetup.pdf を作成
 * MateriAppsのニュース更新、Forum告知
 * Twitterで告知
 
