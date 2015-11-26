@@ -56,6 +56,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
+* DSQSS
+
+  DSQSS is an application program for solving quantum many body problems in a discrete set (typically a lattice)... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/dsqss)]
+
 * feram
 
   A fast molecular dynamics simulator for ferroelectrics...  [[MateriApps](http://ma.cms-initiative.jp/en/listapps/feram)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
