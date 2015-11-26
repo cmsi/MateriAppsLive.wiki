@@ -22,7 +22,6 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
 
 * VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for Mac OS X
 * VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-\*-x86_64.ova : VirtualBox仮想ディスクイメージ(64bit版)
 * MateriAppsLive-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
 * README.html : このファイル
 * vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト。Windows では vbconfig.bat、Mac OS X では vbconfig.command をダブルクリック。ポップアップを再度表示するには、VirtualBox の「ヘルプ」メニュー ⇒「Reset All Warnings」
@@ -30,12 +29,11 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
 ## セットアップ
 
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-\*-x86_64.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+2. MateriAppsLive-\*-i386.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 3. インポート完了後、「起動」ボタンを押す
 4. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
-* 64bit版仮想ディスクイメージでうまくいかない場合には、32bit版 MateriAppsLive-\*-i386.ova を試してみてください
 
 ## MateriApps LIVE! とのファイルのやりとり
 
