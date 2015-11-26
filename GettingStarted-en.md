@@ -45,7 +45,7 @@ When you find other problems, please report the environment of your machine (mod
 
 Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
-### <a name="akaikkr"></a>AkaiKKR (旧Machikaneyama2002)
+### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
 1. How to setup AkaiKKR
 
