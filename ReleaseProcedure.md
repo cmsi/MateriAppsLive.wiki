@@ -14,6 +14,7 @@ git checkout -b release-1.0 develop
 
 * README.mdをアップデート、commit
 * materiappslive パッケージを更新
+* ova/Install.key を更新、ova/Install.pdf を作成
 * OVA版、LTX版のREADME.htmlを更新
 * バージョン番号の確認: 
 * 公開版ISOイメージ(64bit, 32bit)、OVA版、LTX版を作成、SourceForgeへアップロード
