@@ -22,7 +22,6 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
 
 * VirtualBox-\*-OSX.dmg : VirtualBox Installer for Mac OS X
 * VirtualBox-\*-Win.exe : VirtualBox Installer for Windows
-* MateriAppsLive-\*-x86_64.ova : MateriApps LIVE! Virtual Disk Image (64bit version)
 * MateriAppsLive-\*-i386.ova : MateriApps LIVE! Virtual Disk Image (32bit version)
 * README-en.html : This file
 * vbconfig.\* : Script for disabling noisy popup menus in VirtualBox. Please execute vbconfig.bat (vbconfig.command) by double click on Windows (Mac OS X). To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
@@ -30,12 +29,11 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
 ## How to setup MateriApps LIVE!
 
 1. Open VirtualBox Installer and install VirtualBox software.
-2. Starts VirtualBox by double clicking MateriAppsLive-\*-x86_64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
+2. Starts VirtualBox by double clicking MateriAppsLive-\*-i386.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
 3. Once the import of disk image has been completed, click "Start" button.
 4. Login to MateriApps LIVE! by the following username and password
     * Login(user name): `user`
     * Password: `live`
-* In case that the 64bit version of OVA file cannot be imported or fails to start, please try the 32bit version MateriAppsLive-\*-i386.ova instead.
 
 ## How to transfer files from/to MateriApps LIVE!
 
