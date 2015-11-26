@@ -21,7 +21,7 @@ $HOME/malive にMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.8-x86_6
 ## Packer設定ファイルの準備
 
 ```sh
-$ /somewhere_to_MateriAppsLive/packer/setup.sh 1.8 malive
+$ sh /somewhere_to_MateriAppsLive/packer/setup.sh 1.8 malive
 ```
 
 Packerテンプレート(malive-x86_64.json, malive-i386.json, malive-ltx-x86_64.json, malive-ltx-i386.json)と、Debianプレコンフィグレーションファイル(preseed.cfg)が$HOME/maliveに作成される
@@ -33,6 +33,12 @@ x86_64版を作成する場合
 ```sh
 $ cd $HOME
 $ packer build malive/malive-x86_64.json
+```
+i386版を作成する場合
+
+```sh
+$ cd $HOME
+$ packer build malive/malive-i386.json
 ```
 
 $HOME/output-virtualbox-iso の下に OVA形式の仮想ディスクイメージが作成される。(作成の様子 YouTube -https://youtu.be/lTRf4k97cms)
