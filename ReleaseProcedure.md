@@ -51,9 +51,10 @@ git push origin 1.0
 git push origin :release-1.0
 ```
 * MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート (ダウンロードリンクの修正も忘れずに)
-* malive-tutorial/setup/setup.key を更新、osetup.pdf を作成
+* malive-tutorial/setup/setup.key を更新、setup.pdf を作成、sourceforge にアップロード
 * MateriAppsのニュース更新、Forum告知
 * Twitterで告知
+* CMSI週間ニュースで告知
 
 ## Reference
 
