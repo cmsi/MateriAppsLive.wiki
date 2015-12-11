@@ -89,6 +89,39 @@
 
 より詳しい情報は MateriApp LIVE! wiki の「[ALPSの情報](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)」をご覧ください.
 
+### <a name="dsqss"></a>DSQSS
+
+1. [実行方法](https://github.com/qmc/dsqss/wiki/%E5%AE%9F%E8%A1%8C%E6%96%B9%E6%B3%95) および [計算例](https://github.com/qmc/dsqss/wiki/%E8%A8%88%E7%AE%97%E4%BE%8B) が公式のwiki に用意されています。
+2. 単純なサンプルとして、S=1/2 反強磁性ハイゼンベルグダイマーの計算をおこないます。
+
+    1. （局所）ハミルトニアンを設定
+        * S=1/2, J=-0.5 (反強磁性), H=0 （ゼロ磁場）
+        * 格子が周期境界条件になり、ダイマーだとボンドが2本になるので、Jを半分にしていることに注意
+
+                $ hamgen_H 1 -0.5 0.0
+                $ dla_alg
+    
+    2. 格子+逆温度を設定
+        * D=1次元, L=2, 逆温度beta=10.0
+
+                $ lattgene 1 2 10.0
+    
+    3. モンテカルロサンプル数などが書かれた入力ファイルの雛形をコピーしてくる
+
+                $ cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
+    
+    4. 計算を実行
+
+            $ dla qmc.inp
+    
+    5. 計算結果（エネルギー）を出力
+        * 平均値と統計誤差（エラーバー）の組が得られる
+        * 出力されるエネルギーがサイトあたりのものであることに注意
+    
+                $ grep ene sample.log.000
+
+より詳しい情報は MateriApp LIVE! wiki の「[DSQSSの情報](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)」をご覧ください.
+
 ### <a name="ermod"></a>ERmod
 
 1. チュートリアル: /usr/share/ermod/example/gromacs にサンプルファイルが格納されています. 
