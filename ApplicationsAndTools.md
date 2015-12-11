@@ -56,7 +56,7 @@
 
 * DSQSS
 
-  格子上で定義された量子多体系の計算プログラム... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/dsqss)]
+  格子上で定義された量子多体系の計算プログラム... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/dsqss)][[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)]
 
 * feram
 
