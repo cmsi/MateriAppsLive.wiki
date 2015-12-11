@@ -8,6 +8,7 @@ Welcome to the MateriApps LIVE! wiki!
     * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
       * [ALPS](wiki/ALPS)
+      * [DSQSS](wiki/DSQSS)
       * [feram](wiki/feram)
       * [GAMESS](wiki/GAMESS)
       * [Quantum ESPRESSO](wiki/QuantumESPRESSO)
