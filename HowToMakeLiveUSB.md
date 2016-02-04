@@ -50,10 +50,12 @@
 
            sudo mkfs.ext4 /dev/sdb2 -L persistence
 
+         この時点でエラーが出る場合にはシステムをいったん再起動してみるとよい
+
       6. persistence.confを作成
 
             sudo mount /dev/sdb2 /mnt
-            sudo echo "/ union" > /mnt/persistence.conf
+            echo "/ union" | sudo tee -a /mnt/persistence.conf
             sudo umount /mnt
 
 新たに作成したファイル、修正したファイルなどは/dev/sdb2に記録され、再起動後も保存される
