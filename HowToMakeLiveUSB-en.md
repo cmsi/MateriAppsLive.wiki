@@ -1,5 +1,7 @@
 # How to make live USB
 
+\[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/HowToMakeLiveUSB)\]
+
 **Please do the following steps by your own risk. Keep in mind that all the contents of the hard disk drive will be lost if you make a mistake especially in the device name.**
 
 1. Prepare USB Flash memory with more than 4 GB (over 8 GB is recommended).
@@ -50,10 +52,12 @@
 
            sudo mkfs.ext4 /dev/sdb2 -L persistence
 
+         If you encounter an error message at this point, please try to reboot the system.
+
       6. Make persistence.conf
 
             sudo mount /dev/sdb2 /mnt
-            sudo echo "/ union" > /mnt/persistence.conf
+            echo "/ union" | sudo tee -a /mnt/persistence.conf
             sudo umount /mnt
 
 Newly created or modified files on MateriApps LIVE! will be recorded in /dev/sdb2 persistently, and will not be deleted even after reboot.
