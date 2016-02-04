@@ -1,5 +1,7 @@
 # ライブUSBの作成方法
 
+\[[English](https://github.com/cmsi/MateriAppsLive/wiki/HowToMakeLiveUSB-en)/日本語\]
+
 **以下の作業は自己責任でお願いします。特にデバイス名を間違うとハードディスクドライブの内容が全て消えてしまうので十分注意してください**
 
 1. 4GB以上(8GB以上を推奨)のUSBメモリを準備
