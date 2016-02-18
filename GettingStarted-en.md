@@ -47,13 +47,7 @@ Directions for use the applications on MaterApps LIVE! is available at [MateriAp
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
-1. How to setup AkaiKKR
-
-    No additional setup is needed. Please observe the followint license upon using AkaiKKR.
-
-> This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
-
-2. Example (Co)
+1. Example (Co)
     1. Copy /usr/share/akaikkr/in.
 
             cp -rp /usr/share/akaikkr/in .
