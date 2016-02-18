@@ -47,13 +47,7 @@
 
 ### <a name="akaikkr"></a>AkaiKKR
 
-1. セットアップ方法
-
-    AkaiKKRに関しては, 既にセットアップされているため特に作業は必要ありません. ただし, 以下のライセンス事項を遵守ください.
-
-> This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the AkaiKKR official web site and use the recent official source code.
-
-2. 実行例(Coの例)
+1. 実行例(Coの例)
     1. /usr/share/akaikkr/in をコピー
 
             cp -rp /usr/share/akaikkr/in .
