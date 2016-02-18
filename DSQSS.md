@@ -37,4 +37,4 @@
 ## 参考URL
 
 * DSQSS: https://github.com/qmc/dsqss/wiki/
-* MateriApps - ALPS: http://ma.cms-initiative.jp/ja/listapps/dsqss/
+* MateriApps - DSQSS: http://ma.cms-initiative.jp/ja/listapps/dsqss/
