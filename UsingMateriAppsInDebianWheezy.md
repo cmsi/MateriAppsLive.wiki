@@ -1,7 +1,7 @@
 MateriAppsアプリケーションを通常のDebian Wheezyにインストールする方法
 ===================================================================================
 
-\[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy-eb)/日本語\]
+\[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy-en)/日本語\]
 
 1. /etc/apt/sources.listに以下の3行を追加
 
