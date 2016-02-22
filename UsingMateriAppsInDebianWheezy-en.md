@@ -7,8 +7,8 @@ How to Install MateriApps Applications on Normal Debian Wheezy
 
    ```
 # for MateriApps LIVE!
-deb http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt wheezy main non-free contrib
-deb-src http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt wheezy main non-free contrib
+deb http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
+deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
 ```
 
 2. Update Debian package list
@@ -22,7 +22,7 @@ $ sudo aptitude update
 3. Install MateriApps LIVE! GPG public key package
 
    ```sh
-$ wget http://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
+$ wget http://download.sourceforge.net/project/materiappslive/Debian/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
 $ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
 ```
 
