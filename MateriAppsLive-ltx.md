@@ -1,5 +1,7 @@
 # MateriApps LIVE! LTX版
 
+\[[English](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx-en)/日本語\]
+
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx にあります。
 
 MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)に日本語LaTeX環境を追加した VirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、LaTeX、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。(MateriApps LIVE! OVA版との違いは、LaTeX 一式を含んでいるかどうかという点です)
@@ -28,12 +30,12 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
 2. MateriAppsLive-ltx-\*-i386.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
-4. インポート完了後、「起動」ボタンを押す
-5. ログイン画面で以下の内容を入力してログイン
+3. インポート完了後、「起動」ボタンを押す
+4. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
-## ホストOS (Mac OS X あるいは Windows)と MateriApps LIVE! との間でファイルをやりとりする
+## MateriApps LIVE! とのファイルのやりとり
 
 1. ホストOSとの間でファイルをやりとりする
     1. Oracle VM VirtualBoxマネージャーで MateriAppsLive を選択し、「設定」
