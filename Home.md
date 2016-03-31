@@ -18,7 +18,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
     * [About MateriApps LIVE! OVA Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! OVA版について](wiki/MateriAppsLive-ova)
-    * [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
+    * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
     * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
     * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
