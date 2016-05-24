@@ -18,6 +18,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * CP2K
 
   A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems
+  [[MateriApps](http://ma.cms-initiative.jp/en/application-list/cp2k?set_language=en)]
   
 * OpenMX
 
