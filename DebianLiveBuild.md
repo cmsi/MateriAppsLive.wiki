@@ -2,7 +2,7 @@
 
 * rootで作業を行う
 
-        # cd $HOME/build-amd64
+        # cd $HOME/build
         # lb clean --all
-        # lb config --config [設定一式がおいてあるディレクトリ名]
+        # lb config --config /development/MateriAppsLive/live
         # lb build
