@@ -23,7 +23,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
     * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
 * For Developers / 開発者向け情報
-    * [Debian Liveの初期設定](wiki/DebianLiveSetup)
+    * [Debian Live開発環境](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
     * [各アプリケーションパッケージのビルド方法](wiki/BuildApplicationPackages)
     * [Debian Liveのビルド方法](wiki/DebianLiveBuild)
