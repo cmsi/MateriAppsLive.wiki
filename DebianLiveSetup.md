@@ -1,5 +1,86 @@
 # Debian Live開発環境の整備
 
+## Debian仮想環境の準備
+
+### VirtualBox, Vagrant, Packerのインストール(Mac OS X)
+
+1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
+2. Vagrant のインストール https://www.vagrantup.com/downloads.html
+3. Packer のインストール https://www.packer.io/downloads.html
+
+        $ VERSION=0.10.1
+        $ open ~/Downloads/packer_${VERSION}_darwin_amd64.zip
+        $ sudo mkdir -p /opt/packer-${VERSION}
+        $ sudo cp ~/Downloads/packer /opt/packer-${VERSION}
+        $ sudo rm -f /opt/packer
+        $ sudo ln -s packer-${VERSION} /opt/packer
+
+   環境変数PATHに /opt/packer を追加
+
+### VirtualBox, Vagrant, Packerのインストール(CentOS)
+
+1. VirtualBox のインストール (参考資料: https://wiki.centos.org/HowTos/Virtualization/VirtualBox)
+
+        $ cd /etc/yum.repos.d
+        $ sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
+        $ sudo yum -y install dkms
+        $ sudo yum -y install VirtualBox-5.0
+        $ sudo usermod -a -G vboxusers username
+
+2. Vagrant のインストール
+
+        $ VERSION=1.8.5
+        $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
+
+3. Packer のインストール
+
+        $ VERSION=0.10.1
+        $ sudo mkdir -p /opt/packer-${VERSION}
+        $ cd /opt/packer-${VERSION}
+        $ sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
+        $ sudo unzip packer_${VERSION}_linux_amd64.zip
+        $ sudo rm -f packer_${VERSION}_linux_amd64.zip
+        $ sudo rm -f /opt/packer
+        $ sudo ln -s packer-${VERSION} /opt/packer
+
+   環境変数PATHに /opt/packer を追加
+
+### Vagrant boxの作成
+
+1. (初回のみ) https://github.com/boxcutter/debian を https://github.com/cmsi/boxcutter-debian に fork
+2. (初回のみ) ローカル環境に clone
+
+        $ cd $HOME/vagrant
+        $ git clone git@github.com:cmsi/boxcutter-debian.git
+        $ cd boxcutter-debian
+        $ git remote add upstream git@github.com:boxcutter/debian.git
+
+3. upstream のマージ
+
+        $ cd $HOME/vagrant/boxcutter-debian
+        $ git fetch upstream
+        $ git checkout master
+        $ git merge upstream/master
+        $ git checkout malive
+        $ git merge master
+
+4. boxの作成
+
+        $ cd $HOME/vagrant/boxcutter-debian
+        $ git checkout malive
+        $ git fetch
+        $ git merge origin/malive
+        $ packer build -only=virtualbox-iso -var-file=debian711.json debian.json
+        $ packer build -only=virtualbox-iso -var-file=debian711-i386.json debian.json
+        $ packer build -only=virtualbox-iso -var-file=debian85.json debian.json
+        $ packer build -only=virtualbox-iso -var-file=debian85-i386.json debian.json
+
+5. box の配置と取り込み
+
+        $ cd $HOME/vagrant
+        $ ln -s boxcutter-debian/box .
+        $ vagrant box add debian711 box/virtualbox/debian711-nocm-0.1.0.box
+
 ## 必要ツールのインストール
 
 * live-buildと関連ツール
