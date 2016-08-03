@@ -1,5 +1,11 @@
 # Debian Live開発環境の整備
 
+## ディレクトリ構造
+
+* $HOME/vagrant 以下に仮想マシン、git リポジトリ、共有フォルダ等一式を置く
+* $HOME/vagrant/development 以下に、https://github.com/cmsi/MateriAppsLive https://github.com/cmsi/ma-alps 等の git リポジトリ一式を clone して仮想マシンと共有
+* $HOME/vagrant/data を生成物の共有に使用
+
 ## Debian仮想環境の準備
 
 ### VirtualBox, Vagrant, Packerのインストール(Mac OS X)
@@ -50,14 +56,14 @@
 1. (初回のみ) https://github.com/boxcutter/debian を https://github.com/cmsi/boxcutter-debian に fork
 2. (初回のみ) ローカル環境に clone
 
-        $ cd $HOME/vagrant
+        $ cd $HOME/vagrant/development
         $ git clone git@github.com:cmsi/boxcutter-debian.git
         $ cd boxcutter-debian
         $ git remote add upstream git@github.com:boxcutter/debian.git
 
 3. upstream のマージ
 
-        $ cd $HOME/vagrant/boxcutter-debian
+        $ cd $HOME/vagrant/development/boxcutter-debian
         $ git fetch upstream
         $ git checkout master
         $ git merge upstream/master
@@ -66,7 +72,7 @@
 
 4. boxの作成
 
-        $ cd $HOME/vagrant/boxcutter-debian
+        $ cd $HOME/vagrant/development/boxcutter-debian
         $ git checkout malive
         $ git fetch
         $ git merge origin/malive
@@ -78,8 +84,30 @@
 5. box の配置と取り込み
 
         $ cd $HOME/vagrant
-        $ ln -s boxcutter-debian/box .
+        $ ln -s development/boxcutter-debian/box .
         $ vagrant box add debian711 box/virtualbox/debian711-nocm-0.1.0.box
+        $ vagrant box add debian711 box/virtualbox/debian711-i386-nocm-0.1.0.box
+        $ vagrant box add debian711 box/virtualbox/debian85-nocm-0.1.0.box
+        $ vagrant box add debian711 box/virtualbox/debian85-i386-nocm-0.1.0.box
+
+### 仮想マシンの操作
+
+1. 仮想マシンの作成・立ち上げ・ログイン
+
+        $ cd $HOME/vagrant
+        $ mkdir debian711
+        $ cd debian711
+        $ vagrant init debian711
+        $ vagrant up
+        $ vagrant ssh
+
+2. 仮想マシンの停止
+
+        $ vagrant halt
+
+3. 仮想マシンの破棄
+
+        $ vagrant destroy
 
 ## 必要ツールのインストール
 
