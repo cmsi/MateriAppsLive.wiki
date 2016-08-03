@@ -16,32 +16,32 @@ $ packer version
 ```
 ## MateriApps LIVE! ISOイメージの準備
 
-$HOME/malive にMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.8-x86_64.hybrid.iso, MateriAppsLive-1.8-i386.hybrid.iso) を準備
+$HOME/vagrant/dataにMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.10-x86_64.hybrid.iso, MateriAppsLive-1.10-i386.hybrid.iso)を準備
 
 ## Packer設定ファイルの準備
 
 ```sh
-$ sh /somewhere_to_MateriAppsLive/packer/setup.sh 1.8 malive
+$ sh $HOME/vagrant/development/MateriAppsLive/packer/setup.sh 1.10 $HOME/vagrant/data
 ```
 
-Packerテンプレート(malive-x86_64.json, malive-i386.json, malive-ltx-x86_64.json, malive-ltx-i386.json)と、Debianプレコンフィグレーションファイル(preseed.cfg)が$HOME/maliveに作成される
+Packerテンプレート(malive-x86_64.json, malive-i386.json, malive-ltx-x86_64.json, malive-ltx-i386.json)と、Debianプレコンフィグレーションファイル(preseed.cfg)が$HOME/vagrant/dataに作成される
 
 ## Packerの実行
 
 x86_64版を作成する場合
 
 ```sh
-$ cd $HOME
-$ packer build malive/malive-x86_64.json
+$ cd $HOME/vagrant
+$ packer build data/malive-x86_64.json
 ```
 i386版を作成する場合
 
 ```sh
-$ cd $HOME
-$ packer build malive/malive-i386.json
+$ cd $HOME/vagrant
+$ packer build data/malive-i386.json
 ```
 
-$HOME/output-virtualbox-iso の下に OVA形式の仮想ディスクイメージが作成される。(作成の様子 YouTube -https://youtu.be/lTRf4k97cms)
+$HOME/vagrant/output-virtualbox-iso の下に OVA形式の仮想ディスクイメージが作成される。(作成の様子 YouTube -https://youtu.be/lTRf4k97cms)
 
 ## 参考になったページ
 
