@@ -1,4 +1,4 @@
-# Debian Liveの初期設定
+# Debian Live開発環境の整備
 
 ## 必要ツールのインストール
 
