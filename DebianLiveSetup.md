@@ -8,7 +8,7 @@
 
 ## Debian仮想環境の準備
 
-### VirtualBox, Vagrant, Packerのインストール(Mac OS X)
+### VirtualBox, Vagrant, Packerのインストール (Mac OS X)
 
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 2. Vagrant のインストール https://www.vagrantup.com/downloads.html
@@ -23,7 +23,7 @@
 
    環境変数PATHに /opt/packer を追加
 
-### VirtualBox, Vagrant, Packerのインストール(CentOS)
+### VirtualBox, Vagrant, Packerのインストール (CentOS)
 
 1. VirtualBox のインストール (参考資料: https://wiki.centos.org/HowTos/Virtualization/VirtualBox)
 
@@ -109,36 +109,30 @@
 
         $ vagrant destroy
 
-## 必要ツールのインストール
+## 仮想マシンの設定 (仮想マシン内で作業)
 
-* live-buildと関連ツール
+### live-buildと関連ツール
 
-        # apt-get install live-build live-boot live-config
-        # apt-get install cdbs debhelper devscripts quilt reprepro
+        $ sudo apt-get update
+        $ sudo apt-get install live-build
+        $ sudo apt-get install apt-cacher-ng
+        $ sudo apt-get install cdbs debhelper devscripts quilt reprepro
 
-* キャッシュ
+### 開発環境
 
-        # apt-get install apt-cacher-ng
+        $ sudo apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion libsqlite3-dev liblapack-dev
+        $ sudo apt-get install python-h5py python-numpy python-matplotlib python-scipy
 
-* 動作確認のためのツール
+### ドキュメント環境
 
-        # apt-get install qemu wodim
+        $ sudo apt-get install texlive-lang-cjk nkf
 
-* 開発環境
+### markdown関連
 
-        # apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion libsqlite3-dev liblapack-dev
-        # apt-get install python-h5py python-numpy python-matplotlib python-scipy
+        $ sudo apt-get install ruby1.9.1-dev
+        $ sudo gem install github-markdown
 
-* ドキュメント環境
-
-        # apt-get install texlive-lang-cjk nkf
-
-* markdown関連
-
-        # apt-get install ruby1.9.1-dev
-        # gem install github-markdown
-
-* Debian Liveの設定のひな形
+### Debian Liveの設定のひな形
 
         $ git clone http://live.debian.net/git/live-images.git
 
