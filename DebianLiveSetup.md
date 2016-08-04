@@ -1,5 +1,14 @@
 # Debian Live開発環境の整備
 
+## 更新履歴
+
+### 2016/08/01
+
+- VirtualBox 5.0.26にアップデート (Mac, CentOS)
+- Vagrant 1.8.5にアップデート (Mac, CentOS)
+- Packer 0.10.1にアップデート (Mac, CentOS)
+- debian711, debian711-i386, debian85, debian85-i386 vagrant box を作成
+
 ## ディレクトリ構造
 
 * $HOME/vagrant 以下に仮想マシン、git リポジトリ、共有フォルダ等一式を置く
