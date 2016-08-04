@@ -123,22 +123,22 @@
 ### live-buildと関連ツール
 
     $ sudo apt-get update
-    $ sudo apt-get install live-build
-    $ sudo apt-get install apt-cacher-ng
-    $ sudo apt-get install cdbs debhelper devscripts quilt reprepro
+    $ sudo apt-get -y install live-build
+    $ sudo apt-get -y install apt-cacher-ng
+    $ sudo apt-get -y install cdbs debhelper devscripts quilt reprepro
 
 ### 開発環境
 
-    $ sudo apt-get install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion libsqlite3-dev liblapack-dev
-    $ sudo apt-get install python-h5py python-numpy python-matplotlib python-scipy
+    $ sudo apt-get -y install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev -y libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion libsqlite3-dev liblapack-dev
+    $ sudo apt-get -y install python-h5py python-numpy python-matplotlib python-scipy
 
 ### ドキュメント環境
 
-    $ sudo apt-get install texlive-lang-cjk nkf
+    $ sudo apt-get -y install texlive-lang-cjk nkf
 
 ### markdown関連
 
-    $ sudo apt-get install ruby1.9.1-dev
+    $ sudo apt-get -y install ruby1.9.1-dev
     $ sudo gem install github-markdown
 
 ### Debian Liveの設定のひな形
