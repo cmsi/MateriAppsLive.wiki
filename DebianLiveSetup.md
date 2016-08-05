@@ -101,12 +101,12 @@
 
 ### 仮想マシンの操作
 
-1. 仮想マシンの作成・立ち上げ・ログイン
+1. 仮想マシンの作成・立ち上げ・ログイン (Debian 7.11 amd64 の例)
 
         $ cd $HOME/vagrant
-        $ mkdir debian711
-        $ cd debian711
-        $ vagrant init debian711
+        $ mkdir madev711
+        $ cd madev711
+        $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev711 Vagrantfile
         $ vagrant up
         $ vagrant ssh
 
