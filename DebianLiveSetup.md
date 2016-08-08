@@ -120,6 +120,11 @@
 
 ## 仮想マシンの設定 (仮想マシン内で作業)
 
+### 環境変数
+
+    $ ln -s /development/MateriAppsLive/vagrant/dot.bash_profile $HOME/.bash_profile
+    $ ln -s /development/MateriAppsLive/vagrant/dot.quiltrc $HOME/.quiltrc
+
 ### live-buildと関連ツール
 
     $ sudo apt-get update
