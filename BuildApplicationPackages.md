@@ -2,12 +2,65 @@
 
 [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [materiappslive](#live), [vesta](#vesta)
 
+## 各アプリケーションパッケージの GitHub リポジトリ
+
+* AkaiKKR: https://github.com/cmsi/ma-akaikkr
+* ALPS: https://github.com/cmsi/ma-alps
+* BSA: https://github.com/cmsi/ma-bsa
+* C-Tools: https://github.com/cmsi/ma-c-tools
+* ERmod: https://github.com/cmsi/ma-ermod
+* DSQSS: https://github.com/cmsi/ma-dsqss
+* Feram: https://github.com/cmsi/ma-feram
+* GAMESS Setup: https://github.com/cmsi/ma-gamess-setup
+* HPhi: https://github.com/cmsi/ma-hphi
+* MateriApps Keyring: https://github.com/cmsi/ma-materiapps-keyring
+* MateriApps LIVE! Base: https://github.com/cmsi/ma-materiappslive
+* OpenMX: https://github.com/cmsi/ma-openmx
+* Paraview: https://github.com/cmsi/ma-paraview
+* Paraview Wrapper: https://github.com/cmsi/ma-paraview-wrapper
+* SMASH: https://github.com/cmsi/ma-smash
+* TAPIOCA: https://github.com/cmsi/ma-tapioca
+* VESTA: https://github.com/cmsi/ma-vesta
+* VMD Setup: https://github.com/cmsi/ma-vmd-setup
+* XCrysDen Wrapper: https://github.com/cmsi/ma-xcrysden-wrapper
+* XTAPP: https://github.com/cmsi/ma-xtapp
+
 ## 下準備
 
 ```sh
 sudo aptitude update
 sudo aptitude full-upgrade
 ```
+
+## ソースファイルの準備
+
+各パッケージの README.md 参照
+
+## パッケージのビルド方法
+
+1. パッケージ名の設定
+
+        PACKAGE=xxx
+
+2. ビルドディレクトリの準備
+
+        cd $HOME/build
+        sh /development/ma-$PACKAGE/setup.sh
+
+3. パッケージのビルド
+
+        cd $HOME/build
+        sh /development/ma-$PACKAGE/build.sh 2>&1 | tee build.log
+
+4. パッケージへの署名
+
+        cd $HOME/build
+        debsign $PACKAGE_*.changes 
+
+5. リポジトリへの登録
+
+        cd $HOME/build
+        sh /development/MateriAppsLive/repos/add_repo.sh $PACKAGE_*.changes
 
 ## <a name="akaikkr"></a>AkaiKKR (20140704-1)
 
