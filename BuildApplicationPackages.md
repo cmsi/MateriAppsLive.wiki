@@ -45,22 +45,22 @@ sudo aptitude full-upgrade
 2. ビルドディレクトリの準備
 
         cd $HOME/build
-        sh /development/ma-$PACKAGE/setup.sh
+        sh /development/ma-${PACKAGE}/setup.sh
 
 3. パッケージのビルド
 
         cd $HOME/build
-        sh /development/ma-$PACKAGE/build.sh 2>&1 | tee build.log
+        sh /development/ma-${PACKAGE}/build.sh 2>&1 | tee build.log
 
 4. パッケージへの署名
 
         cd $HOME/build
-        debsign $PACKAGE_*.changes 
+        debsign ${PACKAGE}_*.changes 
 
 5. リポジトリへの登録
 
         cd $HOME/build
-        sh /development/MateriAppsLive/repos/add_repo.sh $PACKAGE_*.changes
+        sh /development/MateriAppsLive/repos/add_repo.sh ${PACKAGE}_*.changes
 
 ## <a name="akaikkr"></a>AkaiKKR (20140704-1)
 
