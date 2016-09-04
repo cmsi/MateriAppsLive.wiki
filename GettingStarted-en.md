@@ -43,7 +43,7 @@ When you find other problems, please report the environment of your machine (mod
 
 ## <a name="usage"></a>3. Information of each application
 
-Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -81,6 +81,16 @@ For more detailed information, please look at "[AkaiKKR Information](https://git
        ![boot](GettingStarted-alps.jpg)
 
 For more detailed information, please look at "[ALPS Information](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)" in MateriApp LIVE! wiki.
+
+### <a name="bsa"></a>BSA
+
+1. Tutorials: Sample files are available in /usr/share/bsa/Sample
+2. Example
+
+        $ new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
+        $ new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
+
+For more detailed information, please look at [BSA Official Page](http://kenjiharada.github.io/BSA/index_cc2.html).
 
 ### <a name="dsqss"></a>DSQSS
 
@@ -185,6 +195,18 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
    3. Operate the visualization software ngmx.
 
       After ngmx starts up, check the “Protein” on the popping dialog box and click the OK button. The boundary of the system and the calculated peptide molecule will display. Choose “Animate” inside “Display” menu on the upper menu bar. A dialog box will display on the bottom of the window. Click ">>" button and you will watch the move of the peptide molecule.
+
+### <a name="hphi"></a>HPhi
+
+1. Tutorials: Sample files are available in /usr/share/hphi/samples
+2. Example: Solve antiferromagnetic S=1/2 Heisenberg chain by the Lanczos method
+
+        $ cp -rp /usr/share/hphi/samples/Standard/Spin/HeisenbergChain .
+        $ cd HeisenbergChain
+        $ HPhi -s StdFace.def
+
+For more detailed information, please look at [HPhi Official Page](https://github.com/QLMS/HPhi).
+
 
 ### <a name="openmx"></a>OpenMX
 
