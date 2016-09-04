@@ -43,7 +43,7 @@
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [Hphi](#hphi), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -85,7 +85,8 @@
 
 ### <a name="bsa"></a>BSA
 
-1. サンプルの実行
+1. チュートリアル: /usr/share/bsa/Sample にサンプルファイルが格納されています.
+2. サンプルの実行
 
         $ new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
         $ new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
@@ -197,6 +198,17 @@ http://loto.sourceforge.net/feram/ がホームページです．
    3. 可視化ソフト ngmx の操作
 
       プログラムの起動後, 出てきたダイアログボックス内の "Protein" と書かれている箇所のチェックを入れ, OK ボタンをクリック. 系の境界と計算したペプチド分子が表示される. 上部 "Display" メニューの "Animate" を選択. 下にダイアログボックスが出現する.  ▶▶ボタンをクリックするとペプチドの動く様子が見られる.
+
+### <a name="hphi"></a>HPhi
+
+1. チュートリアル: /usr/share/hphi/samples にサンプルファイルが格納されています.
+2. サンプルの実行: 反強磁性 S=1/2 Heisenberg chain を Lanczos 法で解く
+
+        $ cp -rp /usr/share/hphi/samples/Standard/Spin/HeisenbergChain .
+        $ cd HeisenbergChain
+        $ HPhi -s StdFace.def
+
+より詳しい情報は、[HPhi公式ページ](https://github.com/QLMS/HPhi)をご覧ください.
 
 ### <a name="openmx"></a>OpenMX
 
