@@ -16,26 +16,26 @@ $ packer version
 ```
 ## MateriApps LIVE! ISOイメージの準備
 
-$HOME/vagrant/dataにMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.10-x86_64.hybrid.iso, MateriAppsLive-1.10-i386.hybrid.iso)を準備
+$HOME/vagrant/dataにMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.11-amd64.hybrid.iso, MateriAppsLive-1.11-i386.hybrid.iso)を準備
 
 ## Packer設定ファイルの準備
 
 ```sh
 $ cd $HOME/vagrant/data
-$ sh ../development/MateriAppsLive/packer/setup.sh 1.10
+$ sh ../development/MateriAppsLive/packer/setup.sh 1.11
 ```
 
-Packerテンプレート(malive-x86_64.json, malive-i386.json, malive-ltx-x86_64.json, malive-ltx-i386.json)と、Debianプレコンフィグレーションファイル(preseed.cfg)が$HOME/vagrant/dataに作成される
+Packerテンプレート(malive-amd64.json, malive-i386.json, malive-ltx-amd64.json, malive-ltx-i386.json)と、Debianプレコンフィグレーションファイル(preseed.cfg)が$HOME/vagrant/dataに作成される
 
 ## Packerの実行
 
-x86_64版を作成する場合
+64ビット版を作成する場合
 
 ```sh
 $ cd $HOME/vagrant/data
-$ packer build malive-x86_64.json
+$ packer build malive-amd64.json
 ```
-i386版を作成する場合
+32ビット版を作成する場合
 
 ```sh
 $ cd $HOME/vagrant/data
