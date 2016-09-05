@@ -5,18 +5,10 @@
 * 「スタートメニュー」⇒「Accessories」⇒「LXTerminal」
 * 「cat /etc/materiapps_version」と入力しリターン
 
-# バージョン1.7から1.8へのアップデート
+# バージョン1.5〜1.10から1.11へのアップデート
 
 * 「スタートメニュー」⇒「Accessories」⇒「LXTerminal」
 * 「sudo aptitude udpate」と入力しリターン
 * パスワードを訊かれるので「live」を入力
 * 「sudo aptitude upgrade」と入力しリターン
-* 「sudo aptitude install vmd-setup」と入力しリターン
-
-# バージョン1.5,1.6から1.8へのアップデート
-
-* 「スタートメニュー」⇒「Accessories」⇒「LXTerminal」
-* 「sudo aptitude udpate」と入力しリターン
-* パスワードを訊かれるので「live」を入力
-* 「sudo aptitude upgrade」と入力しリターン
-* 「sudo aptitude install avogadro rasmol vesta c-tools vmd-setup」と入力しリターン
+* 「sudo aptitude install avogadro rasmol vesta c-tools vmd-setup dsqss lammps lammps-doc bsa hphi python-pip python-virtualenv」と入力しリターン
