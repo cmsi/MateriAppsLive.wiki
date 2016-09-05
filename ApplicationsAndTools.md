@@ -49,10 +49,18 @@
 
   生体分子向けにデザインされたオープンソースの分子動力学パッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/gromacs)]
 
+* LAMMPS
+
+  オープンソースの汎用古典分子動力学アプリケーション... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/lammps)]
+
 ### 強相関系・有効模型計算
 * ALPS
 
   磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
+
+* BSA
+
+  スケーリング則をデータに適用することで、臨界現象を特徴づける臨界指数等を自動的に決定する... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/bsa)]
 
 * DSQSS
 
@@ -61,6 +69,10 @@
 * feram
 
   強誘電体を対象とした高速分子動力学シミュレーター...  [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/feram)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
+
+* HPhi
+
+  並列計算機に対応した数値厳密対角化法による有効模型ソルバーパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/hphi)]
 
 ### 連続体シミュレーション
 
