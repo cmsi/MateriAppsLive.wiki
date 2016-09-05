@@ -125,6 +125,8 @@
     $ ln -s /development/MateriAppsLive/vagrant/dot.bash_profile $HOME/.bash_profile
     $ ln -s /development/MateriAppsLive/vagrant/dot.quiltrc $HOME/.quiltrc
 
+## 以下は vagrant up の際に自動的に provision される
+
 ### live-buildと関連ツール
 
     $ sudo apt-get update
