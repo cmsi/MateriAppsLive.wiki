@@ -23,7 +23,7 @@ git checkout -b release-1.0 develop
   - rsync を使ってアップロード. 例) 
 
      ```sh
-rsync -avP -e ssh MateriAppsLive-1.7-*.hybrid.iso frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
+rsync -avP -e ssh MateriAppsLive-* frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
 ```
   - ISOイメージファイル名: MateriAppsLive-(バージョン)-(アーキテクチャ).hybrid.iso
   - リリースノート(README.md)をWebインターフェースを用いてアップロード
