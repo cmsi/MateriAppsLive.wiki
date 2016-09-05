@@ -52,10 +52,18 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/gromacs)]
 
+* LAMMPS
+
+  A general-purpose open-source application for classical molecular dynamics simulation, distributed under the GPL license... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/lammps)]
+
 ### Strongly correlated systems/effective model calculation
 * ALPS
 
   A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
+
+* BSA
+
+  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/bsa-1)]
 
 * DSQSS
 
@@ -64,6 +72,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * feram
 
   A fast molecular dynamics simulator for ferroelectrics...  [[MateriApps](http://ma.cms-initiative.jp/en/listapps/feram)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
+
+* HPhi
+
+  A numerical solver package for a wide range of quantum lattice models... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/hphi)]
 
 ### Visualization, modeling, data analysis, supplementary tools
 * Avogadro
