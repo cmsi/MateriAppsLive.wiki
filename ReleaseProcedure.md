@@ -7,7 +7,7 @@
 git checkout -b release-1.0 develop
 ```
 * live/materiapps_versionにバージョン番号を設定し、commit
-* MateriApps LIVE! (64bit, 32bit)を[ビルド](../DebianLiveBuild)し、テスト・修正を行う
+* MateriApps LIVE! (64bit, 32bit)を[ビルド](DebianLiveBuild)し、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
 
 ## リリース
