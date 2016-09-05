@@ -7,7 +7,7 @@
 git checkout -b release-1.0 develop
 ```
 * live/materiapps_versionにバージョン番号を設定し、commit
-* MateriApps LIVE! (64bit, 32bit)をビルドし、テスト・修正を行う
+* MateriApps LIVE! (64bit, 32bit)を[ビルド](../DebianLiveBuild)し、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
 
 ## リリース
@@ -16,6 +16,8 @@ git checkout -b release-1.0 develop
 * materiappslive パッケージを更新
 * OVA版、LTX版のREADME.htmlを更新
 * バージョン番号の確認: 
+* MateriApps LIVE! (64bit, 32bit)を[ビルド](../DebianLiveBuild)
+* OVAイメージを[作成](../VirtualBoxOVABuild)
 * 公開版ISOイメージ(64bit, 32bit)、OVA版、LTX版を作成、SourceForgeへアップロード
   - Webインターフェースでフォルダ(例: Release-1.0)を作成
   - rsync を使ってアップロード. 例) 
