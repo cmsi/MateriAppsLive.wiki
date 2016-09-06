@@ -63,7 +63,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * BSA
 
-  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/bsa-1)]
+  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/bsa)]
 
 * DSQSS
 
