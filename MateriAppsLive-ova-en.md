@@ -42,7 +42,7 @@ MateriApps LIVE! OVA Edition is a virtual disk image of [MateriApps LIVE!](http:
     2. Open "Shared Folders" tab, and click "+" icon on the right to add a new shared folder definition
     3. Click "v" sign on the right of "Folder Path:" field, and choose "Other". In the file dialog box, select a folder being shared between Host OS and MateriApps LIVE!
     4. Enable "Auto-mount" check box and press "OK" button.
-    5. After booting (rebooting) the virtual machine, you can see the folder selected in step 3 under /mnt/sf_... in MateriApps LIVE!
+    5. After booting (rebooting) the virtual machine, you can see the folder selected in step 3 under /media/sf_... in MateriApps LIVE!
 
 2. Connect a USB stick memory to MateriApps LIVE!
     * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
