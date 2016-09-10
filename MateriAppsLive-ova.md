@@ -42,7 +42,7 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
     2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
     3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
     4. 「自動マウント」をチェックし、「OK」。
-    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/mnt/sf_... の下に見える
+    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/media/sf_... の下に見える
 
 2. USBフラッシュメモリを仮想マシンに接続する
     * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
