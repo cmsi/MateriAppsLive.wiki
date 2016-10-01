@@ -31,33 +31,39 @@
 sudo aptitude update
 sudo aptitude full-upgrade
 ```
+## <a name="build"></a>パッケージのビルド方法
 
-## ソースファイルの準備
+1. ソースファイルの準備
 
-各パッケージの README.md 参照
+   各パッケージの README.md 参照
 
-## パッケージのビルド方法
-
-1. パッケージ名の設定
+2. パッケージ名の設定
 
         PACKAGE=xxx
 
-2. ビルドディレクトリの準備
+3. (リリース時のみ)
+
+   1. changelog
+
+             cd /development/ma-${PACKAGE}
+             dch --release
+
+4. ビルドディレクトリの準備
 
         cd $HOME/build
         sh /development/ma-${PACKAGE}/setup.sh
 
-3. パッケージのビルド
+5. パッケージのビルド
 
         cd $HOME/build
         sh /development/ma-${PACKAGE}/build.sh 2>&1 | tee build.log
 
-4. パッケージへの署名
+6. パッケージへの署名
 
         cd $HOME/build
         debsign ${PACKAGE}_*.changes 
 
-5. リポジトリへの登録
+7. リポジトリへの登録
 
         cd $HOME/build
         sh /development/MateriAppsLive/repos/add_repo.sh ${PACKAGE}_*.changes
