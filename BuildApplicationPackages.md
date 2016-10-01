@@ -31,7 +31,7 @@
 sudo aptitude update
 sudo aptitude full-upgrade
 ```
-## <a name="build"></a>パッケージのビルド方法
+## パッケージのビルド方法
 
 1. ソースファイルの準備
 
@@ -46,7 +46,15 @@ sudo aptitude full-upgrade
    1. changelog
 
              cd /development/ma-${PACKAGE}
-             dch --release
+             dch --release ""
+
+   2. master ブランチへのマージとタグの作成
+
+             git checkout master
+             git merge develop
+             git tag -a ...
+             git push origin master develop ...
+             git checkout develop
 
 4. ビルドディレクトリの準備
 
