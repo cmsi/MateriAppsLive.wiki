@@ -88,7 +88,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * OpenDX
 
-  An open-source visualization tool
+  An open-source visualization tool... [[MateriApps](http://ma.cms-initiative.jp/en/application-list/opendx)]
 
 * ParaView
 
