@@ -87,7 +87,7 @@
 
 * OpenDX
 
-  オープンソースの可視化ツール
+  オープンソースの可視化ツール... [[MateriApps](http://ma.cms-initiative.jp/ja/index/listapps/opendx)]
 
 * ParaView
 
