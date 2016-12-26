@@ -23,7 +23,7 @@
 
 * Quantum ESPRESSO
 
-  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/quantum-espresso)]
+  擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/quantum_espresso)]
 
 * xTAPP
 
