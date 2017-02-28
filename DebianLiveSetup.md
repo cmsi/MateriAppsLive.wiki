@@ -9,6 +9,13 @@
 - Packer 0.10.1にアップデート (Mac, CentOS)
 - debian711, debian711-i386, debian85, debian85-i386 vagrant box を作成
 
+### 2017/02/28
+
+- VirtualBox 5.1.14にアップデート (Mac, CentOS)
+- Vagrant 1.9.1にアップデート (Mac, CentOS)
+- Packer 0.12.2にアップデート (Mac, CentOS)
+- debian87, debian87-i386 vagrant box を作成
+
 ## ディレクトリ構造
 
 * $HOME/vagrant 以下に仮想マシン、git リポジトリ、共有フォルダ等一式を置く
@@ -23,7 +30,7 @@
 2. Vagrant のインストール https://www.vagrantup.com/downloads.html
 3. Packer のインストール https://www.packer.io/downloads.html
 
-        $ VERSION=0.10.1
+        $ VERSION=0.12.2
         $ open ~/Downloads/packer_${VERSION}_darwin_amd64.zip
         $ sudo mkdir -p /opt/packer-${VERSION}
         $ sudo cp ~/Downloads/packer /opt/packer-${VERSION}
@@ -39,17 +46,17 @@
         $ cd /etc/yum.repos.d
         $ sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
         $ sudo yum -y install dkms
-        $ sudo yum -y install VirtualBox-5.0
+        $ sudo yum -y install VirtualBox-5.1
         $ sudo usermod -a -G vboxusers username
 
 2. Vagrant のインストール
 
-        $ VERSION=1.8.5
+        $ VERSION=1.9.1
         $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
 
 3. Packer のインストール
 
-        $ VERSION=0.10.1
+        $ VERSION=0.12.2
         $ sudo mkdir -p /opt/packer-${VERSION}
         $ cd /opt/packer-${VERSION}
         $ sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
@@ -85,28 +92,24 @@
         $ git checkout malive
         $ git fetch
         $ git merge origin/malive
-        $ packer build -only=virtualbox-iso -var-file=debian711.json debian.json
-        $ packer build -only=virtualbox-iso -var-file=debian711-i386.json debian.json
-        $ packer build -only=virtualbox-iso -var-file=debian85.json debian.json
-        $ packer build -only=virtualbox-iso -var-file=debian85-i386.json debian.json
+        $ packer build -only=virtualbox-iso -var-file=debian87.json debian.json
+        $ packer build -only=virtualbox-iso -var-file=debian87-i386.json debian.json
 
 5. box の配置と取り込み
 
         $ cd $HOME/vagrant
         $ ln -s development/boxcutter-debian/box .
-        $ vagrant box add debian711 box/virtualbox/debian711-nocm-0.1.0.box
-        $ vagrant box add debian711 box/virtualbox/debian711-i386-nocm-0.1.0.box
-        $ vagrant box add debian711 box/virtualbox/debian85-nocm-0.1.0.box
-        $ vagrant box add debian711 box/virtualbox/debian85-i386-nocm-0.1.0.box
+        $ vagrant box add debian711 box/virtualbox/debian87-nocm-0.1.0.box
+        $ vagrant box add debian711 box/virtualbox/debian87-i386-nocm-0.1.0.box
 
 ### 仮想マシンの操作
 
-1. 仮想マシンの作成・立ち上げ・ログイン (Debian 7.11 amd64 の例)
+1. 仮想マシンの作成・立ち上げ・ログイン (Debian 8.7 amd64 の例)
 
         $ cd $HOME/vagrant
-        $ mkdir madev711
-        $ cd madev711
-        $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev711 Vagrantfile
+        $ mkdir madev87
+        $ cd madev87
+        $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev87 Vagrantfile
         $ vagrant up
         $ vagrant ssh
 
