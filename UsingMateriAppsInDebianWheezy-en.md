@@ -6,31 +6,31 @@ How to Install MateriApps Applications on Normal Debian Wheezy
 1. Add the following three lines into /etc/apt/sources.list
 
    ```
-# for MateriApps LIVE!
-deb http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
-deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
-```
+   # for MateriApps LIVE!
+   deb http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
+   deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
+   ```
 
 2. Update Debian package list
 
    ```sh
-$ sudo aptitude update
-```
+   $ sudo aptitude update
+   ```
 
    You can safely ignore warning "No GPG Public Key".
 
 3. Install MateriApps LIVE! GPG public key package
 
    ```sh
-$ wget http://download.sourceforge.net/project/materiappslive/Debian/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
-$ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
-```
+   $ wget http://download.sourceforge.net/project/materiappslive/Debian/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
+   $ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
+   ```
 
 4. Update Debian package list again
 
    ```sh
-$ sudo aptitude update
-```
+   $ sudo aptitude update
+   ```
 
    There should appear no warning message this time.
 
@@ -38,10 +38,10 @@ $ sudo aptitude update
    1. ALPS
 
       ```sh
-$ sudo aptitude install task-alps
-```
+      $ sudo aptitude install task-alps
+      ```
    2. feram
 
       ```sh
-$ sudo aptitude install feram
-```
+      $ sudo aptitude install feram
+      ```
