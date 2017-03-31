@@ -5,7 +5,7 @@ MateriAppsアプリケーションを通常のDebian Wheezyにインストール
 
 1. /etc/apt/sources.listに以下の3行を追加
 
-   ```
+```
 # for MateriApps LIVE!
 deb http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
 deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
@@ -13,7 +13,7 @@ deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy
 
 2. Debian パッケージのリストを更新
 
-   ```sh
+```sh
 $ sudo aptitude update
 ```
 
@@ -21,27 +21,28 @@ $ sudo aptitude update
 
 3. MateriApps LIVE!のGPG公開鍵をインストール
 
-   ```sh
+```sh
 $ wget http://download.sourceforge.net/project/materiappslive/Debian/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
 $ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
 ```
 
 4. 再度、Debian パッケージのリストを更新
 
-   ```sh
+```sh
 $ sudo aptitude update
 ```
 
    今回は警告は出ないはず
 
 5. MateriAppsアプリケーションのインストール例
-   1. alps
+    1. alps
 
-      ```sh
-$ sudo aptitude install task-alps
-```
-   2. feram
+    ```sh
+    $ sudo aptitude install task-alps
+    ```
 
-      ```sh
-$ sudo aptitude install feram
-```
+    2. feram
+
+    ```sh
+    $ sudo aptitude install feram
+    ```
