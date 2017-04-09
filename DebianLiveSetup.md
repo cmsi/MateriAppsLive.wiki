@@ -2,6 +2,12 @@
 
 ## 更新履歴
 
+### 2017/04/10
+
+- debian8 を 8.7.1 にアップデート
+- スクリプトを boxcutter-debian から MateriAppsLive/vagrant-box に移動
+- vagrant box 名を debian8-amd64-8.7.1 等に変更
+
 ### 2016/08/01
 
 - VirtualBox 5.0.26にアップデート (Mac, CentOS)
@@ -69,33 +75,15 @@
 
 ### Vagrant boxの作成
 
-1. (初回のみ) https://github.com/boxcutter/debian を https://github.com/cmsi/boxcutter-debian に fork
-2. (初回のみ) ローカル環境に clone
+1. boxの作成
 
-        $ cd $HOME/vagrant/development
-        $ git clone git@github.com:cmsi/boxcutter-debian.git
-        $ cd boxcutter-debian
-        $ git remote add upstream git@github.com:boxcutter/debian.git
+        $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
+        $ sh build-debian7-amd64.sh
+        $ sh build-debian7-i386.sh
+        $ sh build-debian8-amd64.sh
+        $ sh build-debian8-i386.sh
 
-3. upstream のマージ
-
-        $ cd $HOME/vagrant/development/boxcutter-debian
-        $ git fetch upstream
-        $ git checkout master
-        $ git merge upstream/master
-        $ git checkout malive
-        $ git merge master
-
-4. boxの作成
-
-        $ cd $HOME/vagrant/development/boxcutter-debian
-        $ git checkout malive
-        $ git fetch
-        $ git merge origin/malive
-        $ packer build -only=virtualbox-iso -var-file=debian87.json debian.json
-        $ packer build -only=virtualbox-iso -var-file=debian87-i386.json debian.json
-
-5. box の配置と取り込み
+2. box の配置と取り込み
 
         $ cd $HOME/vagrant
         $ ln -s development/boxcutter-debian/box .
