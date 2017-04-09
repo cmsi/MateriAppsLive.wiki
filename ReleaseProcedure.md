@@ -4,8 +4,8 @@
 * developブランチからリリースブランチを作成. 例)
 
    ```sh
-git checkout -b release-1.0 develop
-```
+   git checkout -b release-1.0 develop
+   ```
 * live/materiapps_versionにバージョン番号を設定し、commit
 * MateriApps LIVE! (64bit, 32bit)を[ビルド](DebianLiveBuild)し、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
@@ -23,8 +23,8 @@ git checkout -b release-1.0 develop
   - rsync を使ってアップロード. 例) 
 
      ```sh
-rsync -avP -e ssh MateriAppsLive-* frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
-```
+     rsync -avP -e ssh MateriAppsLive-* frs.sourceforge.net:/home/frs/project/materiappslive/Release-1.0
+     ```
   - ISOイメージファイル名: MateriAppsLive-(バージョン)-(アーキテクチャ).hybrid.iso
   - リリースノート(README.md)をWebインターフェースを用いてアップロード
   - Default Download を変更
@@ -32,26 +32,26 @@ rsync -avP -e ssh MateriAppsLive-* frs.sourceforge.net:/home/frs/project/materia
 * masterにマージしtagを付ける. 例)
 
    ```sh
-git checkout master
-git merge --no-ff release-1.0
-git tag -a 1.0
-```
+   git checkout master
+   git merge --no-ff release-1.0
+   git tag -a 1.0
+   ```
 
 * developにマージした後, リリースブランチを削除. 例)
 
    ```sh
-git checkout develop
-git merge --no-ff release-1.0
-git branch -d release-1.0
-```
+   git checkout develop
+   git merge --no-ff release-1.0
+   git branch -d release-1.0
+   ```
 * githubにpush. 例)
 
    ```sh
-git push origin develop
-git push origin master
-git push origin 1.0
-git push origin :release-1.0
-```
+   git push origin develop
+   git push origin master
+   git push origin 1.0
+   git push origin :release-1.0
+   ```
 * MateriApps LIVE!メインページ(gh-pagesブランチ)をアップデート (ダウンロードリンクの修正も忘れずに)
 * 収録アプリについて、MateriApps のアプリのタグを更新
 * malive-tutorial/setup/setup.key を更新、setup.pdf を作成、slideshare にアップロード
@@ -59,7 +59,6 @@ git push origin :release-1.0
 * Twitterで告知
 (* CMSI週間ニュースで告知)
 * CCMSのウェブページのニュース
-*
 
 ## Reference
 
