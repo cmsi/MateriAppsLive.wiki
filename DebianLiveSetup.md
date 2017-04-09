@@ -83,20 +83,26 @@
         $ sh build-debian8-amd64.sh
         $ sh build-debian8-i386.sh
 
-2. box の配置と取り込み
+2. box の SourceForge へのアップロード
 
-        $ cd $HOME/vagrant
-        $ ln -s development/boxcutter-debian/box .
-        $ vagrant box add debian711 box/virtualbox/debian87-nocm-0.1.0.box
-        $ vagrant box add debian711 box/virtualbox/debian87-i386-nocm-0.1.0.box
+        $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
+        $ rsync -avP -e ssh box/virtualbox/debian*.box frs.sourceforge.net:/home/frs/project/materiappslive/Debian/box/
+        $ rm -f box
+
+3. box の配置と取り込み
+
+        $ vagrant box add debian7-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-7.11.0.box
+        $ vagrant box add debian7-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-7.11.0.box
+        $ vagrant box add debian8-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-8.7.1.box
+        $ vagrant box add debian8-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-8.7.1.box
 
 ### 仮想マシンの操作
 
-1. 仮想マシンの作成・立ち上げ・ログイン (Debian 8.7 amd64 の例)
+1. 仮想マシンの作成・立ち上げ・ログイン (Debian 8 amd64 の例)
 
         $ cd $HOME/vagrant
-        $ mkdir madev87
-        $ cd madev87
+        $ mkdir madev8-amd64
+        $ cd madev8-amd64
         $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev87 Vagrantfile
         $ vagrant up
         $ vagrant ssh
