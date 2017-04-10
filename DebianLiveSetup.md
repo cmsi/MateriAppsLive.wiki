@@ -1,4 +1,4 @@
-# Debian Live開発環境の整備
+# Debian Live開発・テスト環境の整備
 
 ## 更新履歴
 
