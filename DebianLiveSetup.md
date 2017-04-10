@@ -4,16 +4,12 @@
 
 ### 2017/04/10
 
-- debian8 を 8.7.1 にアップデート
-- スクリプトを boxcutter-debian から MateriAppsLive/vagrant-box に移動
-- vagrant box 名を debian8-amd64-8.7.1 等に変更
-
-### 2016/08/01
-
-- VirtualBox 5.0.26にアップデート (Mac, CentOS)
-- Vagrant 1.8.5にアップデート (Mac, CentOS)
-- Packer 0.10.1にアップデート (Mac, CentOS)
-- debian711, debian711-i386, debian85, debian85-i386 vagrant box を作成
+- VirtualBox 5.1.18にアップデート (Mac, CentOS)
+- Vagrant 1.9.3にアップデート (Mac, CentOS)
+- Packer 1.0.0にアップデート (Mac, CentOS)
+- debian8 を8.7.1にアップデート
+- スクリプトをboxcutter-debianからMateriAppsLive/vagrant-boxに移動
+- vagrant box名をdebian8-amd64-8.7.1等に変更
 
 ### 2017/02/28
 
@@ -21,6 +17,13 @@
 - Vagrant 1.9.1にアップデート (Mac, CentOS)
 - Packer 0.12.2にアップデート (Mac, CentOS)
 - debian87, debian87-i386 vagrant box を作成
+
+### 2016/08/01
+
+- VirtualBox 5.0.26にアップデート (Mac, CentOS)
+- Vagrant 1.8.5にアップデート (Mac, CentOS)
+- Packer 0.10.1にアップデート (Mac, CentOS)
+- debian711, debian711-i386, debian85, debian85-i386 vagrant box を作成
 
 ## ディレクトリ構造
 
@@ -36,10 +39,10 @@
 2. Vagrant のインストール https://www.vagrantup.com/downloads.html
 3. Packer のインストール https://www.packer.io/downloads.html
 
-        $ VERSION=0.12.2
-        $ open ~/Downloads/packer_${VERSION}_darwin_amd64.zip
+        $ VERSION=1.0.0
+        $ open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
         $ sudo mkdir -p /opt/packer-${VERSION}
-        $ sudo cp ~/Downloads/packer /opt/packer-${VERSION}
+        $ sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
         $ sudo rm -f /opt/packer
         $ sudo ln -s packer-${VERSION} /opt/packer
 
@@ -57,12 +60,12 @@
 
 2. Vagrant のインストール
 
-        $ VERSION=1.9.1
+        $ VERSION=1.9.3
         $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
 
 3. Packer のインストール
 
-        $ VERSION=0.12.2
+        $ VERSION=1.0.0
         $ sudo mkdir -p /opt/packer-${VERSION}
         $ cd /opt/packer-${VERSION}
         $ sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
