@@ -2,6 +2,11 @@
 
 ## 更新履歴
 
+### 2017/04/11
+
+- VirtualBox 5.0.36にダウングレード (CentOS) 
+  - 参考: https://www.virtualbox.org/ticket/16063
+
 ### 2017/04/10
 
 - VirtualBox 5.1.18にアップデート (Mac, CentOS)
@@ -39,12 +44,12 @@
 2. Vagrant のインストール https://www.vagrantup.com/downloads.html
 3. Packer のインストール https://www.packer.io/downloads.html
 
-        $ VERSION=1.0.0
-        $ open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
-        $ sudo mkdir -p /opt/packer-${VERSION}
-        $ sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
-        $ sudo rm -f /opt/packer
-        $ sudo ln -s packer-${VERSION} /opt/packer
+       $ VERSION=1.0.0
+       $ open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
+       $ sudo mkdir -p /opt/packer-${VERSION}
+       $ sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
+       $ sudo rm -f /opt/packer
+       $ sudo ln -s packer-${VERSION} /opt/packer
 
    環境変数PATHに /opt/packer を追加
 
@@ -52,27 +57,27 @@
 
 1. VirtualBox のインストール (参考資料: https://wiki.centos.org/HowTos/Virtualization/VirtualBox)
 
-        $ cd /etc/yum.repos.d
-        $ sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
-        $ sudo yum -y install dkms
-        $ sudo yum -y install VirtualBox-5.1
-        $ sudo usermod -a -G vboxusers username
+       $ cd /etc/yum.repos.d
+       $ sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
+       $ sudo yum -y install dkms
+       $ sudo yum -y install VirtualBox-5.0
+       $ sudo usermod -a -G vboxusers username
 
 2. Vagrant のインストール
 
-        $ VERSION=1.9.3
-        $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
+       $ VERSION=1.9.3
+       $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
 
 3. Packer のインストール
 
-        $ VERSION=1.0.0
-        $ sudo mkdir -p /opt/packer-${VERSION}
-        $ cd /opt/packer-${VERSION}
-        $ sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
-        $ sudo unzip packer_${VERSION}_linux_amd64.zip
-        $ sudo rm -f packer_${VERSION}_linux_amd64.zip
-        $ sudo rm -f /opt/packer
-        $ sudo ln -s packer-${VERSION} /opt/packer
+       $ VERSION=1.0.0
+       $ sudo mkdir -p /opt/packer-${VERSION}
+       $ cd /opt/packer-${VERSION}
+       $ sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
+       $ sudo unzip packer_${VERSION}_linux_amd64.zip
+       $ sudo rm -f packer_${VERSION}_linux_amd64.zip
+       $ sudo rm -f /opt/packer
+       $ sudo ln -s packer-${VERSION} /opt/packer
 
    環境変数PATHに /opt/packer を追加
 
@@ -80,76 +85,89 @@
 
 1. boxの作成
 
-        $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
-        $ sh build-debian7-amd64.sh
-        $ sh build-debian7-i386.sh
-        $ sh build-debian8-amd64.sh
-        $ sh build-debian8-i386.sh
+       $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
+       $ sh build-debian7-amd64.sh
+       $ sh build-debian7-i386.sh
+       $ sh build-debian8-amd64.sh
+       $ sh build-debian8-i386.sh
 
 2. box の SourceForge へのアップロード
 
-        $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
-        $ rsync -avP -e ssh box/virtualbox/debian*.box frs.sourceforge.net:/home/frs/project/materiappslive/Debian/box/
-        $ rm -f box
+       $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
+       $ rsync -avP -e ssh box/virtualbox/debian*.box frs.sourceforge.net:/home/frs/project/materiappslive/Debian/box/
+       $ rm -f box
 
-3. box の配置と取り込み
+3. box の vagrant への取り込み
 
-        $ vagrant box add debian7-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-7.11.0.box
-        $ vagrant box add debian7-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-7.11.0.box
-        $ vagrant box add debian8-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-8.7.1.box
-        $ vagrant box add debian8-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-8.7.1.box
+       $ vagrant box add debian7-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-7.11.0.box
+       $ vagrant box add debian7-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-7.11.0.box
+       $ vagrant box add debian8-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-8.7.1.box
+       $ vagrant box add debian8-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-8.7.1.box
 
-### 仮想マシンの操作
+## テスト用仮想マシン
 
 1. 仮想マシンの作成・立ち上げ・ログイン (Debian 8 amd64 の例)
 
-        $ cd $HOME/vagrant
-        $ mkdir madev8-amd64
-        $ cd madev8-amd64
-        $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev87 Vagrantfile
-        $ vagrant up
-        $ vagrant ssh
+       $ cd $HOME/vagrant
+       $ mkdir debian8-amd64
+       $ cd debian8-amd64
+       $ vagrant init debian8-amd64
+       $ vagrant up
+       $ vagrant ssh
 
 2. 仮想マシンの停止
 
-        $ vagrant halt
+       $ vagrant halt
 
 3. 仮想マシンの破棄
 
-        $ vagrant destroy
+       $ vagrant destroy
 
-## 仮想マシンの設定 (仮想マシン内で作業)
+## 開発用仮想マシン
 
-### 環境変数
+1. 仮想マシンの作成・立ち上げ (Debian 8 amd64 の例)
 
-    $ ln -s /development/MateriAppsLive/vagrant/dot.bash_profile $HOME/.bash_profile
-    $ ln -s /development/MateriAppsLive/vagrant/dot.quiltrc $HOME/.quiltrc
+       $ cd $HOME/vagrant
+       $ mkdir madev8-amd64
+       $ cd madev8-amd64
+       $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev8 Vagrantfile
+       $ vagrant up
 
-## 以下は vagrant up の際に自動的に provision される
+2. 仮想マシンの設定 (仮想マシン内で作業)
 
-### live-buildと関連ツール
+       $ ln -s /development/MateriAppsLive/vagrant/dot.bash_profile $HOME/.bash_profile
+       $ ln -s /development/MateriAppsLive/vagrant/dot.quiltrc $HOME/.quiltrc
 
-    $ sudo apt-get update
-    $ sudo apt-get -y install live-build
-    $ sudo apt-get -y install apt-cacher-ng
-    $ sudo apt-get -y install cdbs debhelper devscripts quilt reprepro
+## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
 
-### 開発環境
+1. live-buildと関連ツール
 
-    $ sudo apt-get -y install build-essential cmake-curses-gui gfortran git libatlas-base-dev libboost-all-dev libfftw3-dev libhdf5-serial-dev -y libqt4-dev ltrace hdf5-tools openmpi-bin ruby subversion libsqlite3-dev liblapack-dev
-    $ sudo apt-get -y install python-h5py python-numpy python-matplotlib python-scipy
+       $ sudo apt-get update
+       $ sudo apt-get -y install live-build apt-cacher-ng
+       $ sudo apt-get -y install cdbs devscripts quilt reprepro cmake
 
-### ドキュメント環境
+2. 開発環境
 
-    $ sudo apt-get -y install texlive-lang-cjk nkf
+       $ sudo apt-get -y install gfortran mpi-default-dev
+       $ sudo apt-get -y install libboost-all-dev libhdf5-serial-dev libsqlite3-dev liblapack-dev libfftw3-dev
+       $ sudo apt-get -y install python-matplotlib
 
-### markdown関連
+3. ドキュメント環境
 
-    $ sudo apt-get -y install ruby1.9.1-dev
-    $ sudo gem install github-markdown
+       $ sudo apt-get -y --no-install-recommends install texlive-lang-cjk nkf
 
-### Debian Liveの設定のひな形
+4. markdown関連
+
+       $ sudo apt-get -y install ruby1.9.1-dev
+       $ sudo gem install github-markdown
+
+5. タイムゾーンの設定
+
+       $ cp -fp /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
+       $ echo 'Asia/Tokyo' > /etc/timezone
+
+## Debian Liveの設定のひな形
 
     $ git clone http://live.debian.net/git/live-images.git
 
-  live-images/images/lxde-desktop 中の auto と config ディレクトリをコピー
+live-images/images/lxde-desktop 中の auto と config ディレクトリをコピー
