@@ -69,7 +69,7 @@
        $ VERSION=1.9.3
        $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
 
-   vagrant box add時にエラーが出るのを防ぐため、以下を実行
+   vagrant box add時にエラーが出る(curlが異常終了する)のを防ぐため、以下を実行
 
        $ sudo cp -p /usr/bin/curl /opt/vagrant/embedded/bin/curl 
 
@@ -91,23 +91,23 @@
 1. boxの作成
 
        $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
-       $ sh build-debian7-amd64.sh
-       $ sh build-debian7-i386.sh
-       $ sh build-debian8-amd64.sh
-       $ sh build-debian8-i386.sh
+       $ sh build-debian.sh
 
-2. box の SourceForge へのアップロード
+2. SourceForge (https://sourceforge.net/projects/materiappslive/files/Debian/box/)へのアップロード
 
        $ cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
-       $ rsync -avP -e ssh box/virtualbox/debian*.box frs.sourceforge.net:/home/frs/project/materiappslive/Debian/box/
-       $ rm -f box
+       $ sh upload.sh
 
 3. box の vagrant への取り込み
 
-       $ vagrant box add debian7-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-7.11.0.box
-       $ vagrant box add debian7-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-7.11.0.box
-       $ vagrant box add debian8-amd64 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64-8.7.1.box
-       $ vagrant box add debian8-i386 https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386-8.7.1.box
+       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian7-amd64.json
+       $ vagrant box add debian7-amd64.json
+       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian7-i386.json
+       $ vagrant box add debian7-i386.json
+       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64.json
+       $ vagrant box add debian8-amd64.json
+       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386.json
+       $ vagrant box add debian8-i386.json
 
 ## テスト用仮想マシン
 
@@ -116,7 +116,7 @@
        $ cd $HOME/vagrant
        $ mkdir debian8-amd64
        $ cd debian8-amd64
-       $ vagrant init debian8-amd64
+       $ vagrant init madev/debian8-amd64
        $ vagrant up
        $ vagrant ssh
 
@@ -130,15 +130,18 @@
 
 ## 開発用仮想マシン
 
-1. 仮想マシンの作成・立ち上げ (Debian 8 amd64 の例)
+1. 仮想マシンの作成
 
        $ cd $HOME/vagrant
-       $ mkdir madev8-amd64
-       $ cd madev8-amd64
-       $ cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.madev8 Vagrantfile
-       $ vagrant up
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do mkdir -p $m; cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
+ madev8-amd64
 
-2. 仮想マシンの設定 (仮想マシン内で作業)
+2. 仮想マシンの立ち上げ(例)
+
+       $ cd $HOME/vagrant/madev8-amd64
+       $ vagrant up
+    
+3. 仮想マシンの設定 (仮想マシン内で作業)
 
        $ ln -s /development/MateriAppsLive/vagrant/dot.bash_profile $HOME/.bash_profile
        $ ln -s /development/MateriAppsLive/vagrant/dot.quiltrc $HOME/.quiltrc
