@@ -6,6 +6,7 @@
 
 - VirtualBox 5.0.36にダウングレード (CentOS) 
   - 参考: https://www.virtualbox.org/ticket/16063
+- Vagrant 1.9.3でvagrant box addが上手く動かない問題を解決する手順を追加 (CentOS)
 
 ### 2017/04/10
 
@@ -67,6 +68,10 @@
 
        $ VERSION=1.9.3
        $ sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
+
+   vagrant box add時にエラーが出るのを防ぐため、以下を実行
+
+       $ sudo cp -p /usr/bin/curl /opt/vagrant/embedded/bin/curl 
 
 3. Packer のインストール
 
