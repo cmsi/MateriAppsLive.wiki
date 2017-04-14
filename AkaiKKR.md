@@ -7,7 +7,6 @@
 ## Webページ
 
 * MateriApps: http://ma.cms-initiative.jp/ja/listapps/akaikkr
-* AkaiKKR: http://kkr.phys.sci.osaka-u.ac.jp/jp/
 
 ## サンプルファイル
 
