@@ -100,14 +100,10 @@
 
 3. box の vagrant への取り込み
 
-       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian7-amd64.json
-       $ vagrant box add debian7-amd64.json
-       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian7-i386.json
-       $ vagrant box add debian7-i386.json
-       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-amd64.json
-       $ vagrant box add debian8-amd64.json
-       $ wget https://sourceforge.net/projects/materiappslive/files/Debian/box/debian8-i386.json
-       $ vagrant box add debian8-i386.json
+       $ for j in debian7-amd64.json debian7-i386.json debian8-amd64.json debian8-i386.json; do
+           wget https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
+           vagrant box add $j
+         done
 
 ## テスト用仮想マシン
 
@@ -133,12 +129,30 @@
 1. 仮想マシンの作成
 
        $ cd $HOME/vagrant
-       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do mkdir -p $m; ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile; done
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do 
+           mkdir -p $m
+           ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
+         done
 
 2. 仮想マシンの立ち上げとセットアップ
 
        $ cd $HOME/vagrant
-       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh"); done
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
+           vagrant up $m
+           vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh" $m
+         done
+
+3. 仮想マシンの停止
+
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
+           vagrant halt $m
+         done
+
+4. 仮想マシンの破棄
+
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
+           vagrant destroy -f $m
+         done
 
 ## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
 
