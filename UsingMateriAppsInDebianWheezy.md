@@ -3,46 +3,51 @@ MateriAppsアプリケーションを通常のDebian Wheezyにインストール
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy-en)/日本語\]
 
-1. /etc/apt/sources.listに以下の3行を追加
+1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
-```
-# for MateriApps LIVE!
-deb http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
-deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
-```
+   * http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-jessie.list MateriApps LIVE! version 2 for jessie
+   * http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-wheezy.list MateriApps LIVE! version 2 for wheezy
+   * http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-1-wheezy.list MateriApps LIVE! version 1 (only for wheezy)
+   * http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-jessie-test.list test repository of MateriApps LIVE! version 2 for jessie
+   * http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-wheezy-test.list test repository of MateriApps LIVE! version 2 for wheezy
+
+   例 (MateriApps LIVE! version 2 for jessie)
+   ```
+   $ wget http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-jessie-test.list
+   $ sudo cp materiapps-2-jessie-test.list /etc/apt/sources.list.d
+   ```
 
 2. Debian パッケージのリストを更新
 
-```sh
-$ sudo aptitude update
-```
+   ```sh
+   $ sudo apt-get update
+   ```
 
-   "GPGの公開鍵がない"という警告が出るが気にしなくてよい
+   "GPGの公開鍵がない"という警告が出るがこの時点では気にしなくてよい
 
 3. MateriApps LIVE!のGPG公開鍵をインストール
 
-```sh
-$ wget http://download.sourceforge.net/project/materiappslive/Debian/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
-$ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
-```
+   ```sh
+   $ sudo apt-get --allow-unauthenticated install materiapps-keyring
+   ```
 
 4. 再度、Debian パッケージのリストを更新
 
-```sh
-$ sudo aptitude update
-```
+   ```sh
+   $ sudo apt-get update
+   ```
 
    今回は警告は出ないはず
 
 5. MateriAppsアプリケーションのインストール例
     1. alps
 
-    ```sh
-    $ sudo aptitude install task-alps
-    ```
+       ```sh
+       $ sudo apt-get install task-alps
+       ```
 
     2. feram
 
-    ```sh
-    $ sudo aptitude install feram
-    ```
+       ```sh
+       $ sudo apt-get install feram
+       ```
