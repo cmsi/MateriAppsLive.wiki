@@ -142,8 +142,7 @@
     
 3. 仮想マシンの設定 (仮想マシン内で作業)
 
-       $ ln -s /development/MateriAppsLive/vagrant/dot.bash_profile $HOME/.bash_profile
-       $ ln -s /development/MateriAppsLive/vagrant/dot.quiltrc $HOME/.quiltrc
+       vagrant$ sh /development/MateriAppsLive/vagrant/setup.sh
 
 ## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
 
