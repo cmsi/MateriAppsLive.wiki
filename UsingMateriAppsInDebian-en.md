@@ -1,7 +1,7 @@
-How to Install MateriApps Applications on Normal Debian Wheezy
-====================================================================
+How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
+=====================================================================
 
-\[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy)\]
+\[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
 1. Add the following three lines into /etc/apt/sources.list
 
