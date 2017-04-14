@@ -5,16 +5,15 @@ MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインス�
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
-   * [materiapps-2-jessie.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-jessie.list): MateriApps LIVE! version 2 for Debian 8 (jessie)
-   * [materiapps-2-wheezy.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-wheezy.list): MateriApps LIVE! version 2 for Debian 7 (wheezy)
-   * [materiapps-1-wheezy.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-1-wheezy.list): MateriApps LIVE! version 1 [only for Debian7 (wheezy)]
-   * [materiapps-2-jessie-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-jessie-test.list): test repository of MateriApps LIVE! version 2 for Debian 8 (jessie)
-   * [materiapps-2-wheezy-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-wheezy-test.list): test repository of MateriApps LIVE! version 2 for Debian 7 (wheezy)
+   * [materiapps-jessie.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
+   * [materiapps-wheezy.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
+   * [materiapps-jessie-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie-test.list): test repository for Debian 8 (jessie)
+   * [materiapps-wheezy-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy-test.list): test repository for Debian 7 (wheezy)
 
-   例: MateriApps LIVE! version 2 for Debian 8 (jessie)
+   例: for Debian 8 (jessie)
    ```
-   $ wget http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-2-jessie-test.list
-   $ sudo cp materiapps-2-jessie-test.list /etc/apt/sources.list.d
+   $ wget http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list
+   $ sudo cp materiapps-jessie.list /etc/apt/sources.list.d
    ```
 
 2. Debian パッケージのリストを更新
