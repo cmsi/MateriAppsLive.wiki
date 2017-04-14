@@ -1,7 +1,7 @@
-MateriAppsアプリケーションを通常のDebian Wheezyにインストールする方法
+MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインストールする方法
 ===================================================================================
 
-\[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebianWheezy-en)/日本語\]
+\[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
