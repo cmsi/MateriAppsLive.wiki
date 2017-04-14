@@ -133,16 +133,12 @@
 1. 仮想マシンの作成
 
        $ cd $HOME/vagrant
-       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do mkdir -p $m; cp $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile; done
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do mkdir -p $m; ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile; done
 
-2. 仮想マシンの立ち上げ(例)
+2. 仮想マシンの立ち上げとセットアップ
 
-       $ cd $HOME/vagrant/madev8-amd64
-       $ vagrant up
-    
-3. 仮想マシンの設定 (仮想マシン内で作業)
-
-       vagrant$ sh /development/MateriAppsLive/vagrant/setup.sh
+       $ cd $HOME/vagrant
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do cd $m; vagrant up; vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh"; done
 
 ## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
 
@@ -154,7 +150,7 @@
 
 2. 開発環境
 
-       $ sudo apt-get -y install gfortran mpi-default-dev
+       $ sudo apt-get -y install gfortran mpi-default-dev mpi-default-bin
        $ sudo apt-get -y install libboost-all-dev libhdf5-serial-dev libsqlite3-dev liblapack-dev libfftw3-dev
        $ sudo apt-get -y install python-matplotlib
 
