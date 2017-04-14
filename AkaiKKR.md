@@ -6,7 +6,7 @@
 
 ## Webページ
 
-* MateriApps: http://ma.cms-initiative.jp/ja/listapps/machikaneyama2002
+* MateriApps: http://ma.cms-initiative.jp/ja/listapps/akaikkr
 * AkaiKKR: http://kkr.phys.sci.osaka-u.ac.jp/jp/
 
 ## サンプルファイル
@@ -18,16 +18,16 @@
   1. /usr/share/akaikkr/in をカレントディレクトリにコピー
 
       ```sh
-cp -rp /usr/share/akaikkr/in
-```
+      cp -rp /usr/share/akaikkr/in .
+      ```
   2. out ディレクトリと data ディレクトリを作成
 
       ```sh
-mkdir out data
-```
+      mkdir out data
+      ```
 
   3. 実行例
 
       ```sh
-specx < in/co
-```
+      specx < in/co
+      ```
