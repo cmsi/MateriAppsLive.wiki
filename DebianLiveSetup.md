@@ -138,7 +138,7 @@
 2. 仮想マシンの立ち上げとセットアップ
 
        $ cd $HOME/vagrant
-       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do cd $m; vagrant up; vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh"; done
+       $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh"); done
 
 ## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
 
