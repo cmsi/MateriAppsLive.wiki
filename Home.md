@@ -30,3 +30,5 @@ Welcome to the MateriApps LIVE! wiki!
     * [VirtualBox用OVAイメージの作成方法](wiki/VirtualBoxOVABuild)
     * gitのブランチ命名規則は[Successful Git Branching Model](http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html)に従う
     * [リリース手順](wiki/ReleaseProcedure)
+* References / 参考文献
+    * [Live Systems Manual](https://debian-live.alioth.debian.org/live-manual/stable/manual/html/live-manual.en.html)
