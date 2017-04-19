@@ -5,7 +5,7 @@ MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインス�
 
 1. apt-transport-https パッケージのインストール
 
-   ```
+   ```sh
    sudo apt-get install apt-transport-https
    ```
 
@@ -16,30 +16,30 @@ MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインス�
    * [materiapps-jessie-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie-test.list): test repository for Debian 8 (jessie)
    * [materiapps-wheezy-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy-test.list): test repository for Debian 7 (wheezy)
 
-   例: for Debian 8 (jessie)
-   ```
-   $ wget http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list
-   $ sudo cp materiapps-jessie.list /etc/apt/sources.list.d
+   例) for Debian 8 (jessie)
+   ```sh
+   wget http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list
+   sudo cp materiapps-jessie.list /etc/apt/sources.list.d
    ```
 
 3. Debian パッケージのリストを更新
 
    ```sh
-   $ sudo apt-get update
+   sudo apt-get update
    ```
 
    "GPGの公開鍵がない"という警告が出るがこの時点では気にしなくてよい
 
-4. MateriApps LIVE!のGPG公開鍵をインストール
+4. MateriApps LIVE!のGPG公開鍵パッケージをインストール
 
    ```sh
-   $ sudo apt-get --allow-unauthenticated install materiapps-keyring
+   sudo apt-get --allow-unauthenticated install materiapps-keyring
    ```
 
 4. 再度、Debian パッケージのリストを更新
 
    ```sh
-   $ sudo apt-get update
+   sudo apt-get update
    ```
 
    今回は警告は出ないはず
@@ -48,11 +48,11 @@ MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインス�
     1. alps
 
        ```sh
-       $ sudo apt-get install task-alps
+       sudo apt-get install task-alps
        ```
 
     2. feram
 
        ```sh
-       $ sudo apt-get install feram
+       sudo apt-get install feram
        ```
