@@ -3,45 +3,55 @@ How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
-1. Add the following three lines into /etc/apt/sources.list
-
-   ```
-   # for MateriApps LIVE!
-   deb http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
-   deb-src http://download.sourceforge.net/project/materiappslive/Debian/apt wheezy main non-free contrib
-   ```
-
-2. Update Debian package list
+1. Install apt-transport-https package
 
    ```sh
-   $ sudo aptitude update
+   sudo apt-get install apt-transport-https
    ```
 
-   You can safely ignore warning "No GPG Public Key".
+2. Put one of the following files in /etc/apt/sources.list.d/
+
+   * [materiapps-jessie.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
+   * [materiapps-wheezy.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
+   * [materiapps-jessie-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie-test.list): test repository for Debian 8 (jessie)
+   * [materiapps-wheezy-test.list](http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy-test.list): test repository for Debian 7 (wheezy)
+
+   ex) for Debian 8 (jessie)
+   ```sh
+   wget http://download.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list
+   sudo cp materiapps-jessie.list /etc/apt/sources.list.d
+   ```
+
+3. Update Debian package list
+
+   ```sh
+   sudo apt-get update
+   ```
+
+   For the moment you can safely ignore warning "No GPG Public Key".
 
 3. Install MateriApps LIVE! GPG public key package
 
    ```sh
-   $ wget http://download.sourceforge.net/project/materiappslive/Debian/apt/pool/main/m/materiapps-keyring/materiapps-keyring_20150214-1_all.deb
-   $ sudo dpkg -i materiapps-keyring_20150214-1_all.deb
+   sudo apt-get --allow-unauthenticated install materiapps-keyring
    ```
 
 4. Update Debian package list again
 
    ```sh
-   $ sudo aptitude update
+   sudo apt-get update
    ```
 
    There should appear no warning message this time.
 
-5. Example of installation of MateriApps applications
+5. Examples of installation of MateriApps applications
    1. ALPS
 
       ```sh
-      $ sudo aptitude install task-alps
+      sudo apt-get install task-alps
       ```
    2. feram
 
       ```sh
-      $ sudo aptitude install feram
+      sudo apt-get install feram
       ```
