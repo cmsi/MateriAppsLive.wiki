@@ -138,20 +138,21 @@
 
        $ cd $HOME/vagrant
        $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
-           vagrant up $m
-           vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh" $m
+           (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh")
          done
 
 3. 仮想マシンの停止
 
+       $ cd $HOME/vagrant
        $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
-           vagrant halt $m
+           (cd $m && vagrant halt)
          done
 
 4. 仮想マシンの破棄
 
+       $ cd $HOME/vagrant
        $ for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
-           vagrant destroy -f $m
+           (cd $m && vagrant destroy -f)
          done
 
 ## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
