@@ -1,19 +1,11 @@
 # VirtualBox用OVAイメージの作成
 
-## VirtualBoxのインストール・アップデート
+## VirtualBox, Packerのインストール
 
-1. https://www.virtualbox.org から VirtualBox の最新版をダウンロード・インストール
+参照: [Debian Live開発・テスト環境の整備](https://github.com/cmsi/MateriAppsLive/wiki/DebianLiveSetup)
 
-## Packerのインストール・アップデート
+参照: [Debian Live開発・テスト環境の整備](wiki/DebianLiveSetup)
 
-1. https://www.packer.io/downloads.html から Packer の最新版をダウンロード
-2. /opt/packer の下に展開
-3. /opt/packer を環境変数 PATH に追加する
-4. 動作確認
-
-```sh
-$ packer version
-```
 ## MateriApps LIVE! ISOイメージの準備
 
 $HOME/vagrant/dataにMateriApps LIVE!のISOイメージ(例: MateriAppsLive-1.11-amd64.hybrid.iso, MateriAppsLive-1.11-i386.hybrid.iso)を準備
