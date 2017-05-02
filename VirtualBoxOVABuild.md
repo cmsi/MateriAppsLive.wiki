@@ -2,9 +2,7 @@
 
 ## VirtualBox, Packerのインストール
 
-参照: [Debian Live開発・テスト環境の整備](https://github.com/cmsi/MateriAppsLive/wiki/DebianLiveSetup)
-
-参照: [Debian Live開発・テスト環境の整備](wiki/DebianLiveSetup)
+参照: [Debian Live開発・テスト環境の整備](DebianLiveSetup)
 
 ## MateriApps LIVE! ISOイメージの準備
 
