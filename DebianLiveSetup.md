@@ -160,7 +160,7 @@
 1. live-buildと関連ツール
 
        $ sudo apt-get update
-       $ sudo apt-get -y install live-build apt-cacher-ng
+       $ sudo apt-get -y install live-build apt-cacher-ng syslinux
        $ sudo apt-get -y install cdbs devscripts quilt reprepro cmake
 
 2. 開発環境
