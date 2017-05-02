@@ -175,7 +175,7 @@
 
 4. markdown関連
 
-       $ sudo apt-get -y install ruby1.9.1-dev
+       $ sudo apt-get -y install ruby-dev
        $ sudo gem install github-markdown
 
 5. タイムゾーンの設定
