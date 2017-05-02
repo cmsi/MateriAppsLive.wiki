@@ -6,7 +6,7 @@ MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインス�
 1. apt-transport-https パッケージのインストール
    ```sh
    sudo apt-get update
-   sudo apt-get install apt-transport-https
+   sudo apt-get -y install apt-transport-https
    ```
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
