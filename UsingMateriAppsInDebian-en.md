@@ -3,6 +3,12 @@ How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
+1. Install apt-transport-https package
+   ```sh
+   sudo apt-get update
+   sudo apt-get install apt-transport-https
+   ```
+
 1. Put one of the following files in /etc/apt/sources.list.d/
 
    * [materiapps-jessie.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
@@ -16,7 +22,7 @@ How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
    sudo cp materiapps-jessie.list /etc/apt/sources.list.d
    ```
 
-2. Update Debian package list
+1. Update Debian package list
 
    ```sh
    sudo apt-get update
@@ -24,13 +30,13 @@ How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
 
    For the moment you can safely ignore warning "No GPG Public Key".
 
-3. Install MateriApps LIVE! GPG public key package
+1. Install MateriApps LIVE! GPG public key package
 
    ```sh
    sudo apt-get --allow-unauthenticated install materiapps-keyring
    ```
 
-4. Update Debian package list again
+1. Update Debian package list again
 
    ```sh
    sudo apt-get update
@@ -38,13 +44,13 @@ How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
 
    There should appear no warning message this time.
 
-5. Examples of installation of MateriApps applications
+1. Examples of installation of MateriApps applications
    1. ALPS
 
       ```sh
       sudo apt-get install task-alps
       ```
-   2. feram
+   1. feram
 
       ```sh
       sudo apt-get install feram
