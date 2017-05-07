@@ -1,9 +1,34 @@
 # FAQ Frequently Asked Questions / よくある質問
 
+* [Software update / ソフトウェアアップデート](#update)
 * [Login and Logout / ログイン・ログアウト](#login)
 * [Keyboard / キーボード](#keyboard)
 * [Japanese Input / 日本語入力](#japanese)
 * [Teminal / ターミナル](#terminal)
+
+***
+
+* <a name="update"></a>Software update / ソフトウェアアップデート
+  * MateriApps LIVE! 1.11 (あるいはそれ以前)で
+    ```sh
+    sudo apt-get update
+    ```
+    を実行すると以下のようなエラーが出力される
+    ```
+    Err http://download.sourceforge.net wheezy/main Sources      
+      404  Not Found
+    ...
+    E: Some index files failed to download. They have been ignored, or old ones used instead.
+    ```
+
+    Sourceforgeのダウンロードの仕組みが変更になったことが原因。以下の手順にしたがって、ダウンロード用のURLを修正すればよい
+    ```sh
+    sudo rm /etc/apt/sources.list.d/materiapps.list 
+    sudo apt-get -y install apt-transport-https
+    wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list
+    sudo cp materiapps-wheezy.list /etc/apt/sources.list.d/
+    sudo apt-get update
+    ```
 
 ***
 
@@ -21,15 +46,21 @@
 * <a name="keyboard"></a>Keyboard / キーボード
   * 起動後にキーボードのレイアウトを日本語に変更したい
 
-         setxkbmap -layout jp
+    ```sh
+    setxkbmap -layout jp
+    ```
 
   * 起動後にキーボードのレイアウトを英語に変更したい
 
-         setxkbmap -layout us
+    ```sh
+    setxkbmap -layout us
+    ```
 
   * キーボードの CapsLock と Control を入れ替えたい
 
-         setxkbmap -option ctrl:swapcaps
+    ```sh
+    setxkbmap -option ctrl:swapcaps
+    ```
 
 ***
 
@@ -38,7 +69,7 @@
     1. 画面右下の CPU Usage Monitor グラフのすぐ右にあるアイコンをクリックして、出現したメニューから Mozc を選択
     2. Shift+space (もしくは、半角/全角キー)で日本語入力/英語入力を切り替えられる
     
-    vi内で日本語を入力するには、あらかじめ英語入力で "I" (Insert Mode)に切り替えておく必要があることに注意
+    vi内で日本語を入力するには、あらかじめ英語入力で "i" (Insert Mode)に切り替えておく必要があることに注意
 
   * emacsで日本語入力したい
     1. emacsを立ち上げる
@@ -50,4 +81,5 @@
 
 * <a name="terminal"></a>Terminal / ターミナル
   * メニューには、Xterm, UXTerminal, LXTerminal, Terminal などたくさんの種類のターミナルがあるが、どれを使えばよいか？
-    * Accessories の中にある LXTerminal がフォントなどがきれいでおすすめ
+    
+    Accessories の中にある LXTerminal がフォントなどがきれいでおすすめ
