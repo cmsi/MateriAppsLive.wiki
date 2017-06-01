@@ -127,4 +127,4 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * Editors
     * emacs, nano, vim
 * Development tools
-    * gcc, g++, gfortran, python, ruby, python, cmake, subversion, git, etc
+    * gcc, g++, gfortran, python, ruby, cmake, subversion, git, etc
