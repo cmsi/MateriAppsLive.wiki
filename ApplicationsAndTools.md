@@ -126,4 +126,4 @@
 * エディタ
     * emacs, nano, vim
 * 開発ツール
-    * gcc, g++, gfortran, python, ruby, python, cmake, subversion, git, 他
+    * gcc, g++, gfortran, python, ruby, cmake, subversion, git, 他
