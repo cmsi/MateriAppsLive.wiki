@@ -43,7 +43,7 @@
 
 ## <a name="usage"></a>3. アプリケーション毎の情報
 
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -209,6 +209,17 @@ http://loto.sourceforge.net/feram/ がホームページです．
         $ HPhi -s StdFace.def
 
 より詳しい情報は、[HPhi公式ページ](https://github.com/QLMS/HPhi)をご覧ください.
+
+### <a name="mvmc"></a>mVMC
+
+1. チュートリアル: /usr/share/mvmc/sample にサンプルファイルが格納されています.
+2. サンプルの実行: 反強磁性 S=1/2 Heisenberg chain
+
+        $ cp -rp /usr/share/mvmc/sample/Standard/Spin/HeisenbergChain .
+        $ cd HeisenbergChain
+        $ vmc -s StdFace.def
+
+より詳しい情報は、[MateriApps mVMCページ](http://ma.cms-initiative.jp/ja/listapps/mvmc)をご覧ください.
 
 ### <a name="openmx"></a>OpenMX
 
