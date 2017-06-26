@@ -17,6 +17,8 @@
 
 * CP2K
 
+  擬ポテンシャル法および全電子計算法に対応したオープンソースの第一原理計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/CP2K)]
+
 * OpenMX
 
   原子局在基底と擬ポテンシャルを用いた第一原理計算プログラム... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/openmx)]
@@ -56,7 +58,9 @@
 ### 強相関系・有効模型計算
 * ALPS
 
-  磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
+  磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/alps)]
+
+  注意事項: 全てのツール、アプリケーション、Pythonモジュールにはパスが通っているので、あらかじめalpsvars.shを読み込む必要はありません。Pythonもalpspythonではなく普通のpythonを使ってください。
 
 * DSQSS
 
@@ -70,9 +74,13 @@
 
   並列計算機に対応した数値厳密対角化法による有効模型ソルバーパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/hphi)]
 
+  注意事項: 後処理用のツール(corplot, fourier)は/usr/share/hphi/toolにインストールされています。
+
 * mVMC
 
   多体量子系の有効模型の基底状態を変分モンテカルロ法により求めるパッケージ... [[MateriApps](http://ma.cms-initiative.jp/ja/listapps/mvmc)]
+
+  注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。後処理用のツール(corplot, fourier)は/usr/share/mvmc/toolにインストールされています。
 
 ### 連続体シミュレーション
 
