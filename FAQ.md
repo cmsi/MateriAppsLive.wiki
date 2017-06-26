@@ -26,7 +26,7 @@
     $ sudo rm /etc/apt/sources.list.d/materiapps.list 
     $ sudo apt-get update
     $ sudo apt-get -y install apt-transport-https
-    $ wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list
+    $ wget http://sf.net/projects/materiappslive/files/Debian/sources/materiapps-wheezy.list
     $ sudo cp materiapps-wheezy.list /etc/apt/sources.list.d/
     $ sudo apt-get update
     ```
