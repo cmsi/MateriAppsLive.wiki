@@ -43,7 +43,7 @@ When you find other problems, please report the environment of your machine (mod
 
 ## <a name="usage"></a>3. Information of each application
 
-Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -205,8 +205,18 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
         $ cd HeisenbergChain
         $ HPhi -s StdFace.def
 
-For more detailed information, please look at [HPhi Official Page](https://github.com/QLMS/HPhi).
+For more detailed information, please look at [MateriApps HPhi Page](http://ma.cms-initiative.jp/ja/listapps/hphi).
 
+### <a name="mvmc"></a>mVMC
+
+1. Tutorials: Sample files are available in /usr/share/mvmc/sample
+2. Example: Antiferromagnetic S=1/2 Heisenberg chain
+
+        $ cp -rp /usr/share/mvmc/sample/Standard/Spin/HeisenbergChain .
+        $ cd HeisenbergChain
+        $ vmc -s StdFace.def
+
+For more detailed information, please look at [MateriApps mVMC Page](http://ma.cms-initiative.jp/ja/listapps/mvmc).
 
 ### <a name="openmx"></a>OpenMX
 
