@@ -11,7 +11,7 @@
 * <a name="update"></a>Software update / ソフトウェアアップデート
   * MateriApps LIVE! 1.11 (あるいはそれ以前)で
     ```sh
-    sudo apt-get update
+    $ sudo apt-get update
     ```
     を実行すると以下のようなエラーが出力される
     ```
@@ -23,11 +23,12 @@
 
     Sourceforgeのダウンロードの仕組みが変更になったことが原因。以下の手順にしたがって、ダウンロード用のURLを修正すればよい
     ```sh
-    sudo rm /etc/apt/sources.list.d/materiapps.list 
-    sudo apt-get -y install apt-transport-https
-    wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list
-    sudo cp materiapps-wheezy.list /etc/apt/sources.list.d/
-    sudo apt-get update
+    $ sudo rm /etc/apt/sources.list.d/materiapps.list 
+    $ sudo apt-get update
+    $ sudo apt-get -y install apt-transport-https
+    $ wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list
+    $ sudo cp materiapps-wheezy.list /etc/apt/sources.list.d/
+    $ sudo apt-get update
     ```
 
 ***
