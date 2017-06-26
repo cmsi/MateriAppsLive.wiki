@@ -17,8 +17,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * CP2K
 
-  A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems
-  [[MateriApps](http://ma.cms-initiative.jp/en/application-list/cp2k?set_language=en)]
+  A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems... 
+  [[MateriApps](http://ma.cms-initiative.jp/en/application-list/cp2k)]
   
 * OpenMX
 
@@ -61,9 +61,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
-* BSA
-
-  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/bsa)]
+  N.B. Since all ALPS tools, applications, and Python modules are placed under the standard paths, there is no need to execute alpsvars.sh. Also, please use python instead of alpspython.
 
 * DSQSS
 
@@ -77,10 +75,22 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A numerical solver package for a wide range of quantum lattice models... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/hphi)]
 
+  N.B. Postprocess tools (corplot and fourier) are installed in /usr/share/hphi/tool.
+
+* mVMC
+
+  A low-energy solver for quantum lattice models by using variational Monte Carlo method... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/mvmc)]
+
+  N.B. Execute binaries are installed as vmc and vmcdry. Postprocess tools (corplot and fourier) are installed in /usr/share/mvmc/tool.
+
 ### Visualization, modeling, data analysis, supplementary tools
 * Avogadro
 
   An open-source application of molecular modeling/editing for quantum chemical calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/avogadro)]
+
+* BSA
+
+  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/bsa)]
 
 * C-Tools
 
