@@ -1,4 +1,4 @@
-# ライブUSBの作成方法
+# ブート用ライブUSBの作成方法
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/HowToMakeLiveUSB-en)/日本語\]
 
