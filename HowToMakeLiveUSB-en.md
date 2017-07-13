@@ -1,4 +1,4 @@
-# How to make live USB
+# How to make bootable live USB
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/HowToMakeLiveUSB)\]
 
