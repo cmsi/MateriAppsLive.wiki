@@ -21,7 +21,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
     * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
-    * [How to make Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [USBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
+    * [How to make Bootable Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [ブート用ライブUSBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
