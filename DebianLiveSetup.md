@@ -203,7 +203,7 @@
 
 1. markdown関連 (Jessy)
    ```sh
-   sudo apt-get -y install rubygems
+   sudo apt-get -y install ruby2.1-dev rubygems
    sudo gem install github-markdown
    ```
 
