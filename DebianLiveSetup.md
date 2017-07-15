@@ -177,6 +177,11 @@
    sudo apt-get -y install cdbs devscripts quilt reprepro
    ```
 
+1. X11関係
+   ```sh
+   sudo apt-get -y install xauth
+   ```
+
 1. 開発環境
    ```sh
    sudo apt-get -y install git cmake
@@ -190,9 +195,15 @@
    sudo apt-get -y --no-install-recommends install texlive-lang-cjk nkf
    ```
 
-1. markdown関連
+1. markdown関連 (Wheezy)
    ```sh
    sudo apt-get -y install ruby-dev
+   sudo gem install github-markdown
+   ```
+
+1. markdown関連 (Jessy)
+   ```sh
+   sudo apt-get -y install rubygems
    sudo gem install github-markdown
    ```
 
