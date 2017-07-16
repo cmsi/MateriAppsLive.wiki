@@ -4,17 +4,20 @@
 
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
 
-1. [インストールされているソフト](ApplicationsAndTools)
-2. MateriApps LIVE!の起動方法
+## MateriApps LVIE!にインストールされているアプリ
+
+   [インストールされているソフト](ApplicationsAndTools)をご覧ください.
+
+## MateriApps LIVE!の起動方法
 
    MateriApps LIVE!は以下の方法で利用可能です.
-   * MateriApps LIVE! VirtualBox版: VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動する. [MateriApps LIVE! VirtualBox版の起動方法](wiki/GettingStartedOVA)
-   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートする. [MateriApps LIVE!ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
-   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートした後、インストーラを利用してPCのハードディスクにインストールする(現在のハードディスクの内容は上書き消去されることに注意).
+   * MateriApps LIVE! VirtualBox版: VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動する. [[起動方法](wiki/GettingStartedOVA)]
+   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートする. [[起動方法](wiki/GettingStartedUSB)]
+   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートした後、インストーラを起動してPCのハードディスクにインストールする. __現在のハードディスクの内容は上書き消去されることに注意.__
 
-3. MateriApps LIVE!上でのアプリの使用方法
+## MateriApps LIVE!上でのアプリの使用方法
 
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください. ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
