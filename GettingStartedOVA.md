@@ -2,7 +2,7 @@
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)/日本語\]
 
-以下では, MateriApps LIVE! VirtualBOX版の起動方法について説明します。ブート用USBメモリを使ってMateriApps LIVE!を起動する方法については、「[MateriApps LIVE!ブート用USBメモリからの起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)」をご覧ください.
+以下では, MateriApps LIVE! VirtualBox版の起動方法について説明します。ブート用USBメモリを使ってMateriApps LIVE!を起動する方法については、「[MateriApps LIVE!ブート用USBメモリからの起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)」をご覧ください.
 
 ## USBに含まれるファイル
 
