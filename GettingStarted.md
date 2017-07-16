@@ -6,7 +6,7 @@
 
 ## MateriApps LVIE!にインストールされているアプリ
 
-   [インストールされているソフト](ApplicationsAndTools)をご覧ください.
+   [インストールされているソフト](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools)をご覧ください.
 
 ## MateriApps LIVE!の起動方法
 
