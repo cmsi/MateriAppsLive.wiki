@@ -1,9 +1,9 @@
 Welcome to the MateriApps LIVE! wiki!
 
 * For Users/ ユーザ向け情報
-    * [Getting Started (in English)](wiki/GettingStarted-en) / [はじめの一歩(日本語)](wiki/GettingStarted)
-    * [How to start MateriApps LIVE! OVA Edition (in English)](wiki/GettingStartedOVA-en) / [MateriApps LIVE! OVA版の起動方法(日本語)](wiki/GettingStartedOVA)
-    * [How to start MateriApps LIVE! from bootable USB memory stick (in English)](wiki/GettingStartedUSB-en) / [MateriApps LIVE! をブート用USBメモリから起動する方法(日本語)](wiki/GettingStartedUSB)
+    * [Getting Started](wiki/GettingStarted-en) / [はじめの一歩](wiki/GettingStarted)
+    * [How to start MateriApps LIVE! VirtualBox Edition](wiki/GettingStartedOVA-en) / [MateriApps LIVE! VirtualBox版の起動方法](wiki/GettingStartedOVA)
+    * [How to start MateriApps LIVE! from bootable USB memory stick](wiki/GettingStartedUSB-en) / [MateriApps LIVE! ブート用USBメモリから起動する方法](wiki/GettingStartedUSB)
     * [Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en) / [MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)
     * [バージョンアップ](wiki/versionup)
     * [FAQ Frequently Asked Questions / よくある質問](wiki/FAQ)
