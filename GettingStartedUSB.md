@@ -2,7 +2,7 @@
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB-en)/日本語\]
 
-以下では, ブート用USBメモリを使ってMateriApps LIVE!を起動する方法を説明します. MateriApps LIVE! VirtualBOX版の起動方法については、[MateriApps LIVE! VirtualBox版の起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)をご覧ください.
+以下では, ブート用USBメモリを使ってMateriApps LIVE!を起動する方法を説明します. MateriApps LIVE! VirtualBOX版の起動方法については、「[MateriApps LIVE! VirtualBox版の起動方法](GettingStartedOVA)」をご覧ください.
 
 1. MateriApps LIVE! ブート用USBメモリはPCの起動中に差し込んでも認識されません. __フォーマットするかどうか聞かれますが、決してフォーマットしないようにしてください.__
 
