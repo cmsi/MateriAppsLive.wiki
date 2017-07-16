@@ -2,7 +2,7 @@
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)\]
 
-In the followings, we explain the way to boot MateriApps LIVE! from USB memory stick. Please refer to "[How to start MateriApps LIVE! VirtualBox Edition](GettingStartedOVA-en)" for the usage of MateriApps LIVE! OVA version in VirtualBox.
+In the followings, we explain the way to boot MateriApps LIVE! from USB memory stick. Please refer to "[How to start MateriApps LIVE! VirtualBox Edition](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)" for the usage of MateriApps LIVE! OVA version in VirtualBox.
 
 1. Note that the MateriApps LIVE! bootable USB memory stick will not be recognized when it is inserted during your PC is running. __Please do not answer "Yes" when you are asked if performing format the USB memory stick or not.__
 
