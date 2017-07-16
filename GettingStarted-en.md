@@ -11,8 +11,8 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](https://github.com
 ## How to start MateriApps LIVE!
 
    MateriApps LIVE! can be used in the following ways.
-   * MateriApps LIVE! VirtualBox Edition: Import MateriApps LIVE! virtual hard-disk image (OVA) into VirtualBox and boot on virtual machine. [[Startup](GettingStartedOVA-en)]
-   * MateriApps LIVE! bootable USB memory stick: Boot directly from USB memory stick including MateriApps LIVE!  boot image. [[Startup](GettingStartedUSB-en)]
+   * MateriApps LIVE! VirtualBox Edition: Import MateriApps LIVE! virtual hard-disk image (OVA) into VirtualBox and boot on virtual machine. [[Startup](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)]
+   * MateriApps LIVE! bootable USB memory stick: Boot directly from USB memory stick including MateriApps LIVE!  boot image. [[Startup](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB-en)]
    * MateriApps LIVE! bootable USB memory stick: After booting from USB memory stick including MateriApps LIVE! boot image and install on hard-disk of PC by using installer. __Please note that the present contents on hard disk will be destroyed.__
 
 ## How to use MateriApps LIVE! Applications
