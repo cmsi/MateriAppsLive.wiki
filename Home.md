@@ -19,7 +19,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [How to Install MateriApps Applications on Normal Debian Wheezy/Jessie](wiki/UsingMateriAppsInDebian-en) / [MateriApps アプリケーションを通常のDebian Wheezy/Jessieにインストールする方法](wiki/UsingMateriAppsInDebian)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
-    * [About MateriApps LIVE! OVA Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! OVA版について](wiki/MateriAppsLive-ova)
+    * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
     * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
     * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
