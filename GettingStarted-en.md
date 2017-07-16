@@ -4,46 +4,20 @@
 
 The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en.
 
-1. [Installed Applications](ApplicationsAndTools-en)
-2. [How to run MateriApps LIVE!](#boot)
-3. [How to use MateriApps LIVE! Applications](#usage)
+## Application Software installed in MateriApps LIVE!
 
-CAUTION: Please follow the procedures written in the section "[2. How to run MateriApps LIVE!](#boot)". Incorrect procedures may damage your operation system.
+Please refer to [Installed Applications](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en)
 
-## <a name="boot"></a>2. How to run MateriApps LIVE!
+## How to start MateriApps LIVE!
 
-In the followings, we explain the way to boot MateriApps LIVE! from USB stick. Please refer to [MteriApps LIVE! OVA version](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova), for the usage of MateriApps LIVE! OVA version in VirtualBox.
+   MateriApps LIVE! can be used in the following ways.
+   * MateriApps LIVE! VirtualBox Edition: Import MateriApps LIVE! virtual hard-disk image (OVA) into VirtualBox and boot on virtual machine. [[Startup](GettingStartedOVA-en)]
+   * MateriApps LIVE! bootable USB memory stick: Boot directly from USB memory stick including MateriApps LIVE!  boot image. [[Startup](GettingStartedUSB-en)]
+   * MateriApps LIVE! bootable USB memory stick: After booting from USB memory stick including MateriApps LIVE! boot image and install on hard-disk of PC by using installer. __Please note that the present contents on hard disk will be destroyed.__
 
-1. Insert the MateriApps LIVE! USB into a USB port after power of your computer is turned off.
+## How to use MateriApps LIVE! Applications
 
-   ![boot](GettingStarted-boot1.jpg)
-
-2. Open a boot device menu. 
-    * A method for opening the boot device menu depends on your computational environment. Usually, the boot device menu opens by pressing a F2 or F12 button during startup of your computer.
-    * For Mac OS X, the boot device menu opens by pressing [option (Alt)] key.
-    * For some models of Mac machines or versions of Mac OS X, there is a known problem that the boot menu does not open even by pressing [option (Alt)] key. For more information, please access to the following website:  [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook).  
-When you find other problems, please report the environment of your machine (models, and versions of the Mac OS) to us.
-
-3. Select and launch the USB memory in the list of the boot devices.
-4. Select [Live (amd64 LANG=en KBD=us)] in the start screen and press the [Enter] key.
-   * __CAUTION: DO NOT select [Install, Graphical install] in [Advanced options]. This procedure deletes all data in your HDD and overwrites Debian Linux onto your operation system.__
-
-   ![boot](GettingStarted-boot2.jpg)
-
-5. Debian/GNU Linux starts in a few minutes, and the desktop screen appears.
-6. Select [Accessories]-[LXTerminal] from the menu bar at the lower-left corner of the desktop.
-
-   ![boot](GettingStarted-boot4.jpg)
-
-7. The applications is started on this terminal.
-
-   ![boot](GettingStarted-boot5.jpg)
-
-8. To shut down MateriApps LIVE!., press the red button which is located at the lower-right corner of the desktop and select [Shutdown]. You can keep your data files saved in the home directory, and can use them also in the next time you launch the system. The files are stored in the USB memory.
-
-## <a name="usage"></a>3. Information of each application
-
-Directions for use the applications on MaterApps LIVE! is available at [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki). For more detailed information, please refer to the MateriApps page of each application. In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
