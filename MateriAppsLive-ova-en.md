@@ -1,4 +1,4 @@
-# MateriApps LIVE! OVA Edition
+# MateriApps LIVE! VirtualBox Edition
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova)\]
 
