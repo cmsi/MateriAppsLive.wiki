@@ -28,12 +28,23 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
 
 ## セットアップ
 
+1. USBメモリの内容をハードディスクにコピー
+
+   すべてのファイルをPC(デスクトップ等)にコピーしてください
+
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
 2. MateriAppsLive-\*-i386.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
-3. インポート完了後、「起動」ボタンを押す
+3. 不要なポップアップメッセージを非表示にする
+   * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
+   * Mac OS X: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
+     ```
+     sh vbconfig.command
+     ```
+4. インポート完了後、「起動」ボタンを押す
 4. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
+
 
 ## MateriApps LIVE! とのファイルのやりとり
 
