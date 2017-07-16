@@ -16,15 +16,15 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
 
  * [VirtualBox](https://www.virtualbox.org)とは?
 
-    オープンソースの仮想化ソフトウェア。Mac OS XやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、Mac OS X、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、Mac OS X、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
+    オープンソースの仮想化ソフトウェア。macOSやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、macOS、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、macOS、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
 
 ## USBに含まれるファイル
 
-* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for Mac OS X
+* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for macOS
 * VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
 * MateriAppsLive-\*-i386.ova : MateriApps LIVE!仮想ディスクイメージ(32bit版)
 * README.html : このファイル
-* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト。Windows では vbconfig.bat、Mac OS X では vbconfig.command をダブルクリック。ポップアップを再度表示するには、VirtualBox の「ヘルプ」メニュー ⇒「Reset All Warnings」
+* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 
 ## セットアップ
 
@@ -40,11 +40,12 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
      ```
      sh vbconfig.command
      ```
+   * ポップアップを再度表示するには、VirtualBoxのヘルプ」メニューから「Reset All Warnings」
+4. ホストOSとの間でファイルをやりとりｄ
 4. インポート完了後、「起動」ボタンを押す
 4. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
-
 
 ## MateriApps LIVE! とのファイルのやりとり
 
