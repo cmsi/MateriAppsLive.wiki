@@ -40,7 +40,7 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
      ```
      sh vbconfig.command
      ```
-   * ポップアップを再度表示するには、VirtualBoxのヘルプ」メニューから「Reset All Warnings」
+   * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
 4. ホストOSとMateriApps LIVE!との間でファイルをやりとりするための設定を行う
 
    下記「MateriApps LIVE! とのファイルのやりとり」を参照
