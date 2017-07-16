@@ -6,7 +6,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 ## Application Software installed in MateriApps LIVE!
 
-Please refer to [Installed Applications](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en)
+Please refer to "[Installed Applications](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en)".
 
 ## How to start MateriApps LIVE!
 
