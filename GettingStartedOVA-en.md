@@ -6,11 +6,11 @@ In the followings, we explain the way to start MateriApps LIVE! VirtualBox Editi
 
 ## Contents of USB stick memory
 
-* VirtualBox-\*-OSX.dmg : VirtualBox Installer for Mac OS X
-* VirtualBox-\*-Win.exe : VirtualBox Installer for Windows
-* MateriAppsLive-\*-i386.ova : MateriApps LIVE! virtual disk image (32bit version)
-* README-en.html : This file
-* vbconfig.\* : Scripts for disabling noisy popup menus in VirtualBox.
+* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) : VirtualBox Installer for Mac OS X
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) : VirtualBox Installer for Windows
+* [MateriAppsLive-\*-i386.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image (32bit version)
+* [README-en.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README-en.html) : About MateriApps LIVE! VirtualBox Edition
+* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox.
 
 
 ## How to setup MateriApps LIVE!
