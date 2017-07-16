@@ -44,14 +44,14 @@ MateriApps LIVE! VirtualBox Edition is a virtual disk image (OVA) of [MateriApps
    * To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
 4. Setup file transfer between host OS and MateriApps LIVE!
 
-   Please refer to "How to transfer files from/to MateriApps LIVE!" below.
+   Please refer to "[How to transfer files from/to MateriApps LIVE!](#sharing)" below.
 
 5. Choose "MateriAppsLive" on Oracle VM VirtualBox Manager panel and click "Start" button.
 6. Login to MateriApps LIVE! by using the following username and password
     * Login(user name): `user`
     * Password: `live`
 
-## How to transfer files from/to MateriApps LIVE!
+## <a name="sharing"></a>How to transfer files from/to MateriApps LIVE!
 
 1. Transfer files between Host OS (macOS X or Windows) and MateriApps LIVE!
     1. Choose "MateriAppsLive" on Oracle VM VirtualBox Manager panel and click "Settings"
