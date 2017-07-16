@@ -43,14 +43,14 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
    * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
 4. ホストOSとMateriApps LIVE!との間でファイルをやりとりするための設定を行う
 
-   下記「MateriApps LIVE! とのファイルのやりとり」を参照
+   下記「[MateriApps LIVE! とのファイルのやりとり](#sharing)」を参照
 
 5. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
 6. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
-## MateriApps LIVE! とのファイルのやりとり
+## <a name="sharing"></a>MateriApps LIVE! とのファイルのやりとり
 
 1. ホストOSとの間でファイルをやりとりする
     1. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「設定」
