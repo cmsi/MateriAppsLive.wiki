@@ -36,21 +36,24 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
 2. MateriAppsLive-\*-i386.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 3. 不要なポップアップメッセージを非表示にする
    * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
-   * Mac OS X: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
+   * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
      ```
      sh vbconfig.command
      ```
    * ポップアップを再度表示するには、VirtualBoxのヘルプ」メニューから「Reset All Warnings」
-4. ホストOSとの間でファイルをやりとりｄ
-4. インポート完了後、「起動」ボタンを押す
-4. ログイン画面で以下の内容を入力してログイン
+4. ホストOSとの間でファイルをやりとりするための設定を行う
+
+   下記「MateriApps LIVE! とのファイルのやりとり」を参照
+
+5. Oracle VM VirtualBoxマネージャー画面で MateriAppsLIVE を選択し、「起動」
+6. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
 ## MateriApps LIVE! とのファイルのやりとり
 
 1. ホストOSとの間でファイルをやりとりする
-    1. Oracle VM VirtualBoxマネージャーで MateriAppsLive を選択し、「設定」
+    1. Oracle VM VirtualBoxマネージャー画面で MateriAppsLive を選択し、「設定」
     2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
     3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
     4. 「自動マウント」をチェックし、「OK」。
