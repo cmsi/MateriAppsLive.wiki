@@ -1,4 +1,4 @@
-# MateriApps LIVE!のブート用USBメモリからの起動方法
+# MateriApps LIVE!ブート用USBメモリからの起動方法
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB-en)/日本語\]
 
