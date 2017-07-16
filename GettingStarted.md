@@ -5,45 +5,16 @@
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
 
 1. [インストールされているソフト](ApplicationsAndTools)
-2. [MateriApps LIVE!の起動方法](#boot)
-3. [MateriApps LIVE!上でのアプリの使用方法](#usage)
+2. MateriApps LIVE!の起動方法
 
-初めての方へ
-「[2. MateriApps LIVE!の起動方法](#boot)」に従い起動してください. __操作を誤るとご使用中のOSが上書きされる恐れがあります. 十分ご注意ください.__ 
+   MateriApps LIVE!は以下の方法で利用可能です.
+   * MateriApps LIVE! VirtualBox版: VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動する. [MateriApps LIVE! VirtualBox版の起動方法](wiki/GettingStartedOVA)
+   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートする. [MateriApps LIVE!ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
+   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートした後、インストーラを利用してPCのハードディスクにインストールする(現在のハードディスクの内容は上書き消去されることに注意).
 
-## <a name="boot"></a>2. MateriApps LIVE!の起動方法
+3. MateriApps LIVE!上でのアプリの使用方法
 
-以下では, USBメモリからブートする方法を説明します. VirtualBoxでの, MateriApps LIVE! OVA版の使い方については、[MateriApps LIVE! OVA版](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova)をご覧ください.
-
-1. PCの電源を切った状態でMateriApps LIVE! USBを差し込みます.
-
-   ![boot](GettingStarted-boot1.jpg)
-
-2. ブートデバイスメニューを開きます.
-    * ブートデバイスメニューを開く方法は, 各PCの環境に依存します. 多くのPCでは, BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので, そのキーを押すことで開くことができます.
-    * Mac OS Xでは, [option (alt)]キーを押し続けることで開きます.
-    * Mac OS Xでは画像の乱れ及び, ブートが出来ないバージョンが確認されています. 詳細は, [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)をご覧ください. また, 上記バージョン以外で起動・未起動の確認をされた場合は, [MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をお知らせください.
-
-3. ブートデバイスの一覧からUSBメモリを選択し起動します.
-4. MateriApps LIVE!の起動メニューから, 「Live (amd64 LANG=en KBD=jp)」を選択し, [enter]キーを押します. 英語環境, 英語版キーボードをご利用の場合は, amd64 LANG=en, KBD=usを選択してください.
-   * __「Advanced options」メニュー内のInstall, Graphical installは, 決して選択しないでください . HDDの内容が消去され, 既存の環境がDebian LINUX環境で上書きされてしまいます.__
-
-   ![boot](GettingStarted-boot2.jpg)
-
-5. 一分程度でDebian/GNU Linuxが起動し, デスクトップ画面があらわれます.
-6. 画面左下のメニューから, 「Accessories」-「LXTerminal」を選択します.
-
-   ![boot](GettingStarted-boot4.jpg)
-
-7. 各アプリを使用するためのターミナルが起動します.
-
-   ![boot](GettingStarted-boot5.jpg)
-
-8. MateriApps LIVE!の終了は, 画面右下の赤いボタンをクリックし, 「Shutdown」を選択します. ホームディレクトリなどに保存されたファイルはUSBメモリに退避されるので, 次回の起動時にも使うことができます.
-
-## <a name="usage"></a>3. アプリケーション毎の情報
-
-各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください . ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
+各アプリのMaterApps LIVE!上での使用方法は, [MateriApps LIVE! Wiki](https://github.com/cmsi/MateriAppsLive/wiki)の「アプリケーションごとの情報」に記載されています. アプリのより詳細な情報は, MateriAppsの各アプリの説明をご覧ください. ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
