@@ -1,10 +1,10 @@
-# MateriApps LIVE! OVA版
+# MateriApps LIVE! VirtualBox版
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova-en)/日本語\]
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova にあります。
 
-MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)のVirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
+MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)のVirtualBox仮想ディスクイメージ(OVA)です。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
  * [MateriApps](http://ma.cms-initiative.jp)とは?
 
@@ -12,7 +12,7 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
 
  * [MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)とは?
 
-    公開ソフトウェアを試そうとしたとき、ソフトウェアのインストールそのものが大きな障害となっているのも事実です。MateriApps LIVE!は、手持ちのノートPCなどを用いて、気軽に計算物質科学アプリケーションを試せる環境を提供します。MateriAppsアプリケーション、OS (Debian GNU/Linux)、エディタ、可視化ツールなど、チュートリアルを始めるのに必要な環境が全て一つのイメージファイルに収められており、USBメモリや仮想マシンからブートするだけで簡単に使うことができます。
+    公開ソフトウェアを試そうとしたとき、ソフトウェアのインストールそのものが大きな障害となっているのも事実です。MateriApps LIVE!は、手持ちのノートPCなどを用いて、気軽に計算物質科学アプリケーションを試せる環境を提供します。MateriAppsアプリケーション、OS (Debian GNU/Linux)、エディタ、可視化ツールなど、チュートリアルを始めるのに必要な環境が全て一つのイメージファイルに収められており、ブートするだけで簡単に使うことができます。
 
  * [VirtualBox](https://www.virtualbox.org)とは?
 
@@ -22,14 +22,14 @@ MateriApps LIVE! OVA版は、[MateriApps LIVE!](http://cmsi.github.io/MateriApps
 
 * VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for Mac OS X
 * VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
+* MateriAppsLive-\*-i386.ova : MateriApps LIVE!仮想ディスクイメージ(32bit版)
 * README.html : このファイル
 * vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト。Windows では vbconfig.bat、Mac OS X では vbconfig.command をダブルクリック。ポップアップを再度表示するには、VirtualBox の「ヘルプ」メニュー ⇒「Reset All Warnings」
 
 ## セットアップ
 
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-\*-i386.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+2. MateriAppsLive-\*-i386.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 3. インポート完了後、「起動」ボタンを押す
 4. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
