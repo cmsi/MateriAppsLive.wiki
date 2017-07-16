@@ -6,11 +6,11 @@
 
 ## USBメモリに含まれるファイル
 
-* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for macOS
-* VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-\*-i386.ova : MateriApps LIVE!仮想ディスクイメージ(32bit版)
+* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for macOS
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for Windows
+* [MateriAppsLive-\*-i386.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ(32bit版)
 * README.html : このファイル
-* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
+* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 
 ## セットアップ
 
