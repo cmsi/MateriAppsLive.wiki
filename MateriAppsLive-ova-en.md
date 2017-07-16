@@ -24,7 +24,7 @@ MateriApps LIVE! VirtualBox Edition is a virtual disk image (OVA) of [MateriApps
 * VirtualBox-\*-Win.exe : VirtualBox Installer for Windows
 * MateriAppsLive-\*-i386.ova : MateriApps LIVE! virtual disk image (32bit version)
 * README-en.html : This file
-* vbconfig.\* : Script for disabling noisy popup menus in VirtualBox.
+* vbconfig.\* : Scripts for disabling noisy popup menus in VirtualBox.
 
 
 ## How to setup MateriApps LIVE!
