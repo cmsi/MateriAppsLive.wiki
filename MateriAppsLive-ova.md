@@ -1,6 +1,6 @@
 # MateriApps LIVE! VirtualBox版
 
-\[[English](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova-en)/日本語\]
+\[[English](MateriAppsLive-ova-en)/日本語\]
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova にあります。
 
