@@ -4,7 +4,7 @@
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx にあります。
 
-MateriApps LIVE! LTX版は、通常の[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)に日本語LaTeX環境を追加した VirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、LaTeX、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。(MateriApps LIVE! VirtualBox版との違いは、LaTeX 一式を含んでいるかどうかという点です)
+MateriApps LIVE! LTX版は、通常の[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/) VirtualBox版に日本語LaTeX環境を追加したVirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、LaTeX、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
  * [MateriApps](http://ma.cms-initiative.jp)とは?
 
