@@ -1,12 +1,12 @@
 # MateriApps LIVE! / はじめの一歩
 
-\[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en)/日本語\]
+\[[English](GettingStarted-en)/日本語\]
 
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
 
 ## MateriApps LVIE!にインストールされているアプリ
 
-「[MateriApps LIVE! に含まれるアプリケーションとツール](https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools)」をご覧ください.
+「[MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)」をご覧ください.
 
 ## MateriApps LIVE!の起動方法
 
