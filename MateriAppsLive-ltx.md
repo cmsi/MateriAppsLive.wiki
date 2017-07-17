@@ -1,10 +1,10 @@
 # MateriApps LIVE! LTX版
 
-\[[English](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx-en)/日本語\]
+\[[English](MateriAppsLive-ltx-en)/日本語\]
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx にあります。
 
-MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)に日本語LaTeX環境を追加した VirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、LaTeX、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。(MateriApps LIVE! OVA版との違いは、LaTeX 一式を含んでいるかどうかという点です)
+MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)に日本語LaTeX環境を追加した VirtualBox仮想ディスクイメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、LaTeX、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。(MateriApps LIVE! VirtualBox版との違いは、LaTeX 一式を含んでいるかどうかという点です)
 
  * [MateriApps](http://ma.cms-initiative.jp)とは?
 
@@ -20,29 +20,44 @@ MateriApps LIVE! ltx版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 
 ## USBに含まれるファイル
 
-* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for Mac OS X
+* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for macOS
 * VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-ltx-\*-i386.ova : VirtualBox仮想ディスクイメージ(32bit版)
+* MateriAppsLive-ltx-\*-i386.ova : MateriApps LIVE!仮想ディスクイメージ(32bit版)
 * README.html : このファイル
-* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト。Windows では vbconfig.bat、Mac OS X では vbconfig.command をダブルクリック。ポップアップを再度表示するには、VirtualBox の「ヘルプ」メニュー ⇒「Reset All Warnings」
+* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 
 ## セットアップ
 
+1. USBメモリの内容をハードディスクにコピー
+
+   すべてのファイルをPC(デスクトップ等)にコピーしてください
+
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-ltx-\*-i386.ova をダブルクリックしてOVAイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
-3. インポート完了後、「起動」ボタンを押す
-4. ログイン画面で以下の内容を入力してログイン
+2. MateriAppsLive-ltx-\*-i386.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+3. VirutalBoxの不要なポップアップメッセージを非表示にする
+   * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
+   * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
+     ```
+     sh vbconfig.command
+     ```
+   * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
+4. ホストOSとMateriApps LIVE!との間でファイルをやりとりするための設定を行う
+
+   下記「[MateriApps LIVE! とのファイルのやりとり](#sharing)」を参照
+
+5. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
+6. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
-## MateriApps LIVE! とのファイルのやりとり
+## <a name="sharing"></a>MateriApps LIVE! とのファイルのやりとり
 
 1. ホストOSとの間でファイルをやりとりする
-    1. Oracle VM VirtualBoxマネージャーで MateriAppsLive を選択し、「設定」
+    1. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「設定」
     2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
     3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
     4. 「自動マウント」をチェックし、「OK」。
-    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/mnt/sf_... の下に見える
+    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/media/sf_... の下に見える
 
 2. USBフラッシュメモリを仮想マシンに接続する
     * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
