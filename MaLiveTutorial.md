@@ -4,7 +4,7 @@
 
 * MateriAppsとMateriApps LIVE!の概要/MateriApps LIVE!の設定 [(PDF)](https://www.slideshare.net/cms_initiative/materiapps-live-65694832)
 * MateriApps LIVE! VirtualBox版の起動方法 [(wiki)](GettingStartedOVA)
-* 物質科学計算パッケージソフトMateriApps LIVE! 講習会(1) 第一部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab01)
+* 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第一部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab01)
 
 ## 第一原理計算
 
@@ -13,8 +13,11 @@
 
 ## 分子動力学計算
 
-* 物質科学計算パッケージソフトMateriApps LIVE! 講習会(1) 第2部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab02)
+* 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab02)
 
 ## 格子模型計算
 
-* 物質科学計算パッケージソフトMateriApps LIVE! 講習会(1) 第3部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab03)
+* 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第3部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab03)
+* ALPS Tutorial (2017-07-20) [(PDF)](https://github.com/cmsi/alps-tutorial/releases)
+* HPhi講習会＠東大物性研 (2017-06-29) [(PDF)](http://qlms.github.io/HPhi/presentation/presentation_jp.html)
+* Tutorial for mVMC (2017-08-30) [(PDF)](https://github.com/issp-center-dev/mVMC-tutorial)
