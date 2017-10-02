@@ -15,12 +15,12 @@
 ## 分子動力学法による溶液のシミュレーション
 
 * [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab02)
-* [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(PDF)] (https://www.slideshare.net/cms_initiative/20150902/13)
+* [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(PDF)](https://www.slideshare.net/cms_initiative/20150902/13)
 
 ## 格子模型計算
 
 * [ALPS] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第3部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab03)
-* [ALPS] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第3部 [(PDF)] (https://www.slideshare.net/cms_initiative/20150902/24)
+* [ALPS] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第3部 [(PDF)](https://www.slideshare.net/cms_initiative/20150902/24)
 * [ALPS] ALPS Tutorial (2017-07-20) [(PDF)](https://github.com/cmsi/alps-tutorial/releases)
 * [HPhi] HPhi講習会＠東大物性研 (2017-06-29) [(PDF)](http://qlms.github.io/HPhi/presentation/presentation_jp.html)
 * [mVMC] Tutorial for mVMC (2017-08-30) [(PDF)](https://github.com/issp-center-dev/mVMC-tutorial)
