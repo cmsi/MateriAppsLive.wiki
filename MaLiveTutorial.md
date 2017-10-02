@@ -3,7 +3,7 @@
 ## イントロダクション/準備
 
 * MateriAppsとMateriApps LIVE!の概要/MateriApps LIVE!の設定 [(PDF)](https://www.slideshare.net/cms_initiative/materiapps-live-65694832)
-* MateriApps LIVE! VirtualBox版の起動方法 [wiki](GettingStartedOVA)
+* MateriApps LIVE! VirtualBox版の起動方法 [(wiki)](GettingStartedOVA)
 
 ## 第一原理計算
 
