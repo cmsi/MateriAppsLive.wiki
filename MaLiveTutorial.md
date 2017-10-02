@@ -6,12 +6,12 @@
 * MateriApps LIVE! VirtualBox版の起動方法 [(wiki)](GettingStartedOVA)
 * 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第一部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab01)
 
-## 第一原理計算
+## 第一原理計算手法によるバンド計算
 
 * [OpenMX] MateriApps LIVE!を用いた計算物質科学＠材料構造の解析に役立つ計算科学研究会(2015-07-28) [(PDF)](https://www.slideshare.net/cms_initiative/materiapps-live)
 * [Quantum ESPRESSO] quantum ESPRESSO tutorial [(web)](http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/)
 
-## 分子動力学計算
+## 分子動力学法による溶液のシミュレーション
 
 * [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab02)
 
@@ -21,3 +21,7 @@
 * [ALPS] ALPS Tutorial (2017-07-20) [(PDF)](https://github.com/cmsi/alps-tutorial/releases)
 * [HPhi] HPhi講習会＠東大物性研 (2017-06-29) [(PDF)](http://qlms.github.io/HPhi/presentation/presentation_jp.html)
 * [mVMC] Tutorial for mVMC (2017-08-30) [(PDF)](https://github.com/issp-center-dev/mVMC-tutorial)
+
+## 量子化学計算
+
+* (準備中)
