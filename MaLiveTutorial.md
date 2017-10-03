@@ -23,7 +23,7 @@
 ## 分子動力学法による溶液のシミュレーション
 
 * [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab02)
-* [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(PDF)](https://www.slideshare.net/cms_initiative/20150902/13)
+* [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(PDF)](https://www.slideshare.net/cms_initiative/20150902/12)
 
 ## 量子化学計算
 
