@@ -2,6 +2,10 @@
 
 ## 更新履歴
 
+### 2017/10/27
+
+- Debian 9 (Stretch) を追加
+
 ### 2017/04/11
 
 - VirtualBox 5.0.36にダウングレード (CentOS) 
@@ -98,7 +102,7 @@
    sh build-debian.sh
    ```
 
-1. SourceForge (https://sourceforge.net/projects/materiappslive/files/Debian/box/)へのアップロード
+1. SourceForge https://sourceforge.net/projects/materiappslive/files/Debian/box/ へのアップロード
    ```sh
    cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
    sh upload.sh
@@ -106,7 +110,7 @@
 
 1. box の vagrant への取り込み
    ```sh
-   for j in debian7-amd64.json debian7-i386.json debian8-amd64.json debian8-i386.json; do
+   for j in debian7-amd64.json debian7-i386.json debian8-amd64.json debian8-i386.json debian9-amd64.json debian9-i386.json; do
      wget https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
    done
@@ -139,7 +143,7 @@
 1. 仮想マシンの作成
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do 
+   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do 
      mkdir -p $m
      ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
    done
@@ -148,7 +152,7 @@
 1. 仮想マシンの立ち上げとセットアップ
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
+   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do
      (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh")
    done
    ```
@@ -156,7 +160,7 @@
 1. 仮想マシンの停止
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
+   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do
      (cd $m && vagrant halt)
    done
    ```
@@ -164,54 +168,9 @@
 1. 仮想マシンの破棄
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386; do
+   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do
      (cd $m && vagrant destroy -f)
    done
-
-## 参考: 開発環境の以下は vagrant up の際に自動的に provision される
-
-1. live-buildと関連ツール
-   ```sh
-   sudo apt-get update
-   sudo apt-get -y install live-build apt-cacher-ng syslinux
-   sudo apt-get -y install cdbs devscripts quilt reprepro
-   ```
-
-1. X11関係
-   ```sh
-   sudo apt-get -y install xauth
-   ```
-
-1. 開発環境
-   ```sh
-   sudo apt-get -y install git cmake
-   sudo apt-get -y install gfortran mpi-default-dev mpi-default-bin
-   sudo apt-get -y install libboost-all-dev libhdf5-serial-dev libsqlite3-dev liblapack-dev libfftw3-dev
-   sudo apt-get -y install python-matplotlib
-   ```
-
-1. ドキュメント環境
-   ```sh
-   sudo apt-get -y --no-install-recommends install texlive-lang-cjk nkf
-   ```
-
-1. markdown関連 (Wheezy)
-   ```sh
-   sudo apt-get -y install ruby-dev
-   sudo gem install github-markdown
-   ```
-
-1. markdown関連 (Jessy)
-   ```sh
-   sudo apt-get -y install ruby2.1-dev rubygems
-   sudo gem install github-markdown
-   ```
-
-1. タイムゾーンの設定
-   ```sh
-   cp -fp /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
-   echo 'Asia/Tokyo' > /etc/timezone
-   ```
 
 ## Debian Liveの設定のひな形
 
