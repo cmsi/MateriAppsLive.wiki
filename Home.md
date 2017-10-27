@@ -29,6 +29,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
     * [各アプリケーションパッケージのビルド方法](wiki/BuildApplicationPackages)
+    * [各アプリケーションのバージョン情報](ApplicationVersionInformation)
     * [Debian Liveのビルド方法](wiki/DebianLiveBuild)
     * [VirtualBox用OVAイメージの作成方法](wiki/VirtualBoxOVABuild)
     * gitのブランチ命名規則は[Successful Git Branching Model](http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html)に従う
