@@ -24,7 +24,8 @@
 
 * [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab02)
 * [Gromacs] 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第2部 [(PDF)](https://www.slideshare.net/cms_initiative/20150902/12)
+* [LAMMPS] 第1回LAMMPS初心者向け講習会 (2017-11-21) [(PDF)](http://www.hpci-office.jp/invite2/documents2/20171121_RIST_LAMMPS.pdf)
 
 ## 量子化学計算
 
-* (準備中)
+* (募集中)
