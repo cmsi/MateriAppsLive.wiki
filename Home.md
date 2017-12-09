@@ -36,3 +36,4 @@ Welcome to the MateriApps LIVE! wiki!
     * [リリース手順](wiki/ReleaseProcedure)
 * References / 参考文献
     * [Live Systems Manual](https://debian-live.alioth.debian.org/live-manual/stable/manual/html/live-manual.en.html)
+    * [Debian 新メンテナーガイド](https://www.debian.org/doc/manuals/maint-guide/index.ja.html)
