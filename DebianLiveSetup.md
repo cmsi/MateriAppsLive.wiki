@@ -5,7 +5,8 @@
 ### 2018/02/19
 
 - VirtualBox 5.2にアップデート (Mac, CentOS)
-- Packer 1.2.0にアップデート (Mac, CentOS)
+- Vagrant 2.0にアップデート (Mac, CentOS)
+- Packer 1.2にアップデート (Mac, CentOS)
 
 ### 2017/10/27
 
@@ -13,31 +14,29 @@
 
 ### 2017/04/11
 
-- VirtualBox 5.0.36にダウングレード (CentOS) 
+- VirtualBox 5.0にダウングレード (CentOS) 
   - 参考: https://www.virtualbox.org/ticket/16063
 - Vagrant 1.9.3でvagrant box addが上手く動かない問題を解決する手順を追加 (CentOS)
 
 ### 2017/04/10
 
-- VirtualBox 5.1.18にアップデート (Mac, CentOS)
-- Vagrant 1.9.3にアップデート (Mac, CentOS)
-- Packer 1.0.0にアップデート (Mac, CentOS)
-- debian8 を8.7.1にアップデート
+- Packer 1.0にアップデート (Mac, CentOS)
+- debian8 を8.7にアップデート
 - スクリプトをboxcutter-debianからMateriAppsLive/vagrant-boxに移動
 - vagrant box名をdebian8-amd64-8.7.1等に変更
 
 ### 2017/02/28
 
-- VirtualBox 5.1.14にアップデート (Mac, CentOS)
-- Vagrant 1.9.1にアップデート (Mac, CentOS)
-- Packer 0.12.2にアップデート (Mac, CentOS)
+- VirtualBox 5.1にアップデート (Mac, CentOS)
+- Vagrant 1.9にアップデート (Mac, CentOS)
+- Packer 0.12にアップデート (Mac, CentOS)
 - debian87, debian87-i386 vagrant box を作成
 
 ### 2016/08/01
 
-- VirtualBox 5.0.26にアップデート (Mac, CentOS)
-- Vagrant 1.8.5にアップデート (Mac, CentOS)
-- Packer 0.10.1にアップデート (Mac, CentOS)
+- VirtualBox 5.0にアップデート (Mac, CentOS)
+- Vagrant 1.8にアップデート (Mac, CentOS)
+- Packer 0.10にアップデート (Mac, CentOS)
 - debian711, debian711-i386, debian85, debian85-i386 vagrant box を作成
 
 ## ディレクトリ構造
@@ -77,7 +76,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=1.9.3
+   VERSION=2.0.2
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
