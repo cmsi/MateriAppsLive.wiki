@@ -4,6 +4,7 @@
 
 ### 2018/02/19
 
+- VirtualBox 5.2にアップデート (Mac, CentOS)
 - Packer 1.2.0にアップデート (Mac, CentOS)
 
 ### 2017/10/27
@@ -70,7 +71,7 @@
    cd /etc/yum.repos.d
    sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
    sudo yum -y install dkms
-   sudo yum -y install VirtualBox-5.0
+   sudo yum -y install VirtualBox-5.2
    sudo usermod -a -G vboxusers username
    ```
 
