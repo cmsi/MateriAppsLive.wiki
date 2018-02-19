@@ -87,7 +87,7 @@
 
 1. Packer のインストール
    ```sh
-   VERSION=1.0.0
+   VERSION=1.2.0
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
