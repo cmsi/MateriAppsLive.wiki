@@ -2,6 +2,10 @@
 
 ## 更新履歴
 
+### 2018/02/19
+
+- Packer 1.2.0にアップデート (Mac, CentOS)
+
 ### 2017/10/27
 
 - Debian 9 (Stretch) を追加
@@ -49,7 +53,7 @@
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.0.0
+   VERSION=1.2.0
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
    sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
