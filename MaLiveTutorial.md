@@ -10,7 +10,7 @@
 
 * [OpenMX] MateriApps: OpenMXを利用した第一原理計算の簡単な実習(2017-10-03) [(PDF)](https://www.slideshare.net/cms_initiative/materiapps-openmx)
 * [OpenMX] MateriApps LIVE!を用いた計算物質科学＠材料構造の解析に役立つ計算科学研究会(2015-07-28) [(PDF)](https://www.slideshare.net/cms_initiative/materiapps-live)
-* [Quantum ESPRESSO] quantum ESPRESSO tutorial [(web)](http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/)
+* [Quantum ESPRESSO] quantum ESPRESSO tutorial [(web)](http://www.cmpt.phys.tohoku.ac.jp/~koretsune/SATL_qe_tutorial/)
 
 ## 格子模型計算
 
