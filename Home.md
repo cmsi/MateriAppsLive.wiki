@@ -17,7 +17,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [Quantum ESPRESSO](wiki/QuantumESPRESSO)
       * [xTAPP & TAPIOCA](wiki/xTAPPTapioca)
       * [VMD](wiki/VMD)
-    * [How to Install MateriApps Applications on Normal Debian Wheezy/Jessie](wiki/UsingMateriAppsInDebian-en) / [MateriApps アプリケーションを通常のDebian Wheezy/Jessieにインストールする方法](wiki/UsingMateriAppsInDebian)
+    * [How to Install MateriApps Applications on Normal Debian Stretch/Jessie/Wheezy](wiki/UsingMateriAppsInDebian-en) / [MateriApps アプリケーションを通常のDebian Stretch/Jessie/Wheezyにインストールする方法](wiki/UsingMateriAppsInDebian)
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
     * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
