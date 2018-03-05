@@ -11,15 +11,17 @@ MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインス�
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
+   * [materiapps-stretch.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
    * [materiapps-jessie.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
    * [materiapps-wheezy.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
+   * [materiapps-stretch-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch-test.list): test repository for Debian 9 (stretch) (開発者専用)
    * [materiapps-jessie-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie-test.list): test repository for Debian 8 (jessie) (開発者専用)
    * [materiapps-wheezy-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy-test.list): test repository for Debian 7 (wheezy) (開発者専用)
 
-   例) for Debian 8 (jessie)
+   例) for Debian 9 (stretch)
    ```sh
-   wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list
-   sudo cp materiapps-jessie.list /etc/apt/sources.list.d
+   wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch.list
+   sudo cp materiapps-stretch.list /etc/apt/sources.list.d
    ```
 
 1. Debian パッケージのリストを更新
