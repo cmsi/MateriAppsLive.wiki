@@ -1,4 +1,4 @@
-MateriAppsアプリケーションを通常のDebian Wheezy/Jessieにインストールする方法
+MateriAppsアプリケーションを通常のDebian Stretch/Jessie/Wheezyにインストールする方法
 ===================================================================================
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
