@@ -1,5 +1,5 @@
-How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
-=====================================================================
+How to Install MateriApps Applications on Normal Debian Stretch/Jessie/Wheezy
+=============================================================================
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
@@ -11,15 +11,17 @@ How to Install MateriApps Applications on Normal Debian Wheezy/Jessie
 
 1. Put one of the following files in /etc/apt/sources.list.d/
 
+   * [materiapps-stretch.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
    * [materiapps-jessie.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
    * [materiapps-wheezy.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
+   * [materiapps-stretch-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch-test.list): test repository for Debian 9 (stretch) (only for developers)
    * [materiapps-jessie-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie-test.list): test repository for Debian 8 (jessie) (only for developers)
    * [materiapps-wheezy-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy-test.list): test repository for Debian 7 (wheezy) (only for developers)
 
-   example) for Debian 8 (jessie)
+   example) for Debian 9 (stretch)
    ```sh
-   wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list
-   sudo cp materiapps-jessie.list /etc/apt/sources.list.d
+   wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch.list
+   sudo cp materiapps-stretch.list /etc/apt/sources.list.d
    ```
 
 1. Update Debian package list
