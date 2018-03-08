@@ -2,13 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 5.2.8
-  - 確認方法(Linux): ```virtualbox --help | head -1```
-  - 確認方法(macOS): ```VirtualBox --help | head -1```
-- Vagrant 2.0.2
-  - 確認方法: ```vagant --version```
-- Packer 1.2.1
-  - 確認方法: ```packer --version```
+- VirtualBox 5.2.8 (確認方法: ```VBoxManage -v```)
+- Vagrant 2.0.2 (確認方法: ```vagant --version```)
+- Packer 1.2.1 (確認方法: ```packer --version```)
 
 ## ディレクトリ構造
 
