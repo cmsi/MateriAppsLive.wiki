@@ -89,15 +89,20 @@
 
 ## テスト用仮想マシン
 
-1. 仮想マシンの作成・立ち上げ・ログイン (Debian 8 amd64 の例)
+1. 仮想マシンの作成・立ち上げ・ログイン (Debian 9 (Stretch) amd64 の例)
    ```sh
    cd $HOME/vagrant
-   mkdir debian8-amd64
-   cd debian8-amd64
-   vagrant init madev/debian8-amd64
+   mkdir debian9-amd64
+   cd debian9-amd64
+   vagrant init generic/debian9
    vagrant up
    vagrant ssh
    ```
+
+   * Vagrant Boxの検索: https://app.vagrantup.com/boxes/search
+     * generic/debian9
+     * ubuntu/xenial64
+     * centos/7
 
 1. 仮想マシンの停止
    ```sh
