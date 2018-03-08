@@ -1,43 +1,14 @@
 # Debian Live開発・テスト環境の整備
 
-## 更新履歴
+## バージョン
 
-### 2018/02/19
-
-- VirtualBox 5.2にアップデート (Mac, CentOS)
-- Vagrant 2.0にアップデート (Mac, CentOS)
-- Packer 1.2にアップデート (Mac, CentOS)
-
-### 2017/10/27
-
-- Debian 9 (Stretch) を追加
-
-### 2017/04/11
-
-- VirtualBox 5.0にダウングレード (CentOS) 
-  - 参考: https://www.virtualbox.org/ticket/16063
-- Vagrant 1.9.3でvagrant box addが上手く動かない問題を解決する手順を追加 (CentOS)
-
-### 2017/04/10
-
-- Packer 1.0にアップデート (Mac, CentOS)
-- debian8 を8.7にアップデート
-- スクリプトをboxcutter-debianからMateriAppsLive/vagrant-boxに移動
-- vagrant box名をdebian8-amd64-8.7.1等に変更
-
-### 2017/02/28
-
-- VirtualBox 5.1にアップデート (Mac, CentOS)
-- Vagrant 1.9にアップデート (Mac, CentOS)
-- Packer 0.12にアップデート (Mac, CentOS)
-- debian87, debian87-i386 vagrant box を作成
-
-### 2016/08/01
-
-- VirtualBox 5.0にアップデート (Mac, CentOS)
-- Vagrant 1.8にアップデート (Mac, CentOS)
-- Packer 0.10にアップデート (Mac, CentOS)
-- debian711, debian711-i386, debian85, debian85-i386 vagrant box を作成
+- VirtualBox 5.2.8
+  - 確認方法(Linux): ```virtualbox --help | head -1```
+  - 確認方法(macOS): ```VirtualBox --help | head -1```
+- Vagrant 2.0.2
+  - 確認方法: ```vagant --version```
+- Packer 1.2.1
+  - 確認方法: ```packer --version```
 
 ## ディレクトリ構造
 
@@ -47,7 +18,7 @@
 
 ## Debian仮想環境の準備
 
-### VirtualBox, Vagrant, Packerのインストール (Mac OS X)
+### VirtualBox, Vagrant, Packerのインストール (macOS)
 
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
