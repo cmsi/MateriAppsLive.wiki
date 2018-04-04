@@ -28,6 +28,7 @@ Welcome to the MateriApps LIVE! wiki!
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
+    * [Debian Stretchのカスタマイズ内容](wiki/DebianStretchCustomization)
     * [各アプリケーションパッケージのビルド方法](wiki/BuildApplicationPackages)
     * [各アプリケーションのバージョン情報](ApplicationVersionInformation)
     * [Debian Liveのビルド方法](wiki/DebianLiveBuild)
