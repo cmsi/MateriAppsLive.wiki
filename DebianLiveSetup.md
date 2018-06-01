@@ -2,7 +2,7 @@
 
 ## バージョン
 
-- VirtualBox 5.2.8 (確認方法: ```VBoxManage -v```)
+- VirtualBox 5.2.12 (確認方法: ```VBoxManage -v```)
 - Vagrant 2.1.1 (確認方法: ```vagant --version```)
 - Packer 1.2.1 (確認方法: ```packer --version```)
 
