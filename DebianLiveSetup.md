@@ -3,7 +3,7 @@
 ## バージョン
 
 - VirtualBox 5.2.8 (確認方法: ```VBoxManage -v```)
-- Vagrant 2.0.2 (確認方法: ```vagant --version```)
+- Vagrant 2.1.1 (確認方法: ```vagant --version```)
 - Packer 1.2.1 (確認方法: ```packer --version```)
 
 ## ディレクトリ構造
@@ -43,7 +43,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.0.2
+   VERSION=2.1.1
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
