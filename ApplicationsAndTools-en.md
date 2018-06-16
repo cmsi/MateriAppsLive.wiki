@@ -7,129 +7,129 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 ### Electronic structure calculation (solid state physics)
 * ABINIT
 
-  An open-source package for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/abinit)]
+  An open-source package for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/97)]
 
 * AkaiKKR
 
-  A first-principles all-electron code package that calculates the electronic structure of condensed matters using the Green's function method (KKR)... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/akaikkr)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
+  A first-principles all-electron code package that calculates the electronic structure of condensed matters using the Green's function method (KKR)... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/147)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
 
   N.B. This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the [AkaiKKR official web site](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi) and use the recent official source code.
 
 * CP2K
 
   A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems... 
-  [[MateriApps](http://ma.cms-initiative.jp/en/application-list/cp2k)]
+  [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/application-list/cp2k)]
   
 * OpenMX
 
-  First-principles software based on the pseudo-atomic localized basis functions... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/openmx)]
+  First-principles software based on the pseudo-atomic localized basis functions... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/649)]
 
 * Quantum ESPRESSO
 
-  An open-source program for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/quantum-espresso)]
+  An open-source program for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/listapps/quantum-espresso)]
 
 * xTAPP
 
-  A first-principles plane-wave pseudo-potential code... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/xtapp)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
+  A first-principles plane-wave pseudo-potential code... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/741)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
 
 ### Electronic structure calculation (quantum chemistry)
 * GAMESS
 
-  An open-source application for ab initio quantum chemical calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/gamess_us)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/GAMESS)]
+  An open-source application for ab initio quantum chemical calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/444)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/GAMESS)]
   
   N.B. MateriApps LIVE! contains a setup tool for installing GAMESS automatically. Please register yourself at [GAMESS official web site](http://www.msg.chem.iastate.edu/gamess/download.html) and obtain a password for downloading, before executing the automatic installer (gamess-setup).
 
 * SMASH
 
-  An open source software for massively parallel quantum chemistry calculations... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/smash)]
+  An open source software for massively parallel quantum chemistry calculations... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/351)]
   
 ### Molecular dynamics
 * ERmod
 
-  Software for calculating the free energy in soft, molecular aggregate... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/ermod)]
+  Software for calculating the free energy in soft, molecular aggregate... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/274)]
 
 * Gromacs
 
-  An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/gromacs)]
+  An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/670)]
 
 * LAMMPS
 
-  A general-purpose open-source application for classical molecular dynamics simulation, distributed under the GPL license... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/lammps)]
+  A general-purpose open-source application for classical molecular dynamics simulation, distributed under the GPL license... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/613)]
 
 ### Strongly correlated systems/effective model calculation
 * ALPS
 
-  A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/alps)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
+  A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/217)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
   N.B. Since all ALPS tools, applications, and Python modules are placed under the standard paths, there is no need to execute alpsvars.sh. Also, please use python instead of alpspython.
 
 * DSQSS
 
-  DSQSS is an application program for solving quantum many body problems in a discrete set (typically a lattice)... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/dsqss)]
+  DSQSS is an application program for solving quantum many body problems in a discrete set (typically a lattice)... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/180)]
 
 * feram
 
-  A fast molecular dynamics simulator for ferroelectrics...  [[MateriApps](http://ma.cms-initiative.jp/en/listapps/feram)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
+  A fast molecular dynamics simulator for ferroelectrics...  [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/149)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/feram)]
 
 * HPhi
 
-  A numerical solver package for a wide range of quantum lattice models... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/hphi)]
+  A numerical solver package for a wide range of quantum lattice models... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/367)]
 
   N.B. Postprocess tools (corplot and fourier) are installed in /usr/share/hphi/tool.
 
 * mVMC
 
-  A low-energy solver for quantum lattice models by using variational Monte Carlo method... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/mvmc)]
+  A low-energy solver for quantum lattice models by using variational Monte Carlo method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/518)]
 
   N.B. Execute binaries are installed as vmc and vmcdry. Postprocess tools (corplot and fourier) are installed in /usr/share/mvmc/tool.
 
 ### Visualization, modeling, data analysis, supplementary tools
 * Avogadro
 
-  An open-source application of molecular modeling/editing for quantum chemical calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/avogadro)]
+  An open-source application of molecular modeling/editing for quantum chemical calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/200)]
 
 * BSA
 
-  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/bsa)]
+  Fitting data to a scaling law of critical phenomena, we automatically estimate critical point and indices... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/174)]
 
 * C-Tools
 
-  A tool for producing input files of various applications for density functional theory (DFT) calculations... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/C-Tools)]
+  A tool for producing input files of various applications for density functional theory (DFT) calculations... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/220)]
 
 * OpenDX
 
-  An open-source visualization tool... [[MateriApps](http://ma.cms-initiative.jp/en/application-list/opendx)]
+  An open-source visualization tool... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/application-list/opendx)]
 
 * ParaView
 
-  An open-source application for analysis and visualization of two- and three-dimensional data... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/paraview)]
+  An open-source application for analysis and visualization of two- and three-dimensional data... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/495)]
 
 * Pymol
 
-  An application for visualization of biopolymers... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/pymol)]
+  An application for visualization of biopolymers... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/679)]
 * Rasmol
 
-  A simple open-source application for visualization compatible to Protein Data Bank (PDB) format... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/rasmol)]
+  A simple open-source application for visualization compatible to Protein Data Bank (PDB) format... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/746)]
 
 * Tapioca
 
-  A tool of input-file preparation and visualization for xTAPP, an application of the first-principle calculation... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/tapioca)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
+  A tool of input-file preparation and visualization for xTAPP, an application of the first-principle calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/415)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
 
 * VESTA
 
-  A piece of software for obtaining crystal structure and visualizing three-dimensional data that runs on Windows, Linux, and Mac OS X platforms... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/vesta)]
+  A piece of software for obtaining crystal structure and visualizing three-dimensional data that runs on Windows, Linux, and Mac OS X platforms... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/709)]
 
   N.B. VESTA is not a 'free' software. Please refer to [VESTA official web page](http://jp-minerals.org/vesta/jp/download.html) for more details about terms of use. The VESTA binary package included in MateriApps LIVE! is built and distributed under a permission from the authors.
 
 * VMD
 
-  An open-source application for modeling, visualization, and analysis of biomolecule systems such as proteins, nuclear acids, and lipid bilayers... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/vmd)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
+  An open-source application for modeling, visualization, and analysis of biomolecule systems such as proteins, nuclear acids, and lipid bilayers... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/728)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
   
   N.B. MateriApps LIVE! contains a setup tool for installing VMD automatically. Please register yourself at [VMD official web site](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) and set your username and password before executing the automatic installer (vmd-setup).
 
 * XCrySDen
 
-  An open-source application for visualization of crystal structures and grid data that runs on most UNIX and UNIX-like platforms... [[MateriApps](http://ma.cms-initiative.jp/en/listapps/xcrisden)]
+  An open-source application for visualization of crystal structures and grid data that runs on most UNIX and UNIX-like platforms... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/listapps/xcrisden)]
 
 ### Operating System, Development Tools, etc
 

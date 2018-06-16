@@ -7,7 +7,7 @@ feramは強誘電体の高速分子動力学シミュレーターです。
 `/usr/share/feram/example/`以下に例題が置かれています。
 
 ## リンク集
-* feram @ MateriApps: http://ma.cms-initiative.jp/ja/listapps/feram
+* feram @ MateriApps: https://ma.issp.u-tokyo.ac.jp/app/126
 * ホームページ: http://loto.sourceforge.net/feram/
 * 論文集（必読論文リストを含む）: http://loto.sourceforge.net/feram/doc/publication.html
 * チュートリアルテキストダウンロード: https://sourceforge.net/projects/loto/files/feram-tutorial/

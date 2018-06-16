@@ -179,7 +179,7 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
         $ cd HeisenbergChain
         $ HPhi -s StdFace.def
 
-For more detailed information, please look at [MateriApps HPhi Page](http://ma.cms-initiative.jp/ja/listapps/hphi).
+For more detailed information, please look at [MateriApps HPhi Page](https://ma.issp.u-tokyo.ac.jp/app/339).
 
 ### <a name="mvmc"></a>mVMC
 
@@ -190,7 +190,7 @@ For more detailed information, please look at [MateriApps HPhi Page](http://ma.c
         $ cd HeisenbergChain
         $ vmc -s StdFace.def
 
-For more detailed information, please look at [MateriApps mVMC Page](http://ma.cms-initiative.jp/ja/listapps/mvmc).
+For more detailed information, please look at [MateriApps mVMC Page](https://ma.issp.u-tokyo.ac.jp/app/81).
 
 ### <a name="openmx"></a>OpenMX
 

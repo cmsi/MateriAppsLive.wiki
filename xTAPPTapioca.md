@@ -2,8 +2,8 @@
 
 ## Webページ
 
- * MateriApps (xTAPP): http://ma.cms-initiative.jp/ja/listapps/xtapp
- * MateriApps (TAPIOCA): http://ma.cms-initiative.jp/ja/listapps/tapioca
+ * MateriApps (xTAPP): https://ma.issp.u-tokyo.ac.jp/app/738
+ * MateriApps (TAPIOCA): https://ma.issp.u-tokyo.ac.jp/app/411
 
 ## ディレクトリ構造
 

@@ -182,7 +182,7 @@ http://loto.sourceforge.net/feram/ がホームページです．
         $ cd HeisenbergChain
         $ HPhi -s StdFace.def
 
-より詳しい情報は、[MateriApps HPhiページ](http://ma.cms-initiative.jp/ja/listapps/hphi)をご覧ください.
+より詳しい情報は、[MateriApps HPhiページ](https://ma.issp.u-tokyo.ac.jp/app/339)をご覧ください.
 
 ### <a name="mvmc"></a>mVMC
 
@@ -193,7 +193,7 @@ http://loto.sourceforge.net/feram/ がホームページです．
         $ cd HeisenbergChain
         $ vmc -s StdFace.def
 
-より詳しい情報は、[MateriApps mVMCページ](http://ma.cms-initiative.jp/ja/listapps/mvmc)をご覧ください.
+より詳しい情報は、[MateriApps mVMCページ](https://ma.issp.u-tokyo.ac.jp/app/81)をご覧ください.
 
 ### <a name="openmx"></a>OpenMX
 

@@ -7,9 +7,9 @@
 ## チュートリアル
 
 * ALPS チュートリアル: http://alps.comp-phys.org/mediawiki/index.php/ALPS_2_Tutorials:Overview/ja
-* ALPS Web講習会: http://ma.cms-initiative.jp/ja/listapps/alps/ju6d5o/llgd83
+* ALPS Web講習会: https://ma.issp.u-tokyo.ac.jp/app/213/ju6d5o/llgd83
 
 ## 参考URL
 
 * ALPS: http://alps.comp-phys.org/
-* MateriApps - ALPS: http://ma.cms-initiative.jp/ja/listapps/alps/
+* MateriApps - ALPS: https://ma.issp.u-tokyo.ac.jp/app/213/

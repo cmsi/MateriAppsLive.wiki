@@ -6,7 +6,7 @@
 
 ## Webページ
 
-* MateriApps: http://ma.cms-initiative.jp/ja/listapps/akaikkr
+* MateriApps: https://ma.issp.u-tokyo.ac.jp/app/113
 
 ## サンプルファイル
 
