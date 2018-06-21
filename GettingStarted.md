@@ -4,6 +4,10 @@
 
 このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
 
+## 困った時は…
+
+[MateriApps LIVE!ユーザーフォーラム](https://github.com/cmsi/MateriAppsLive-forum/wiki)で質問しましょう!
+
 ## MateriApps LVIE!にインストールされているアプリ
 
 「[MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)」をご覧ください.
