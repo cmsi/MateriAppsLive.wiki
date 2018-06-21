@@ -4,6 +4,10 @@
 
 The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en.
 
+## Need help?
+
+Feel free to ask in [MateriApps LIVE! Users Forum](https://github.com/cmsi/MateriAppsLive-forum/wiki).
+
 ## Application Software installed in MateriApps LIVE!
 
 Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en)".
