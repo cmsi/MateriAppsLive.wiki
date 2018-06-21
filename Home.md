@@ -1,6 +1,7 @@
 Welcome to the MateriApps LIVE! wiki!
 
 * For Users/ ユーザ向け情報
+    * [MateriApps LIVE!ユーザフォーラム](https://github.com/cmsi/MateriAppsLive-forum/wiki)
     * [Getting Started](wiki/GettingStarted-en) / [はじめの一歩](wiki/GettingStarted)
     * [How to start MateriApps LIVE! VirtualBox Edition](wiki/GettingStartedOVA-en) / [MateriApps LIVE! VirtualBox版の起動方法](wiki/GettingStartedOVA)
     * [How to start MateriApps LIVE! from bootable USB memory stick](wiki/GettingStartedUSB-en) / [MateriApps LIVE! ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
