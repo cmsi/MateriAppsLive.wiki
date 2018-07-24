@@ -27,7 +27,7 @@
    ```sh
    VERSION=1.2.5
    wget -O $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
-   open packer_${VERSION}_darwin_amd64.zip
+   open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
    sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
    sudo rm -f /opt/packer
