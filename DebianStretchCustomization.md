@@ -9,3 +9,14 @@
     ```
     GRUB_BACKGROUND="/etc/malive/grub.tga"
     ```
+
+## ログイン画面
+
+* バックグラウンド
+  
+
+
+  * ファイルがうまく読み込めない場合には、
+```/var/log/lightdm/seat0-greeter.log```にエラーメッセージが出力される
+
+
