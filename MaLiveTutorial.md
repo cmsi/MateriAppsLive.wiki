@@ -17,6 +17,7 @@
 * [OpenMX] OpenMX の MateriApps LIVE! での体験記 [(MateriAppsレビュー記事)](https://ma.issp.u-tokyo.ac.jp/app-post/1155)
 * [Quantum ESPRESSO] quantum ESPRESSO tutorial [(web)](http://www.cmpt.phys.tohoku.ac.jp/~koretsune/SATL_qe_tutorial/)
 * [Quantum ESPRESSO] Quantum ESPRESSO の MateriApps LIVE! での examples の実行例 [(MateriAppsレビュー記事)](https://ma.issp.u-tokyo.ac.jp/app-post/1195)
+* [Quantum ESPRESSO] Quantum EspressoでSiのフォノンバンド図を作成する [(MateriAppsレビュー記事)](https://ma.issp.u-tokyo.ac.jp/app-post/1192)
 * [xTAPP] xTAPP の MateriApps LIVE! での体験記 [(MateriAppsレビュー記事)](https://ma.issp.u-tokyo.ac.jp/app-post/1171)
 
 ## 格子模型計算
