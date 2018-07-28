@@ -239,10 +239,10 @@ http://loto.sourceforge.net/feram/ がホームページです．
    
             smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
             smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
-   4. 左下のメニューから ParaView Viewer を起動
-   5. File メニューから Load State を選択し, /usr/share/smash/vtk/mo-view.pvsm を開く.
+   4. 左下のメニュー > Education > ParaView Client を起動
+   5. File メニューから Load State を選択し, /usr/share/smash/visual/mo-view.pvsm を開く.
    6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと, HOMO が表示されます.
-   7. LUMO を表示したいときは, /usr/share/smash/vtk/mo-view.pvsm を開いた後, anthracene-LUMO.vtk を開く
+   7. LUMO を表示したいときは, /usr/share/smash/visual/mo-view.pvsm を開いた後, anthracene-LUMO.vtk を開く
 
 より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください.
 
