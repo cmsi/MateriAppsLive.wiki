@@ -268,7 +268,7 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
             sh quartz.sh
     6. TAPIOCAの起動
-         TAPIOCAは, コマンドラインからtapiocaと入力するか, 左下のメニューから起動(MateriApps > tapioca)します.
+         TAPIOCAは, コマンドラインからtapiocaと入力するか, 左下のメニューから起動(MateriApps > Tapioca)します.
 
          ![boot](GettingStarted-tapioca.jpg)
 
