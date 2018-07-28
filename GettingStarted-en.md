@@ -16,8 +16,8 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
    MateriApps LIVE! can be used in the following ways.
    * MateriApps LIVE! VirtualBox Edition: Import MateriApps LIVE! virtual hard-disk image (OVA) into VirtualBox and boot on virtual machine. [[How to Start](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)]
-   * MateriApps LIVE! bootable USB memory stick: Boot directly from USB memory stick including MateriApps LIVE!  boot image. [[How to Start](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB-en)]
-   * MateriApps LIVE! bootable USB memory stick: After booting from USB memory stick including MateriApps LIVE! boot image and install on hard-disk of PC by using installer. __Please note that the present contents on hard disk will be destroyed.__
+   * (version 1 only) MateriApps LIVE! bootable USB memory stick: Boot directly from USB memory stick including MateriApps LIVE!  boot image. [[How to Start](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB-en)]
+   * (version 1 only) MateriApps LIVE! bootable USB memory stick: After booting from USB memory stick including MateriApps LIVE! boot image and install on hard-disk of PC by using installer. __Please note that the present contents on hard disk will be destroyed.__
 
 ## How to use MateriApps LIVE! Applications
 
@@ -177,11 +177,11 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
 ### <a name="hphi"></a>HPhi
 
 1. Tutorials: Sample files are available in /usr/share/hphi/samples
-2. Example: Solve antiferromagnetic S=1/2 Heisenberg chain by the Lanczos method
+2. Example: Solve 4x4-square lattice S=1/2 antiferromagnetic Heisenberg model by the LOBCG method
 
-        $ cp -rp /usr/share/hphi/samples/Standard/Spin/HeisenbergChain .
-        $ cd HeisenbergChain
-        $ HPhi -s StdFace.def
+        $ cp -rp /usr/share/hphi/samples/CG/Heisenberg .
+        $ cd Heisenberg
+        $ HPhi -s stan.in
 
 For more detailed information, please look at [MateriApps HPhi Page](https://ma.issp.u-tokyo.ac.jp/app/339).
 
