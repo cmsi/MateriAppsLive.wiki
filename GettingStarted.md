@@ -16,8 +16,8 @@
 
    MateriApps LIVE!は以下の方法で利用可能です.
    * MateriApps LIVE! VirtualBox版: VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動する. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)]
-   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートする. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)]
-   * MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートした後、インストーラを起動してPCのハードディスクにインストールする. __現在のハードディスクの内容は上書き消去されることに注意.__
+   * (version 1 のみ) MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートする. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)]
+   * (version 1 のみ) MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートした後、インストーラを起動してPCのハードディスクにインストールする. __現在のハードディスクの内容は上書き消去されることに注意.__
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
