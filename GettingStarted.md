@@ -180,11 +180,11 @@ http://loto.sourceforge.net/feram/ がホームページです．
 ### <a name="hphi"></a>HPhi
 
 1. チュートリアル: /usr/share/hphi/samples にサンプルファイルが格納されています.
-2. サンプルの実行: 反強磁性 S=1/2 Heisenberg chain を Lanczos 法で解く
+2. サンプルの実行: 4x4正方格子S=1/2反強磁性Heisenberg模型をLOBCG法で解く
 
-        $ cp -rp /usr/share/hphi/samples/Standard/Spin/HeisenbergChain .
-        $ cd HeisenbergChain
-        $ HPhi -s StdFace.def
+        $ cp -rp /usr/share/hphi/samples/CG/Heisenberg .
+        $ cd Heisenberg
+        $ HPhi -s stan.in
 
 より詳しい情報は、[MateriApps HPhiページ](https://ma.issp.u-tokyo.ac.jp/app/339)をご覧ください.
 
