@@ -265,7 +265,7 @@ For more detailed information, please look at "[SMASH Information](https://githu
 
             sh quartz.sh
     6. Execution of TAPIOCA
-        Type 'tapioca' in the terminal or execute from bottom-left menu (MateriApps > tapioca).
+        Type 'tapioca' in the terminal or execute from bottom-left menu (MateriApps > Tapioca).
 
          ![boot](GettingStarted-tapioca.jpg)
 
