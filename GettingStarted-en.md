@@ -236,10 +236,10 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
 
             smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
             smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
-  4. Start Parview Viewer from the bottom right menu.
-  5. Select Load State from File menu and open the /usr/share/smash/vtk/mo-view.pvsm file.
+  4. Bottom right menu > Education > ParView Client
+  5. Select Load State from File menu and open the /usr/share/smash/visual/mo-view.pvsm file.
   6. Open the anthracene-HOMO.vtk file, and you can see the contour map of HOMO.
-  7. To display LUMO, open the anthracene-LUMO.vtk file after opening the /usr/share/smash/vtk/mo-view.pvsm file.
+  7. To display LUMO, open the anthracene-LUMO.vtk file after opening the /usr/share/smash/visual/mo-view.pvsm file.
 
 For more detailed information, please look at "[SMASH Information](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)" in MateriApps LIVE! Wiki.
 
