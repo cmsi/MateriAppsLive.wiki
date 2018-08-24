@@ -47,10 +47,6 @@
 
   ソフト分子集団系の自由エネルギーを計算するソフトウェア... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/272)]
 
-* Gromacs
-
-  生体分子向けにデザインされたオープンソースの分子動力学パッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/663)]
-
 * LAMMPS
 
   オープンソースの汎用古典分子動力学アプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/596)]
@@ -61,6 +57,10 @@
   磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/213)]
 
   注意事項: 全てのツール、アプリケーション、Pythonモジュールにはパスが通っているので、あらかじめalpsvars.shを読み込む必要はありません。Pythonもalpspythonではなく普通のpythonを使ってください。
+
+* DCore
+
+  動的平均場理論による多体量子計算を行うためのツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/1003)]
 
 * DSQSS
 
