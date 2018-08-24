@@ -21,7 +21,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -102,41 +102,6 @@ For more detailed information, please look at [BSA Official Page](http://kenjiha
 
 For more detailed information, please look at "[DSQSS Information](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)" in MateriApp LIVE! wiki.
 
-### <a name="ERmod"></a>ERmod
-
-1. Tutorial: Sample files are available in /usr/share/ermod/example/gromacs.
-
-2. In the following example, the solvation free energy of ethanol in water is calculated from sample configuration files of GROMACS.
-   1. Create a working directory and copy a set of input files into the directory
-   
-            mkdir ermod
-            cp -r /usr/share/ermod/example/gromacs/* ermod
-            cd ermod
-   2. Execute a command "gen_structure".
-
-             /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
-
-       User is asked which molecule is the solute. In the example case, ethanol is the solute, so you should type "Ethanol". You can find new directories named "soln" and "refs".
-   3. Calculate an energy distribution function between solute and solvent from the MD trajectory in solution system (including ethanol and water).
-   
-            cd soln
-            /usr/share/ermod/tools/gromacs/gen_input --traj ../solution_run.xtc --log ../solution_run.log
-            ermod
-
-   4. A set of structures derived from the MD trajectory in solute system (only ethanol in vacuum) inserts into the snapshots (coordinates) of MD trajectory in solvent system (only water).
-
-            cd ../refs
-            /usr/share/ermod/tools/gromacs/gen_input --traj ../solvent_run.xtc --log ../solvent_run.log --flexible ../solute_run.xtc
-            ermod
-
-       User obtains an energy distribution function from the insertion operation. Please note that the calculation on this step needs a little time to finish. If user wants to accelerate the calculation, add an option of "maxins=100" (the number is set arbitrarily) in "parameters_er". This option represents the number of solute insertions per one snapshot of solvent trajectory (the default number is 1000). If user reduces this number, the calculaton finishes faster, but the result is less accuracy.
-   5. Calculate the solvation free energy. (The last line of output is the final estimate of the solvation free energy.)
-
-            cd ..
-            slvfe
-
-For more detailed information, tutorial, and theory, please refer to http://sourceforge.net/p/ermod/wiki/Home/.
-
 ### <a name="fearm"></a>feram
 
 feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More information is available at feram homepage http://loto.sourceforge.net/feram/.
@@ -151,29 +116,6 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
         ./hysteresis.gp
         evince hysteresis.eps
 
-### <a name="gromacs"></a>Gromacs
-
-1. Tutorial: Sample files are available in /usr/share/gromacs/tutor.
-2. Example
-
-   In the following example, we will execute molecular dynamics simulation on a peptide molecule in water solvent by turns; 1) making a structure file, 2) introducing water solvent, 3) energy minimization calculations, 4) molecular dynamics simulation on water molecules with fixing the peptide molecule, 5) molecular dynamics simulation of the peptide molecule in water solvent, 6) visualization of simulation result using ngmx, the visualization software containing in GROMACS. 
-   
-   1. Make an executing directory and copy the input files.
-   
-            mkdir gromacs
-            cp -r /usr/share/gromacs/tutor/* gromacs
-            cd gromacs/gmxdemo
-            chmod +x demo
-   2. Execute the demo script.
-   
-            ./demo
-          
-      The structure data of peptide is in cpeptide.pdb that is placed on the same directory. Information about commands used in each step of calculation is available by opening the demo script by a text editor. After starting up the demo script, push the Enter key following the examination on the terminal. Finally, the visualization software ngmx will display. 
-
-   3. Operate the visualization software ngmx.
-
-      After ngmx starts up, check the “Protein” on the popping dialog box and click the OK button. The boundary of the system and the calculated peptide molecule will display. Choose “Animate” inside “Display” menu on the upper menu bar. A dialog box will display on the bottom of the window. Click ">>" button and you will watch the move of the peptide molecule.
-
 ### <a name="hphi"></a>HPhi
 
 1. Tutorials: Sample files are available in /usr/share/hphi/samples
@@ -184,6 +126,18 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
         $ HPhi -s stan.in
 
 For more detailed information, please look at [MateriApps HPhi Page](https://ma.issp.u-tokyo.ac.jp/app/339).
+
+### <a name="lammps"></a>LAMMPS
+
+1. Tutorials: Sample files are available in /usr/share/doc/lammps-doc/examples
+2. Example: NaCl using the EIM potential
+
+        $ cp -rp /usr/share/doc/lammps-doc/examples/eim .
+        $ cd eim
+        $ gunzip *.gz
+        $ lammps -in in.eim
+
+For more detailed information, please look at [MateriApps LAMMPS Page](https://ma.issp.u-tokyo.ac.jp/en/app/613).
 
 ### <a name="mvmc"></a>mVMC
 
