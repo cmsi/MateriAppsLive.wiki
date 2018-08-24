@@ -21,7 +21,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [Gromacs](#gromacs), [HPhi](#hphi), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [ERmod](#ermod), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -104,43 +104,8 @@
 
 より詳しい情報は MateriApp LIVE! wiki の「[DSQSSの情報](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)」をご覧ください.
 
-### <a name="ermod"></a>ERmod
-
-1. チュートリアル: /usr/share/ermod/example/gromacs にサンプルファイルが格納されています. 
-2. 実行例: 以下では, Gromacs用のサンプル(水中エタノール)の溶媒和自由エネルギーを計算します. 
-   
-   1. 実行用ディレクトリの作成とインプットのコピー
-   
-            mkdir ermod
-            cp -r /usr/share/ermod/example/gromacs/* ermod
-            cd ermod
-   2. gen_structure の実行
-
-            /usr/share/ermod/tools/gromacs/gen_structure --top etohsolution.top
-   
-       "Molecule types in topology file: Ethanol SOL" と出て, 溶質はどちらか聞かれるので, Ethanol と入力. soln ディレクトリと refs ディレクトリが出来ます. 
-   3. 溶液系のMDトラジェクトリから溶質ー溶媒間の2体相互作用エネルギー分布を計算
-
-            cd soln
-            /usr/share/ermod/tools/gromacs/gen_input --traj ../solution_run.xtc --log ../solution_run.log
-            ermod
-
-   4. 溶質のMDトラジェクトリから構造を取り出し, テスト粒子として挿入することで, 溶質ー溶媒間のエネルギー分布を計算
-
-            cd ../refs
-            /usr/share/ermod/tools/gromacs/gen_input --traj ../solvent_run.xtc --log ../solvent_run.log --flexible ../solute_run.xtc
-            ermod
-
-      refs の計算はけっこう時間がかかるので, 早めに終わらせたい場合は, parameters_er ファイル中の upljcut = 12, の次の行に maxins = 100 などと書いてください(数字は任意). maxins は溶媒の 1 スナップショットに対する溶質の挿入回数で, デフォルトでは 1000 です. これを減らすことで計算時間は速くなりますが, 精度は落ちます. 
-
-   5. 溶媒和自由エネルギーの計算 (出力の一番最後が自由エネルギーの最終的な計算結果)
-
-            cd ..
-            slvfe
-
-ERmod の動かし方や理論など、詳細については http://sourceforge.net/p/ermod/wiki/Home/ をご覧ください.
-
 ### <a name="fearm"></a>feram
+
 feramは強誘電体の高速分子動力学シミュレーターです．
 http://loto.sourceforge.net/feram/ がホームページです．
 
@@ -154,29 +119,6 @@ http://loto.sourceforge.net/feram/ がホームページです．
         ./hysteresis.gp
         evince hysteresis.eps
 
-### <a name="gromacs"></a>Gromacs
-
-1. チュートリアル: /usr/share/gromacs/tutor にサンプルファイルが格納されています.
-2. 実行例
-
-   以下では, 水溶媒中のペプチド分子の分子動力学シミュレーションで, 1) 構造ファイルの作成, 2) 水溶媒の導入, 3) エネルギー最小化計算, 4) ペプチド分子を固定しての水分子についての分子動力学シミュレーション, 5) 水溶媒中のペプチドの分子動力学シミュレーション(本番), 6) 可視化ソフト ngmx を使用した結果の可視化を順に実行する. 
-   
-   1. 実行用ディレクトリの作成とインプットのコピー
-   
-            mkdir gromacs
-            cp -r /usr/share/gromacs/tutor/* gromacs
-            cd gromacs/gmxdemo
-            chmod +x demo
-   2. デモの実行
-   
-            ./demo
-          
-      ペプチドの構造データは demo と同じディレクトリの cpeptide.pdb にある. 計算の各段階 のコマンドについてはスクリプト demo を テキストファイルで開く事で確認できる. demo 実行後, 説明にしたがって Enter を押していくとシミュレーションが終了し, 最後に可視化ソフト ngmx の画面が表示される. 
-
-   3. 可視化ソフト ngmx の操作
-
-      プログラムの起動後, 出てきたダイアログボックス内の "Protein" と書かれている箇所のチェックを入れ, OK ボタンをクリック. 系の境界と計算したペプチド分子が表示される. 上部 "Display" メニューの "Animate" を選択. 下にダイアログボックスが出現する.  ▶▶ボタンをクリックするとペプチドの動く様子が見られる.
-
 ### <a name="hphi"></a>HPhi
 
 1. チュートリアル: /usr/share/hphi/samples にサンプルファイルが格納されています.
@@ -187,6 +129,18 @@ http://loto.sourceforge.net/feram/ がホームページです．
         $ HPhi -s stan.in
 
 より詳しい情報は、[MateriApps HPhiページ](https://ma.issp.u-tokyo.ac.jp/app/339)をご覧ください.
+
+### <a name="lammps"></a>LAMMPS
+
+1. チュートリアル: /usr/share/doc/lammps-doc/examples にサンプルファイルが格納されています.
+2. サンプルの実行: NaCl using the EIM potential
+
+        $ cp -rp /usr/share/doc/lammps-doc/examples/eim .
+        $ cd eim
+        $ gunzip *.gz
+        $ lammps -in in.eim
+
+より詳しい情報は、[MateriApps LAMMPSページ](https://ma.issp.u-tokyo.ac.jp/app/596)をご覧ください.
 
 ### <a name="mvmc"></a>mVMC
 
