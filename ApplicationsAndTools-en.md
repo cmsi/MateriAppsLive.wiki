@@ -48,10 +48,6 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   Software for calculating the free energy in soft, molecular aggregate... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/274)]
 
-* Gromacs
-
-  An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/670)]
-
 * LAMMPS
 
   A general-purpose open-source application for classical molecular dynamics simulation, distributed under the GPL license... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/613)]
@@ -62,6 +58,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
   A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/217)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
   N.B. Since all ALPS tools, applications, and Python modules are placed under the standard paths, there is no need to execute alpsvars.sh. Also, please use python instead of alpspython.
+
+* DCore
+
+  A tool for performing quantum many-body simulations based on dynamical mean-field theory... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/1004)]
 
 * DSQSS
 
