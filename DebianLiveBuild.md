@@ -1,5 +1,7 @@
 # Debian Liveのビルド方法
 
+この情報は version 1 用
+
 * rootで作業を行う
 
         # cd $HOME/build
