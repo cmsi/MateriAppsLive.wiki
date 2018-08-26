@@ -83,6 +83,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   N.B. Execute binaries are installed as vmc and vmcdry. Postprocess tools (corplot and fourier) are installed in /usr/share/mvmc/tool.
 
+* TRIQS/CTHYB
+
+  An open-source solver for the impurity problem based on the continuous-time quantum Monte Carlo method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/482)]
+
 ### Visualization, modeling, data analysis, supplementary tools
 * Avogadro
 
@@ -114,6 +118,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * Tapioca
 
   A tool of input-file preparation and visualization for xTAPP, an application of the first-principle calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/415)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
+
+* TRIQS/DFT tools
+
+  An interface tool for combining first-principles calculation based on density functional theory  and TRIQS... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/487)]
 
 * VESTA
 
