@@ -5,7 +5,7 @@
 
 ## イントロダクション/準備
 
-* MateriAppsとMateriApps LIVE!の概要/MateriApps LIVE!の設定 [(PDF)](https://www.slideshare.net/cms_initiative/materiapps-live-65694832)
+* MateriAppsとMateriApps LIVE!の概要/MateriApps LIVE!の設定 [(PDF)](https://www.slideshare.net/cms_initiative/clipboards/how-to-setup-materiapps-live)
 * MateriApps LIVE! VirtualBox版の起動方法 [(web)](GettingStartedOVA)
 * 物質科学計算パッケージソフトMateriApps LIVE! 講習会(2015-09-02) 第1部 [(ビデオ)](http://www.aics.riken.jp/course/20150902物質科学計算パッケージソフトmateriapps-live-講習会①.html#tab01)
 
