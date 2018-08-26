@@ -22,7 +22,7 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
 
 * VirtualBox-\*-OSX.dmg : VirtualBox Installer for Mac OS X
 * VirtualBox-\*-Win.exe : VirtualBox Installer for Windows
-* MateriAppsLive-ltx-\*-i386.ova : MateriApps LIVE! virtual disk image (32bit version)
+* MateriAppsLive-ltx-\*-amd64.ova : MateriApps LIVE! virtual disk image (64bit version)
 * README-en.html : This file
 * vbconfig.\* : Scripts for disabling noisy popup menus in VirtualBox.
 
@@ -33,7 +33,7 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
    Copy all the files to your PC (e.g., Desktop).
 
 2. Starts VirtualBox Installer and install VirtualBox software.
-3. Starts VirtualBox by double clicking MateriAppsLive-ltx-\*-i386.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
+3. Starts VirtualBox by double clicking MateriAppsLive-ltx-\*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
 4. Disable noisy popup menus in VirtualBox
    * Windows: double click vbconfig.bat
    * maxOS: double click vbconfig.command or execute the following in the Terminal.
