@@ -22,7 +22,7 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
 
 * VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for macOS
 * VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-\*-i386.ova : MateriApps LIVE!仮想ディスクイメージ(32bit版)
+* MateriAppsLive-\*-amd64.ova : MateriApps LIVE!仮想ディスクイメージ(64bit版)
 * README.html : このファイル
 * vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 
@@ -33,7 +33,7 @@ MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/Mat
    すべてのファイルをPC(デスクトップ等)にコピーしてください
 
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-\*-i386.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+2. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 3. VirutalBoxの不要なポップアップメッセージを非表示にする
    * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
    * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
