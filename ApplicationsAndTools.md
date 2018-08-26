@@ -82,6 +82,10 @@
 
   注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。後処理用のツール(corplot, fourier)は/usr/share/mvmc/toolにインストールされています。
 
+* TRIQS/CTHYB
+
+  連続時間量子モンテカルロ法によるオープンソースの不純物問題ソルバー... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/481)]
+
 ### 連続体シミュレーション
 
 ### 可視化・モデリング・データ解析・補助ツール
@@ -108,6 +112,7 @@
 * Pymol
 
   生体高分子の可視化を行うアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/672)]
+
 * Rasmol
 
   Protein Data Bank (PDB)フォーマット用のシンプルなオープンソースの蛋白質可視化アプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/744)]
@@ -115,6 +120,10 @@
 * Tapioca
 
   第一原理計算アプリケーションxTAPPの入力支援・可視化を行うツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/411)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
+
+* TRIQS/DFT tools
+
+  密度汎関数法(DFT)による第一原理計算アプリと動的平均場法(DMFT)の計算アプリTRIQSの間を橋渡しするインターフェイスツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/483)]
 
 * VESTA
 
