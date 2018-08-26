@@ -86,8 +86,6 @@
 
   連続時間量子モンテカルロ法によるオープンソースの不純物問題ソルバー... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/481)]
 
-### 連続体シミュレーション
-
 ### 可視化・モデリング・データ解析・補助ツール
 * Avogadro
 
@@ -123,7 +121,7 @@
 
 * TRIQS/DFT tools
 
-  密度汎関数法(DFT)による第一原理計算アプリと動的平均場法(DMFT)の計算アプリTRIQSの間を橋渡しするインターフェイスツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/483)]
+  密度汎関数法による第一原理計算アプリと動的平均場法の計算アプリTRIQSの間を橋渡しするインターフェイスツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/483)]
 
 * VESTA
 
