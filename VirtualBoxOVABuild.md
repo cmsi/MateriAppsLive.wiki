@@ -1,8 +1,31 @@
 # VirtualBox用OVAイメージの作成
 
+
+
+
 ## VirtualBox, Packerのインストール
 
 参照: [Debian Live開発・テスト環境の整備](DebianLiveSetup)
+
+## バージョンの確認
+
+* ```packer2/version.sh``` を確認する
+
+## Debian Installer のダウンロード
+
+* 適当なフォルダに移動し、```packer2/download.sh```を実行
+
+## 必要なファイルの準備
+
+* Debian Installer をダウンロードしたフォルダで、```packer2/setup.sh```を実行
+
+## Packerの実行
+
+```
+sh build.sh
+```
+
+==== 以下の情報は version 1 用 ====
 
 ## MateriApps LIVE! ISOイメージの準備
 
