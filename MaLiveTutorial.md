@@ -3,7 +3,7 @@
 このページでは、Web上で公開されている物質科学シミュレーションのチュートリアル資料をまとめています。
 これらのチュートリアルは全て、MateriApps LIVE!で実行することができます。
 
-## MateriApps LIVE!講習会 (2018-08-27@柏の葉キャンパス)
+## MateriApps LIVE!講習会 (2018-08-28@柏の葉キャンパス)
 
 * MateriAppsとMateriApps LIVE!の概要/MateriApps LIVE!の設定 [(PDF)](https://www.slideshare.net/cms_initiative/clipboards/how-to-setup-materiapps-live)
 * ALPSチュートリアル
