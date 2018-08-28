@@ -5,10 +5,24 @@
 
 ## MateriApps LIVE!講習会 (2018-08-28@柏の葉キャンパス)
 
-* MateriAppsとMateriApps LIVE!の概要/MateriApps LIVE!の設定 [(PDF)](https://www.slideshare.net/cms_initiative/clipboards/how-to-setup-materiapps-live)
-* ALPSチュートリアル
-* HΦの概要
-* mVMC概要
+* 講習会資料
+  * MateriApps LIVE!の概要
+  * MateriApps LIVE!のインストール
+  * 基本的な使い方1
+    * 資料1: [「MateriApps LIVE!の設定」](https://www.slideshare.net/cms_initiative/clipboards/how-to-setup-materiapps-live)
+  * 基本的な使い方2
+    * 資料2: [「MateriApps LIVE! / はじめの一歩」](https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted)
+  * ALPS、HΦ、mVMCの概要
+    * 資料3: [「ALPSチュートリアル」](https://www.slideshare.net/cms_initiative/alps-111845967)
+    * 資料4: [「HPhiの概要」](http://issp-center-dev.github.io/HPhi/index.html) [HPhi.pdf](http://issp-center-dev.github.io/HPhi/presentation/2017/Lecture2017/HPhi.pdf)
+    * 資料5: [「mVMCの概要」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [17_Aug_mVMC_HandsOn.pdf](https://github.com/issp-center-dev/mVMC-tutorial/blob/master/HandsOn/2017_0830/Refs/jp/17_Aug_mVMC_HandsOn.pdf)
+  * ALPS実習
+    * 資料6: 
+  * HΦ実習
+  * mVMC実習
+    * 資料: [「mVMCの演習問題」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [mVMC_problem.pdf](https://github.com/issp-center-dev/mVMC-tutorial/blob/master/HandsOn/2017_0830/Refs/jp/mVMC_problem.pdf)
+  * スパコン実習
+    * 資料:
 
 ## イントロダクション/準備
 
