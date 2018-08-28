@@ -7,7 +7,7 @@
 
 * 講習会資料
   * 講習会について
-    * 資料0: 
+    * 資料0: [「MateriApps LIVE!講習会」](https://www.dropbox.com/sh/tbd3t7xgxaw2szu/AACuOAgUWqrPmfbuezjpj9lGa?dl=0) tutorial.pdf
   * MateriApps LIVE!の概要
   * MateriApps LIVE!のインストール
   * 基本的な使い方1
