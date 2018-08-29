@@ -1,5 +1,6 @@
 # FAQ Frequently Asked Questions / よくある質問
 
+* [VirtualBox関連](#virtualbox)
 * [Software update / ソフトウェアアップデート](#update)
 * [Login and Logout / ログイン・ログアウト](#login)
 * [Keyboard / キーボード](#keyboard)
@@ -7,6 +8,11 @@
 * [Teminal / ターミナル](#terminal)
 
 ***
+
+* <a name="virtualbox"></a>VirtualBox関連
+  * macOS High Sierraで、VirtualBoxへのMateriApps LIVE!のインポートは成功するが、その後MateriApps LIVE!を起動しようとすると、「Kernel driver not installed」というエラーが表示されて、起動しない
+
+    macOSのセキュリティー機能により、VirtualBoxが正しくインストールできていないことが原因。「システム環境設定」の「セキュリティーとプライバシー」を開くと、Oracleのソフトウェアがブロックされているので、「許可」した後、VirtualBoxを再インストールする
 
 * <a name="update"></a>Software update / ソフトウェアアップデート
   * MateriApps LIVE! 1.11 (あるいはそれ以前)で
