@@ -46,14 +46,47 @@ How to Install MateriApps Applications on Normal Debian Stretch/Jessie/Wheezy
 
    There should appear no warning message this time.
 
-1. Examples of installation of MateriApps applications
-   1. ALPS
+1. Installation of MateriApps applications/tools
+    1. AkaiKKR
 
-      ```sh
-      sudo apt-get install task-alps
-      ```
-   1. feram
+       ```sh
+       sudo apt-get install akaikkr
+       ```
 
-      ```sh
-      sudo apt-get install feram
-      ```
+       BSA (bsa), DSQSS (dsqss), ERmod (ermod), Feram (feram), FermiSurfer (fermisurfer), HPhi (hphi), LAMMPS (lammps), mVMC (mvmc), ParaView (paraview), RESPACK (respack), VESTA (vesta), XCrysDen (xcrysden)についても、同様に ```sudo apt-get install (パッケージ名)```でインストール可能
+
+    1. ALPS
+
+       ```sh
+       sudo apt-get install alps-applications alps-tutorials
+       ```
+
+    1. DCore, DRIQS/CTHYB, TRIQS/DFT tools, TRIQS/HubbardI
+
+       ```
+       sudo apt-get install dcore triqs triqs-cthyb triqs-dfttools triqs-hubbardi
+       ```
+
+    1. GAMESS Setup Tool
+
+       ```sh
+       sudo apt-get install gamess-setup
+       ```
+
+    1. OpenMX
+
+       ```sh
+       sudo apt-get install openmx openmx-data openmx-example
+       ```
+
+    1. xTAPP, C-Tools, Tapioca
+
+       ```sh
+       sudo apt-get install xtapp xtapp-ps xtapp-util c-tools tapioca
+       ```
+
+    1. VMD Setup Tool
+
+       ```sh
+       sudo apt-get install vmd-setup
+       ```
