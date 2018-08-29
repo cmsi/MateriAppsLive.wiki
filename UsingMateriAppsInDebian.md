@@ -46,7 +46,7 @@ MateriAppsアプリケーションを通常のDebian Stretch/Jessie/Wheezyにイ
 
    今回は警告は出ないはず
 
-1. MateriAppsアプリケーションのインストール例
+1. MateriAppsアプリケーション・ツールのインストール
 
     1. AkaiKKR
 
