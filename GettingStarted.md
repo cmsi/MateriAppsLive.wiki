@@ -147,7 +147,7 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/mvmc/sample にサンプルファイルが格納されています.
 2. サンプルの実行: 反強磁性 S=1/2 Heisenberg chain
 
-        $ cp -rp /usr/share/mvmc/sample/Standard/Spin/HeisenbergChain .
+        $ cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
         $ cd HeisenbergChain
         $ vmc -s StdFace.def
 
