@@ -144,7 +144,7 @@ For more detailed information, please look at [MateriApps LAMMPS Page](https://m
 1. Tutorials: Sample files are available in /usr/share/mvmc/sample
 2. Example: Antiferromagnetic S=1/2 Heisenberg chain
 
-        $ cp -rp /usr/share/mvmc/sample/Standard/Spin/HeisenbergChain .
+        $ cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
         $ cd HeisenbergChain
         $ vmc -s StdFace.def
 
