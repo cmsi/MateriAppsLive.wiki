@@ -87,6 +87,7 @@
 
 1. box の vagrant への取り込み
    ```sh
+   cd $HOME/vagrant
    for j in debian7-amd64.json debian7-i386.json debian8-amd64.json debian8-i386.json debian9-amd64.json debian9-i386.json; do
      wget https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
