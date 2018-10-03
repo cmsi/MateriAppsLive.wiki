@@ -128,7 +128,9 @@
    cd $HOME/vagrant
    for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do 
      mkdir -p $m
+     rm -rf $m/Vagrantfile $m/setup.sh
      ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
+     ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/setup.sh $m/setup.sh
    done
    ```
 
