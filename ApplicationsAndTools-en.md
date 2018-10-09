@@ -63,6 +63,12 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A tool for performing quantum many-body simulations based on dynamical mean-field theory... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/1004)]
 
+* DDMRG
+
+  DynamicalDMRG is a program for analyzing the dynamical properties of one-dimensional electron systems by using the density matrix renormalization group method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/216)]
+
+  N.B. This DDMRG binary package is built and distributed for trial use on MateriApps LIVE! For extensive use or production run, please make contact with the DDMRG developers and receive the recent source code.
+
 * DSQSS
 
   DSQSS is an application program for solving quantum many body problems in a discrete set (typically a lattice)... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/180)]
