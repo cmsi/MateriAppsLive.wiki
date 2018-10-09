@@ -62,6 +62,12 @@
 
   動的平均場理論による多体量子計算を行うためのツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/1003)]
 
+* DDMRG
+
+  一次元強相関電子系の励起ダイナミクスを総合的に解析する強相関格子模型シミュレータ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/210)]
+
+  注意事項: MateriApps LIVE! に含まれる DDMRG は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、著者に連絡を取り最新版のソースコードを入手してください
+
 * DSQSS
 
   格子上で定義された量子多体系の計算プログラム... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/171)][[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)]
