@@ -81,7 +81,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A numerical solver package for a wide range of quantum lattice models... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/367)]
 
-  N.B. Postprocess tools (corplot and fourier) are installed in /usr/share/hphi/tool.
+  N.B. Postprocess tools (greenr2k, etc) are installed in /usr/share/hphi/tool.
 
 * mVMC
 
