@@ -80,7 +80,7 @@
 
   並列計算機に対応した数値厳密対角化法による有効模型ソルバーパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/339)]
 
-  注意事項: 後処理用のツール(corplot, fourier)は/usr/share/hphi/toolにインストールされています。
+  注意事項: 後処理用のツール(greenr2k他)は/usr/share/hphi/toolにインストールされています。
 
 * mVMC
 
