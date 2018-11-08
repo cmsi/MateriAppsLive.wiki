@@ -62,6 +62,8 @@
 
   動的平均場理論による多体量子計算を行うためのツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/1003)]
 
+  注意事項: 後処理用のツール(openmx2dcore.py, respack2wan90)は/usr/share/dcore/toolにインストールされています。
+
 * DDMRG
 
   一次元強相関電子系の励起ダイナミクスを総合的に解析する強相関格子模型シミュレータ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/210)]
@@ -86,7 +88,7 @@
 
   多体量子系の有効模型の基底状態を変分モンテカルロ法により求めるパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/81)]
 
-  注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。後処理用のツール(corplot, fourier)は/usr/share/mvmc/toolにインストールされています。
+  注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。前処理・後処理用のツール(greenr2k, respack2wan90.py, UHF, wout2geom.sh)は/usr/share/mvmc/toolにインストールされています。
 
 * TRIQS/CTHYB
 
