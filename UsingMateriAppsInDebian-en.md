@@ -3,24 +3,15 @@ How to Install MateriApps Applications on Normal Debian Stretch/Jessie/Wheezy
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
-1. Install apt-transport-https package
-   ```sh
-   sudo apt-get update
-   sudo apt-get -y install apt-transport-https
-   ```
-
 1. Put one of the following files in /etc/apt/sources.list.d/
 
-   * [materiapps-stretch.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
-   * [materiapps-jessie.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
-   * [materiapps-wheezy.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
-   * [materiapps-stretch-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch-test.list): test repository for Debian 9 (stretch) (only for developers)
-   * [materiapps-jessie-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-jessie-test.list): test repository for Debian 8 (jessie) (only for developers)
-   * [materiapps-wheezy-test.list](http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-wheezy-test.list): test repository for Debian 7 (wheezy) (only for developers)
+   * [materiapps-stretch.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
+   * [materiapps-jessie.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
+   * [materiapps-wheezy.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
 
-   example) for Debian 9 (stretch)
+   e.g.) for Debian 9 (stretch)
    ```sh
-   wget http://jaist.dl.sourceforge.net/project/materiappslive/Debian/sources/materiapps-stretch.list
+   wget https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list
    sudo cp materiapps-stretch.list /etc/apt/sources.list.d
    ```
 
