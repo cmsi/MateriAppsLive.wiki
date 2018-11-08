@@ -2,9 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 5.2.18 (確認方法: ```VBoxManage -v```)
-- Vagrant 2.1.5 (確認方法: ```vagrant --version```)
-- Packer 1.3.1 (確認方法: ```packer --version```)
+- VirtualBox 5.2.20 (確認方法: ```VBoxManage -v```)
+- Vagrant 2.2.0 (確認方法: ```vagrant --version```)
+- Packer 1.3.2 (確認方法: ```packer --version```)
 
 ## ディレクトリ構造
 
@@ -19,13 +19,13 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.1.5
+   VERSION=2.2.0
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.3.1
+   VERSION=1.3.2
    wget -O $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
@@ -49,7 +49,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.1.5
+   VERSION=2.2.0
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
@@ -60,7 +60,7 @@
 
 1. Packer のインストール
    ```sh
-   VERSION=1.3.1
+   VERSION=1.3.2
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
