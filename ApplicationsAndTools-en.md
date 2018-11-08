@@ -63,6 +63,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A tool for performing quantum many-body simulations based on dynamical mean-field theory... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/1004)]
 
+  N.B. Postprocess tools (openmx2dcore.py and respack2wan90) are installed in /usr/share/dcore/tool.
+
 * DDMRG
 
   DynamicalDMRG is a program for analyzing the dynamical properties of one-dimensional electron systems by using the density matrix renormalization group method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/216)]
@@ -87,7 +89,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A low-energy solver for quantum lattice models by using variational Monte Carlo method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/518)]
 
-  N.B. Execute binaries are installed as vmc and vmcdry. Postprocess tools (corplot and fourier) are installed in /usr/share/mvmc/tool.
+  N.B. Execute binaries are installed as vmc and vmcdry. Pre/Postprocess tools (greenr2k, respack2wan90.py, UHF, and wout2geom.sh) are installed in /usr/share/mvmc/tool.
 
 * TRIQS/CTHYB
 
