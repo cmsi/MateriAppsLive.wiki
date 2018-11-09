@@ -21,7 +21,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -69,6 +69,17 @@ For more detailed information, please look at "[ALPS Information](https://github
         $ new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 For more detailed information, please look at [BSA Official Page](http://kenjiharada.github.io/BSA/index_cc2.html).
+
+### <a name="ddmrg"></a>DDMRG (Dynamical DMRG) 
+
+1. Tutorials: Sample files are available in /usr/share/ddmrg/example
+2. Example
+
+        $ cp -rp /usr/share/ddmrg/example .
+        $ cd example
+        $ DDMRG
+
+For more detailed information, please look at [DDMRG Official Page](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG_en.html).
 
 ### <a name="dsqss"></a>DSQSS
 
