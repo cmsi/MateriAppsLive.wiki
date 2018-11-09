@@ -21,7 +21,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -70,6 +70,17 @@
         $ new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 より詳しい情報は、[BSA公式ページ](http://kenjiharada.github.io/BSA/index_cc2.html)をご覧ください.
+
+### <a name="ddmrg"></a>DDMRG (Dynamical DMRG)
+
+1. チュートリアル: /usr/share/ddmrg/example にサンプルファイルが格納されています.
+2. サンプルの実行
+
+        $ cp -rp /usr/share/ddmrg/example .
+        $ cd example
+        $ DDMRG
+
+より詳しい情報は、[DDMRG公式ページ](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG.html)をご覧ください.
 
 ### <a name="dsqss"></a>DSQSS
 
