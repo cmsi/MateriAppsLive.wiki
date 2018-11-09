@@ -28,6 +28,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   An open-source program for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/listapps/quantum-espresso)]
 
+* SALMON
+
+  Photo-excited electron dynamics simulator based on time-dependent density functional theory... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/326)]
+
 * xTAPP
 
   A first-principles plane-wave pseudo-potential code... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/741)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/xTAPPTapioca)]
@@ -47,6 +51,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * ERmod
 
   Software for calculating the free energy in soft, molecular aggregate... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/274)]
+
+* Gromacs
+
+  An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/670)]
 
 * LAMMPS
 
