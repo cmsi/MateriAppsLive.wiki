@@ -21,7 +21,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -181,6 +181,17 @@ http://loto.sourceforge.net/feram/ がホームページです．
    3. 結果の確認
 
       http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
+
+### <a name="salmon"></a>SALMON
+
+1. チュートリアル: /usr/share/salmon/examples にサンプルファイルが格納されています.
+2. サンプルの実行:
+
+        $ cp -rp /usr/share/examples .
+        $ cd examples/C2H2
+        $ salmon.cpu < C2H2_gs.inp
+
+より詳しい情報は、[MateriApps SALMONページ](https://ma.issp.u-tokyo.ac.jp/app/321)をご覧ください.
 
 ### <a name="smash"></a>SMASH
 
