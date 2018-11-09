@@ -21,7 +21,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -178,6 +178,18 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
    3. Check of execution results
 
       Please compare the results with those on http://www.openmx-square.org/openmx_man3.7/node16.html.
+
+### <a name="salmon"></a>SALMON
+
+1. Tutorial: Sample files are available in /usr/share/salmon/examples.
+
+2. Example
+
+        $ cp -rp /usr/share/examples .
+        $ cd examples/C2H2
+        $ salmon.cpu < C2H2_gs.inp
+
+For more detailed information, please look at [MateriApps SALMON Page](https://ma.issp.u-tokyo.ac.jp/en/app/326).
 
 ### <a name="smash"></a>SMASH
 
