@@ -6,7 +6,7 @@
    ```sh
    git checkout -b release-2.0 develop
    ```
-* live/materiapps_versionにバージョン番号を設定し、commit
+* packer2/version.shにバージョン番号を設定し、commit (```git commit -m "Bump version to 2.0"```)
 * MateriApps LIVE! (64bit, 32bit)を[ビルド](VirtualBoxOVABuild)し、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
 
