@@ -23,11 +23,11 @@
      rm $HOME/scr/exam01.*
      ```
 
-  1. 入力ファイルの準備と実行(8並列での実行)
+  1. 入力ファイルの準備と実行(1並列での実行)
 
      ```sh
-     mkdir $HOME/gamess
-     cd $HOME/gamess
+     mkdir gamess
+     cd gamess
      cp $HOME/share/gamess/tests/standard/exam01.inp .
-     $HOME/bin/rungms exam01.inp 00 8
+     rungms exam01.inp 00 1
      ```
