@@ -2,12 +2,12 @@
 
 # How to install GAMESS using GAMESS Setup
 
-  1. ユーザ登録をまだ行っていない場合は http://www.msg.ameslab.gov/gamess/download.html から登録(登録時に"Source Code Distribution"から"GAMESS ... for 64bit (x86_64...)"を選ぶこと)を行い、パスワードを取得する。(パスワードが期限切れになっている場合も再取得する)
-  1. MateriApps Liveを起動
-  1. 「MateriApps」メニューから「GAMESS Setup」を実行 (ターミナルでgamess-setupを直接実行しても良い)
-  1. ユーザ名(```source```)とパスワードを入力し、「Install」をクリック
-  1. インストール完了のダイアログが出るまで5〜10分程度待つ(実行状況はウィンドウに表示される)
-  1. スクリプトrungsが$HOME/binの下に、サンプル入力ファイルは$HOME/share/gamess/testsの下にインストールされる
+  1. Make a registration at http://www.msg.ameslab.gov/gamess/download.html (choose "Source Code Distribution" or  "GAMESS ... for 64bit (x86_64...)" for "desired programs"), and obtain download password. Note that download password changes every week, and you have to obtain new password again after expiration
+  1. Start MateriApps LIVE!
+  1. Start "GAMESS Setup" from "MateriApps" menu (or you can start "gamess-setup" from terminal)
+  1. Input username (```source```) and download password, and click "Install" bottun
+  1. Wait until the installation finishes for 5 to 10 minutes (progress will be displayed in log window)
+  1. Script ```rungs``` and sample input files are installed under ```$HOME/bin``` and ```$HOME/share/gamess/tests```, respectively
 
 # A simple example of running GAMESS
 
