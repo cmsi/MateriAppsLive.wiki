@@ -3,7 +3,7 @@
 # GAMESS SetupによるGAMESSのインストール
 
   1. ユーザ登録をまだ行っていない場合は http://www.msg.ameslab.gov/gamess/download.html から登録(登録時に"Source Code Distribution"から"GAMESS ... for 64bit (x86_64...)"を選ぶこと)を行い、パスワードを取得する。(パスワードが期限切れになっている場合も再取得する)
-  1. MateriApps Liveを起動
+  1. MateriApps LIVE!を起動
   1. 「MateriApps」メニューから「GAMESS Setup」を実行 (ターミナルでgamess-setupを直接実行しても良い)
   1. ユーザ名(```source```)とパスワードを入力し、「Install」をクリック
   1. インストール完了のダイアログが出るまで5〜10分程度待つ(実行状況はウィンドウに表示される)
