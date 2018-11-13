@@ -1,3 +1,5 @@
+\[[English](GAMESS-en)/日本語\]
+
 # GAMESS SetupによるGAMESSのインストール
 
   1. ユーザ登録をまだ行っていない場合は http://www.msg.ameslab.gov/gamess/download.html から登録(登録時に"Source Code Distribution"から"GAMESS ... for 64bit (x86_64...)"を選ぶこと)を行い、パスワードを取得する。(パスワードが期限切れになっている場合も再取得する)
