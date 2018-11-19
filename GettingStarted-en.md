@@ -185,7 +185,7 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
 
 2. Example
 
-        $ cp -rp /usr/share/examples .
+        $ cp -rp /usr/share/salmon/examples .
         $ cd examples/C2H2
         $ salmon.cpu < C2H2_gs.inp
 
