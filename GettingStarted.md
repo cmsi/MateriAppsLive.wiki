@@ -187,7 +187,7 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/salmon/examples にサンプルファイルが格納されています.
 2. サンプルの実行:
 
-        $ cp -rp /usr/share/examples .
+        $ cp -rp /usr/share/salmon/examples .
         $ cd examples/C2H2
         $ salmon.cpu < C2H2_gs.inp
 
