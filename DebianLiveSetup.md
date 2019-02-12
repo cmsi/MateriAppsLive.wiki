@@ -75,7 +75,7 @@
 
 1. boxの作成
    ```sh
-   cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
+   cd $HOME/vagrant/development/MateriAppsLive/box
    sh build-debian.sh
    ```
 
