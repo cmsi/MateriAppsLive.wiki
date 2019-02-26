@@ -14,14 +14,11 @@
 
 ## MateriApps LIVE!の起動方法
 
-   MateriApps LIVE!は以下の方法で利用可能です.
-   * MateriApps LIVE! VirtualBox版: VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動する. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)]
-   * (version 1 のみ) MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートする. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)]
-   * (version 1 のみ) MateriApps LIVE! ブート用USB: MateriApps LIVE! ブートイメージが格納されたUSBメモリから直接ブートした後、インストーラを起動してPCのハードディスクにインストールする. __現在のハードディスクの内容は上書き消去されることに注意.__
+   MateriApps LIVE!は、VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動することで利用可能となります. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)]
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -181,6 +178,17 @@ http://loto.sourceforge.net/feram/ がホームページです．
    3. 結果の確認
 
       http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
+
+### <a name="respack"></a>RESPACK
+
+1. チュートリアル: /usr/share/respack/sample にサンプルファイルが格納されています.
+2. サンプルの実行:
+
+        $ cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
+        $ cd Al.fcc.6x6x6
+        $ sh Al.sh
+
+より詳しい情報は、[MateriApps RESPACKページ](https://ma.issp.u-tokyo.ac.jp/app/767)をご覧ください.
 
 ### <a name="salmon"></a>SALMON
 
