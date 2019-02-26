@@ -32,7 +32,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   RESPACK is a first-principles calculation software for evaluating the interaction parameters of materials... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/772)]
 
-  N.B. "strconv" tool for XTAPP is install with the name "strconv.respack"
+  N.B. strconv and wfn2respack tools for XTAPP are installed with the names strconv.respack and wfn2respack.respack, respectively
 
 * SALMON
 
