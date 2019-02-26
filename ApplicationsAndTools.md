@@ -31,7 +31,7 @@
 
   物質の相互作用パラメータを評価する第一原理計算ソフトウェア... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/767)]
 
-  注意事項: XTAPP用のツール strconv は xtrconv.respack という名前でインストールされています
+  注意事項: XTAPP用のツール strconv, wfn2respack は、それぞれ strconv.respack、wfn2respack.respack という名前でインストールされています
 
 * SALMON
 
