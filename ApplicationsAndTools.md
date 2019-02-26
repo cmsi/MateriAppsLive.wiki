@@ -2,7 +2,7 @@
 
 \[[English](ApplicationsAndTools-en)/日本語\]
 
-このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools にて公開されています.
+このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools にて公開されています
 
 ### 電子状態計算(固体物理分野)
 * ABINIT
@@ -13,7 +13,7 @@
 
   グリーン関数法(KKR法)を用いた第一原理計算プログラムパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/113)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
 
-  注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています。本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
+  注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています. 本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
 
 * CP2K
 
@@ -31,6 +31,8 @@
 
   物質の相互作用パラメータを評価する第一原理計算ソフトウェア... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/767)]
 
+  注意事項: XTAPP用のツール strconv は xtrconv.respack という名前でインストールされています
+
 * SALMON
 
   時間依存密度汎関数理論に基づく実時間・実空間グリッド法を用いた、光励起電子ダイナミクスシミュレータ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/321)]
@@ -44,7 +46,7 @@
 
   非経験的量子化学計算を行うオープンソースアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/426)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/GAMESS)]
   
-  注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[GAMESS 公式ページ](http://www.msg.chem.iastate.edu/gamess/download.html)からユーザ登録を行い、ダウンロードパスワードを取得した上で、自動インストールスクリプト(gamess-setup)を起動してください
+  注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています. [GAMESS 公式ページ](http://www.msg.chem.iastate.edu/gamess/download.html)からユーザ登録を行い、ダウンロードパスワードを取得した上で、自動インストールスクリプト(gamess-setup)を起動してください
 
 * SMASH
 
@@ -68,13 +70,13 @@
 
   磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/213)]
 
-  注意事項: 全てのツール、アプリケーション、Pythonモジュールにはパスが通っているので、あらかじめalpsvars.shを読み込む必要はありません。Pythonもalpspythonではなく普通のpythonを使ってください。
+  注意事項: 全てのツール、アプリケーション、Pythonモジュールにはパスが通っているので、あらかじめalpsvars.shを読み込む必要はありません。Pythonもalpspythonではなく普通のpythonを使ってください
 
 * DCore
 
   動的平均場理論による多体量子計算を行うためのツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/1003)]
 
-  注意事項: 後処理用のツール(openmx2dcore.py, respack2wan90)は/usr/share/dcore/toolにインストールされています。
+  注意事項: 後処理用のツール(openmx2dcore.py, respack2wan90)は/usr/share/dcore/toolにインストールされています
 
 * DDMRG
 
@@ -94,13 +96,13 @@
 
   並列計算機に対応した数値厳密対角化法による有効模型ソルバーパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/339)]
 
-  注意事項: 後処理用のツール(greenr2k他)は/usr/share/hphi/toolにインストールされています。
+  注意事項: 後処理用のツール(greenr2k他)は/usr/share/hphi/toolにインストールされています
 
 * mVMC
 
   多体量子系の有効模型の基底状態を変分モンテカルロ法により求めるパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/81)]
 
-  注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。前処理・後処理用のツール(greenr2k, respack2wan90.py, UHF, wout2geom.sh)は/usr/share/mvmc/toolにインストールされています。
+  注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。前処理・後処理用のツール(greenr2k, respack2wan90.py, UHF, wout2geom.sh)は/usr/share/mvmc/toolにインストールされています
 
 * TRIQS/CTHYB
 
