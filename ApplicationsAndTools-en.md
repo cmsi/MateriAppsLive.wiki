@@ -2,7 +2,7 @@
 
 \[English/[日本語](ApplicationsAndTools)\]
 
-The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en.
+The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/ApplicationsAndTools-en
 
 ### Electronic structure calculation (solid state physics)
 * ABINIT
@@ -13,7 +13,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A first-principles all-electron code package that calculates the electronic structure of condensed matters using the Green's function method (KKR)... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/147)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)]
 
-  N.B. This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE! . For extensive use or production run, please register yourself at the [AkaiKKR official web site](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi) and use the recent official source code.
+  N.B. This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE!. For extensive use or production run, please register yourself at the [AkaiKKR official web site](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi) and use the recent official source code
 
 * CP2K
 
@@ -32,6 +32,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   RESPACK is a first-principles calculation software for evaluating the interaction parameters of materials... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/772)]
 
+  N.B. "strconv" tool for XTAPP is install with the name "strconv.respack"
+
 * SALMON
 
   Photo-excited electron dynamics simulator based on time-dependent density functional theory... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/326)]
@@ -45,7 +47,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   An open-source application for ab initio quantum chemical calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/444)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/GAMESS)]
   
-  N.B. MateriApps LIVE! contains a setup tool for installing GAMESS automatically. Please register yourself at [GAMESS official web site](http://www.msg.chem.iastate.edu/gamess/download.html) and obtain a password for downloading, before executing the automatic installer (gamess-setup).
+  N.B. MateriApps LIVE! contains a setup tool for installing GAMESS automatically. Please register yourself at [GAMESS official web site](http://www.msg.chem.iastate.edu/gamess/download.html) and obtain a password for downloading, before executing the automatic installer (gamess-setup)
 
 * SMASH
 
