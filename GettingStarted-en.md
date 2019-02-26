@@ -14,14 +14,11 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to start MateriApps LIVE!
 
-   MateriApps LIVE! can be used in the following ways.
-   * MateriApps LIVE! VirtualBox Edition: Import MateriApps LIVE! virtual hard-disk image (OVA) into VirtualBox and boot on virtual machine. [[How to Start](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)]
-   * (version 1 only) MateriApps LIVE! bootable USB memory stick: Boot directly from USB memory stick including MateriApps LIVE!  boot image. [[How to Start](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB-en)]
-   * (version 1 only) MateriApps LIVE! bootable USB memory stick: After booting from USB memory stick including MateriApps LIVE! boot image and install on hard-disk of PC by using installer. __Please note that the present contents on hard disk will be destroyed.__
+   MateriApps LIVE! can be used by importing MateriApps LIVE! virtual hard-disk image (OVA) into VirtualBox and boot on virtual machine. [[How to Start](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)]
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -171,6 +168,7 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
             mkdir openmx
             cp /usr/share/openmx/work/Methane.dat openmx
             cd openmx
+
    2. Run OpenMX
    
             openmx Methane.dat
@@ -179,10 +177,20 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
 
       Please compare the results with those on http://www.openmx-square.org/openmx_man3.7/node16.html.
 
+### <a name="respack"></a>RESPACK
+
+1. Tutorial: Sample files are available in /usr/share/respack/sample.
+2. Example
+
+        $ cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
+        $ cd Al.fcc.6x6x6
+        $ sh Al.sh
+
+For more detailed information, please look at [MateriApps RESPACK Page](https://ma.issp.u-tokyo.ac.jp/en/app/772).
+
 ### <a name="salmon"></a>SALMON
 
 1. Tutorial: Sample files are available in /usr/share/salmon/examples.
-
 2. Example
 
         $ cp -rp /usr/share/salmon/examples .
@@ -194,7 +202,6 @@ For more detailed information, please look at [MateriApps SALMON Page](https://m
 ### <a name="smash"></a>SMASH
 
 1. Tutorial: Sample files are available in /usr/share/smash/example.
-
 2. Example
 
    In the following example, the Hartree-Fock energy calculation of Anthracene (C14H10) with the 6-31G basis set and the visualization of its HOMO and LUMO are performed. The smash-vtk-generator file attached in SMASH and open source software ParaView are required for visualization.
@@ -204,6 +211,7 @@ For more detailed information, please look at [MateriApps SALMON Page](https://m
             mkdir smash
             cd smash
             cp /usr/share/smash/example/anthracene.inp .
+
    2. Exectute SMASH.
 
             smash < anthracene.inp > anthracene.out
