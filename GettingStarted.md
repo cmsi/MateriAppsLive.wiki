@@ -2,7 +2,7 @@
 
 \[[English](GettingStarted-en)/日本語\]
 
-このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています.
+このドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted にて公開されています
 
 ## 困った時は…
 
@@ -10,15 +10,15 @@
 
 ## MateriApps LVIE!にインストールされているアプリ
 
-「[MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)」をご覧ください.
+「[MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)」をご覧ください
 
 ## MateriApps LIVE!の起動方法
 
-   MateriApps LIVE!は、VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動することで利用可能となります. [[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)]
+   MateriApps LIVE!は、VirtualBox仮想化アプリにMateriApps LIVE!仮想ハードディスクイメージ(OVA)をインポートし, 仮想マシン上で起動することで利用可能となります[[起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)]
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -178,6 +178,18 @@ http://loto.sourceforge.net/feram/ がホームページです．
    3. 結果の確認
 
       http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
+
+### <a name="espresso"></a>Quantum ESPRESSO
+
+1. チュートリアル: /usr/share/espresso/examples にサンプルファイルが格納されています.
+2. サンプルの実行:
+
+        $ cp -rp /usr/share/espresso/examples .
+        $ cd examples/PW/examples/example01
+        $ ./run_example
+
+より詳しい情報は、[MateriApps Quantum ESPRESSOページ](https://ma.issp.u-tokyo.ac.jp/app/720)をご覧ください.
+
 
 ### <a name="respack"></a>RESPACK
 
