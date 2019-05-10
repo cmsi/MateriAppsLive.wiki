@@ -2,9 +2,15 @@
 
 ## バージョン
 
-- VirtualBox 5.2.28 (確認方法: ```VBoxManage -v```)
-- Vagrant 2.2.4 (確認方法: ```vagrant --version```)
-- Packer 1.4.0 (確認方法: ```packer --version```)
+- VirtualBox 5.2.28
+- Vagrant 2.2.4
+- Packer 1.4.0
+- バージョン確認
+  ```sh
+  VBoxManage -v
+  vagrant --version
+  packer --version
+  ```
 
 ## ディレクトリ構造
 
