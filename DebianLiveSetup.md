@@ -53,7 +53,7 @@
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
-   vagrant box add時にエラーが出る(curlが異常終了する)のを防ぐため、以下を実行
+   [不要？] vagrant box add時にエラーが出る(curlが異常終了する)のを防ぐため、以下を実行
    ```sh
    sudo cp -p /usr/bin/curl /opt/vagrant/embedded/bin/curl 
    ```
