@@ -15,11 +15,15 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   N.B. This AkaiKKR binary package is built and distributed for trial use on MateriApps LIVE!. For extensive use or production run, please register yourself at the [AkaiKKR official web site](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi) and use the recent official source code
 
+* ALAMODE
+
+  A program package for constructing interatomic force fields which explicitly consider lattice anharmonicity... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/155)]
+
 * CP2K
 
   A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems... 
   [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/application-list/cp2k)]
-  
+ 
 * OpenMX
 
   First-principles software based on the pseudo-atomic localized basis functions... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/649)]
@@ -168,3 +172,5 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     * emacs, nano, vim
 * Development tools
     * gcc, g++, gfortran, python, ruby, cmake, subversion, git, etc
+* Libraries
+    * 	blas, boost, eigen3, hdf5, lapack, spglib, etc

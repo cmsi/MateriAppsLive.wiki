@@ -15,6 +15,10 @@
 
   注意事項: MateriApps LIVE! に含まれる AkaiKKR は、試用版という形で著者の許諾を得た上で収録・配布されています. 本格的に利用する場合は、[AkaiKKR 公式ページ](http://kkr.phys.sci.osaka-u.ac.jp/download.cgi)からユーザ登録(無料)の上ご利用ください
 
+* ALAMODE
+
+  格子振動の非調和性を露わに考慮した原子間ポテンシャルを構築するプログラムパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/151)]
+ 
 * CP2K
 
   擬ポテンシャル法および全電子計算法に対応したオープンソースの第一原理計算ライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/413)]
@@ -168,3 +172,5 @@
     * emacs, nano, vim
 * 開発ツール
     * gcc, g++, gfortran, python, ruby, cmake, subversion, git, 他
+* ライブラリ
+    * blas, boost, eigen3, hdf5, lapack, spglib, 他
