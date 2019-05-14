@@ -1,10 +1,10 @@
-# MateriApps LIVE! VirtualBox版
+# MateriApps LIVE!
 
 \[[English](MateriAppsLive-ova-en)/日本語\]
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova にあります。
 
-MateriApps LIVE! VirtualBox版は、[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)のVirtualBox仮想ディスクイメージ(OVA)です。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
+[MateriApps LIVE!](http://cmsi.github.io/MateriAppsLive/)はVirtualBox仮想ディスクイメージ(OVA)です。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
  * [MateriApps](http://ma.cms-initiative.jp)とは?
 
