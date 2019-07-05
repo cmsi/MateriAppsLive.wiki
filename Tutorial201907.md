@@ -24,5 +24,5 @@ In preparation...
 
 ## References
 
-* MateriApps - A portal site of materials science simulations
-* MateriApps LIVE! - http://cmsi.github.io/MateriAppsLive/
+* MateriApps - A portal site of materials science simulations - https://ma.issp.u-tokyo.ac.jp
+* MateriApps LIVE! - https://cmsi.github.io/MateriAppsLive/
