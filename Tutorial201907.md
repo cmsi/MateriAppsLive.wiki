@@ -12,7 +12,10 @@
    * How to setup MateriApps LIVE!
      * Slide share: https://www.slideshare.net/cms_initiative/clipboards/how-to-setup-materiapps-live
      * PDF: https://github.com/todo-group/malive-tutorial/blob/master/setup/setup-en.pdf
-2. Install VirtulBox
+   * VirtualBox configuration script
+     * for Windows https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat
+     * for macOS and Linux https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command
+2. Install VirtulBox to your laptop PC
 3. Do not forget to bring your laptop PC to the tutorial!
 
 ## Tutorial Materials
