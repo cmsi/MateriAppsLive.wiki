@@ -3,7 +3,9 @@
 * Tutorials on simulation of quantum lattice models by using quantum Monte Carlo, diagonalization, etc
 * Hands-on session with MateriApps LIVE!
 
-## Preparation
+## Preparation for hands-on
+
+Since MateriApps LIVE! image file is quite big (c.a. 2.4GB), we strongly recommend the participants to download it at your own workplace before leaving to the conference.
 
 1. Download the following files to your laptop PC
    * VirtualBox Installer from https://www.virtualbox.org/wiki/Downloads
