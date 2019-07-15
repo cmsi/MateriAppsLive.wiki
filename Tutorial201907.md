@@ -30,7 +30,7 @@ Since MateriApps LIVE! image file is rather big (c.a. 2.4GB), we strongly recomm
 * Third day (July 18)
    * Short tutorials on simulations using MateriApps LIVE!
 
-     We will pick up a few from the following short tutorials from MateriApps web site and run simulations by using MateriApps LIVE!
+     We will pick up a few from the following short tutorials on MateriApps web site and run simulations on MateriApps LIVE!
 
      Please let us know which apps you would like to hear tutorials from the google form https://forms.gle/nnYKBPJuDuf5TFS47
 
