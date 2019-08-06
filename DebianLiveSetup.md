@@ -2,9 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 5.2.28
-- Vagrant 2.2.4
-- Packer 1.4.0
+- VirtualBox 5.2.32 (32bit版サポートのため、しばらくはversion 6ではなく5を使う)
+- Vagrant 2.2.5
+- Packer 1.4.2
 - バージョン確認
   ```sh
   VBoxManage -v
@@ -22,16 +22,16 @@
 
 ### VirtualBox, Vagrant, Packerのインストール (macOS)
 
-1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
+1. VirtualBox のインストール https://www.virtualbox.org/wiki/Download_Old_Builds_5_2
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.4
+   VERSION=2.2.5
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.4.0
+   VERSION=1.4.2
    wget -O $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
@@ -55,13 +55,13 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.4
+   VERSION=2.2.5
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
 1. Packer のインストール
    ```sh
-   VERSION=1.4.0
+   VERSION=1.4.2
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
@@ -89,7 +89,7 @@
 1. box の vagrant への取り込み
    ```sh
    cd $HOME/vagrant
-   for j in debian7-amd64.json debian7-i386.json debian8-amd64.json debian8-i386.json debian9-amd64.json debian9-i386.json; do
+   for j in debian8-amd64.json debian8-i386.json debian9-amd64.json debian9-i386.json debian10-amd64.json debian10-i386.json; do
      wget https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
    done
@@ -97,19 +97,19 @@
 
 ## テスト用仮想マシン
 
-1. 仮想マシンの作成・立ち上げ・ログイン (Debian 9 (Stretch) amd64 の例)
+1. 仮想マシンの作成・立ち上げ・ログイン (Debian 10 (Buster) amd64 の例)
    ```sh
    cd $HOME/vagrant
-   mkdir debian9-amd64
-   cd debian9-amd64
-   vagrant init generic/debian9
+   mkdir debian10-amd64
+   cd debian10-amd64
+   vagrant init generic/debian10
    vagrant up
    vagrant ssh
    ```
 
    * Vagrant Boxの検索: https://app.vagrantup.com/boxes/search
-     * generic/debian9
-     * ubuntu/xenial64
+     * generic/debian10
+     * ubuntu/trustycen64
      * centos/7
 
 1. 仮想マシンの停止
@@ -127,18 +127,17 @@
 1. 仮想マシンの作成
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do 
+   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386; do 
      mkdir -p $m
-     rm -rf $m/Vagrantfile $m/setup.sh
+     rm -f $m/Vagrantfile
      ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
-     ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/setup.sh $m/setup.sh
    done
    ```
 
 1. 仮想マシンの立ち上げとセットアップ
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do
+   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386; do 
      (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh")
    done
    ```
@@ -146,7 +145,7 @@
 1. 仮想マシンの停止
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do
+   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386; do 
      (cd $m && vagrant halt)
    done
    ```
@@ -154,7 +153,7 @@
 1. 仮想マシンの破棄
    ```sh
    cd $HOME/vagrant
-   for m in madev7-amd64 madev7-i386 madev8-amd64 madev8-i386 madev9-amd64 madev9-i386; do
+   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386; do 
      (cd $m && vagrant destroy -f)
    done
 
