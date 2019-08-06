@@ -1,24 +1,24 @@
-MateriAppsアプリケーションを通常のDebian Stretch/Jessie/Wheezyにインストールする方法
+MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessieにインストールする方法
 ===================================================================================
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
+   * [materiapps-buster.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
    * [materiapps-stretch.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
    * [materiapps-jessie.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
-   * [materiapps-wheezy.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
 
-   例) for Debian 9 (stretch)
+   例) for Debian 10 (buster)
    ```sh
-   wget https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list
-   sudo cp materiapps-stretch.list /etc/apt/sources.list.d
+   wget https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list
+   sudo cp materiapps-buster.list /etc/apt/sources.list.d
    ```
 
 1. Debian パッケージのリストを更新
 
    ```sh
-   sudo apt-get update
+   sudo apt-get -o Acquire::AllowInsecureRepositories=true update
    ```
 
    "GPGの公開鍵がない"という警告が出るがこの時点では気にしなくてよい
@@ -26,7 +26,7 @@ MateriAppsアプリケーションを通常のDebian Stretch/Jessie/Wheezyにイ
 1. MateriApps LIVE!のGPG公開鍵パッケージをインストール
 
    ```sh
-   sudo apt-get --allow-unauthenticated install materiapps-keyring
+   sudo apt-get -o Acquire::AllowInsecureRepositories=true install materiapps-keyring
    ```
 
 1. 再度、Debian パッケージのリストを更新
