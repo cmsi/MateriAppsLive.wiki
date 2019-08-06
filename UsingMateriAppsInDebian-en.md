@@ -1,24 +1,24 @@
-How to Install MateriApps Applications on Normal Debian Stretch/Jessie/Wheezy
+How to Install MateriApps Applications on Normal Debian Buster/Stretch/Jessie
 =============================================================================
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
 1. Put one of the following files in /etc/apt/sources.list.d/
 
+   * [materiapps-buster.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
    * [materiapps-stretch.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
    * [materiapps-jessie.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
-   * [materiapps-wheezy.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-wheezy.list): MateriApps LIVE! repository for Debian 7 (wheezy)
 
-   e.g.) for Debian 9 (stretch)
+   e.g.) for Debian 10 (buster)
    ```sh
-   wget https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list
-   sudo cp materiapps-stretch.list /etc/apt/sources.list.d
+   wget https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list
+   sudo cp materiapps-buster.list /etc/apt/sources.list.d
    ```
 
 1. Update Debian package list
 
    ```sh
-   sudo apt-get update
+   sudo apt-get -o Acquire::AllowInsecureRepositories=true update
    ```
 
    For the moment you can safely ignore warning "No GPG Public Key".
@@ -26,7 +26,7 @@ How to Install MateriApps Applications on Normal Debian Stretch/Jessie/Wheezy
 1. Install MateriApps LIVE! GPG public key package
 
    ```sh
-   sudo apt-get --allow-unauthenticated install materiapps-keyring
+   sudo apt-get -o Acquire::AllowInsecureRepositories=true install materiapps-keyring
    ```
 
 1. Update Debian package list again
