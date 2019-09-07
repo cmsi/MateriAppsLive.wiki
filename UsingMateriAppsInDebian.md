@@ -1,5 +1,5 @@
-MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessieにインストールする方法
-===================================================================================
+MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessie, Ubuntu Xenial/Bionicにインストールする方法
+==================================================================================================
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
 
@@ -8,6 +8,8 @@ MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessieにイ
    * [materiapps-buster.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
    * [materiapps-stretch.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
    * [materiapps-jessie.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
+   * [materiapps-bionic.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-bionic.list): MateriApps LIVE! repository for Ubuntu 18 (bionic)
+   * [materiapps-xenial.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-xenial.list): MateriApps LIVE! repository for Ubuntu 16 (xenial)
 
    例) for Debian 10 (buster)
    ```sh
@@ -17,17 +19,33 @@ MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessieにイ
 
 1. Debian パッケージのリストを更新
 
-   ```sh
-   sudo apt-get -o Acquire::AllowInsecureRepositories=true update
-   ```
+   * Debian 10 (buster), Debian 9 (stretch), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
+
+      ```sh
+      sudo apt-get -o Acquire::AllowInsecureRepositories=true update
+      ```
+
+   * Debian 8 (jessie)
+
+      ```sh
+      sudo apt-get update
+      ```
 
    "GPGの公開鍵がない"という警告が出るがこの時点では気にしなくてよい
 
 1. MateriApps LIVE!のGPG公開鍵パッケージをインストール
 
-   ```sh
-   sudo apt-get -o Acquire::AllowInsecureRepositories=true install materiapps-keyring
-   ```
+   * Debian 10 (buster), Debian 9 (stretch), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
+
+      ```sh
+      sudo apt-get -y --allow-unauthenticated install materiapps-keyring
+      ```
+
+   * Debian 8 (jessie)
+
+      ```sh
+      apt-get -y --force-yes install materiapps-keyring
+      ```
 
 1. 再度、Debian パッケージのリストを更新
 
