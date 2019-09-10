@@ -140,12 +140,11 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
 ### <a name="lammps"></a>LAMMPS
 
-1. チュートリアル: /usr/share/doc/lammps-doc/examples にサンプルファイルが格納されています.
+1. チュートリアル: /usr/share/lammps/examples にサンプルファイルが格納されています.
 2. サンプルの実行: NaCl using the EIM potential
 
-        $ cp -rp /usr/share/doc/lammps-doc/examples/eim .
+        $ cp -rp /usr/share/lammps/examples/eim .
         $ cd eim
-        $ gunzip *.gz
         $ lammps -in in.eim
 
 より詳しい情報は、[MateriApps LAMMPSページ](https://ma.issp.u-tokyo.ac.jp/app/596)をご覧ください.
