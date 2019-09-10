@@ -137,12 +137,11 @@ For more detailed information, please look at [MateriApps HPhi Page](https://ma.
 
 ### <a name="lammps"></a>LAMMPS
 
-1. Tutorials: Sample files are available in /usr/share/doc/lammps-doc/examples
+1. Tutorials: Sample files are available in /usr/share/lammps/examples
 2. Example: NaCl using the EIM potential
 
-        $ cp -rp /usr/share/doc/lammps-doc/examples/eim .
+        $ cp -rp /usr/share/lammps/examples/eim .
         $ cd eim
-        $ gunzip *.gz
         $ lammps -in in.eim
 
 For more detailed information, please look at [MateriApps LAMMPS Page](https://ma.issp.u-tokyo.ac.jp/en/app/613).
