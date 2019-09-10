@@ -41,8 +41,8 @@ For more detailed information, please look at "[AkaiKKR Information](https://git
 2. Example ([Tutorial MC-02 Calculating magnetic susceptibilities by the classical MC and looper QMC codes](http://alps.comp-phys.org/mediawiki/index.php/ALPS_2_Tutorials:Overview))
     1. Copy tutorial files
     
-            cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities $HOME
-            cd $HOME/mc-02-susceptibilities
+            cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities .
+            cd mc-02-susceptibilities
     2. Execute Python scripts
 
             python tutorial2a.py
