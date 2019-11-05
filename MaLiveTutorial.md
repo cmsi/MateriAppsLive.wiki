@@ -7,12 +7,9 @@
 
 * 講習会資料
   * 講習会について
-    * 資料0: [「MateriApps LIVE!講習会」](https://www.dropbox.com/sh/tbd3t7xgxaw2szu/AACuOAgUWqrPmfbuezjpj9lGa?dl=0) tutorial.pdf
-  * MateriApps LIVE!の概要
-  * MateriApps LIVE!のインストール
-  * 基本的な使い方1
+    * 資料0: [「MateriApps LIVE!講習会」](https://www.dropbox.com/s/v58rd4a3o7gx8z1/tutorial.pdf?dl=0) tutorial.pdf
+  * MateriApps LIVE!の概要・インストール
     * 資料1: [「MateriApps LIVE!の設定」](https://github.com/todo-group/malive-tutorial/blob/master/setup/setup.pdf)
-  * 基本的な使い方2
     * 資料2: [「MateriApps LIVE! / はじめの一歩」](https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted)
   * ALPS、HΦ、mVMCの概要
     * 資料3: [「ALPSチュートリアル」](https://www.slideshare.net/cms_initiative/alps-111845967)
@@ -27,6 +24,36 @@
     * 資料10: [「高性能汎用格子模型ソルバーHΦ 利用の手引き」](https://github.com/issp-center-dev/HPhi/releases/tag/v3.3.0) [userguide_jp.pdf](https://github.com/issp-center-dev/HPhi/releases/download/v3.3.0/userguide_HPhi_ja.pdf) 3章「チュートリアル」
   * mVMC実習
     * 資料11: [「mVMCの演習問題」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [mVMC_problem.pdf](https://github.com/issp-center-dev/mVMC-tutorial/blob/master/HandsOn/2017_0830/Refs/jp/mVMC_problem.pdf)
+  * MateriApps LIVE! レビュー記事 @ MateriApps
+    * 第一原理計算
+      * Quantum ESPRESSO - Open-source program for first-principles calculation based on pseudo-potential and plane-wave basis
+        * [Quantum ESPRESSOを用いてGaAsのバンド図を書いてみよう](https://ma.issp.u-tokyo.ac.jp/app-post/1755?appid=720)
+        * [Quantum EspressoでSiのフォノンバンド図を作成する](https://ma.issp.u-tokyo.ac.jp/app-post/1192?appid=720)
+        * [Quantum ESPRESSO の MateriApps LIVE! での examples の実行例（2018.6.17）](https://ma.issp.u-tokyo.ac.jp/app-post/1195?appid=720)
+      * OpenMX - First-principles software based on the pseudo-atomic localized basis functions
+        * Electric structure of methane CH4
+      * xTAPP - First-principles plane-wave pseudo-potential code
+        * Silicon band diagram
+    * Molecular dynamics
+      * LAMMPS - General-purpose open-source application for classical molecular dynamics simulation
+        * Melting of Lennard-Jones solid
+    * Lattice models
+      * ALPS - Numerical simulation library for strongly correlated systems
+        * [ALPSを使ったDMRGの計算例](https://ma.issp.u-tokyo.ac.jp/app-post/1496?appid=213)
+        * [ALPSを使ったQMC計算例](https://ma.issp.u-tokyo.ac.jp/app-post/1498?appid=213)
+      * DSQSS - 格子上で定義された量子多体系の計算プログラム
+        * [DSQSSで一次元ハイゼンベルク模型の帯磁率・動的感受率を計算してみる](https://ma.issp.u-tokyo.ac.jp/app-post/1923?appid=171)
+      * HΦ - 並列計算機に対応した数値厳密対角化法による有効模型ソルバーパッケージ
+        * [HPhiを使った有限温度計算](https://ma.issp.u-tokyo.ac.jp/app-post/2182?appid=339)
+        * [HΦによる励起スペクトル計算](https://ma.issp.u-tokyo.ac.jp/app-post/1605?appid=339)
+        * [HPhiのMateriApps LIVE!での使用例](https://ma.issp.u-tokyo.ac.jp/app-post/1374?appid=339)
+      * Kwant - 量子伝導特性の計算を行うオープンソースのPythonパッケージ
+        * [https://ma.issp.u-tokyo.ac.jp/app-post/1185?appid=589](https://ma.issp.u-tokyo.ac.jp/app-post/1185?appid=589)
+    * Data science and machine learning
+      * scikit-learn - Open-source library for data mining and data analysis
+        * [MateriApps LIVE!とscikit-learnによるマテリアルズインフォマティクスチュートリアル](https://ma.issp.u-tokyo.ac.jp/app-post/1720?appid=1580)
+      * COMBO - Open source python library for machine learning techniques
+        * [MateriApps LIVE! と COMBO によるベイズ最適化](https://ma.issp.u-tokyo.ac.jp/app-post/1684?appid=1432)
 
 ## イントロダクション/準備
 
