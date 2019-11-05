@@ -26,19 +26,19 @@
     * 資料11: [「mVMCの演習問題」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [mVMC_problem.pdf](https://github.com/issp-center-dev/mVMC-tutorial/blob/master/HandsOn/2017_0830/Refs/jp/mVMC_problem.pdf)
   * MateriApps LIVE! レビュー記事 @ MateriApps
     * 第一原理計算
-      * Quantum ESPRESSO - Open-source program for first-principles calculation based on pseudo-potential and plane-wave basis
+      * Quantum ESPRESSO - 擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ
         * [Quantum ESPRESSOを用いてGaAsのバンド図を書いてみよう](https://ma.issp.u-tokyo.ac.jp/app-post/1755?appid=720)
         * [Quantum EspressoでSiのフォノンバンド図を作成する](https://ma.issp.u-tokyo.ac.jp/app-post/1192?appid=720)
-        * [Quantum ESPRESSO の MateriApps LIVE! での examples の実行例（2018.6.17）](https://ma.issp.u-tokyo.ac.jp/app-post/1195?appid=720)
-      * OpenMX - First-principles software based on the pseudo-atomic localized basis functions
-        * Electric structure of methane CH4
-      * xTAPP - First-principles plane-wave pseudo-potential code
-        * Silicon band diagram
-    * Molecular dynamics
-      * LAMMPS - General-purpose open-source application for classical molecular dynamics simulation
-        * Melting of Lennard-Jones solid
-    * Lattice models
-      * ALPS - Numerical simulation library for strongly correlated systems
+        * [Quantum ESPRESSO の MateriApps LIVE! での examples の実行例](https://ma.issp.u-tokyo.ac.jp/app-post/1195?appid=720)
+      * OpenMX - 原子局在基底と擬ポテンシャルを用いた第一原理計算プログラム
+        * [OpenMX の MateriApps LIVE! での体験記](https://ma.issp.u-tokyo.ac.jp/app-post/1155?appid=594)
+      * xTAPP - 擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ
+        * [xTAPP の MateriApps LIVE! での体験記](https://ma.issp.u-tokyo.ac.jp/app-post/1171?appid=738)
+    * 分子動力学計算
+      * LAMMPS - オープンソースの汎用古典分子動力学アプリケーション
+        * [LAMMPS の MateriApps LIVE! での体験記](https://ma.issp.u-tokyo.ac.jp/app-post/1162?appid=596)
+    * 格子模型
+      * ALPS - 磁性体や相互作用電子系などの強相関格子模型を取り扱う数値計算ライブラリ
         * [ALPSを使ったDMRGの計算例](https://ma.issp.u-tokyo.ac.jp/app-post/1496?appid=213)
         * [ALPSを使ったQMC計算例](https://ma.issp.u-tokyo.ac.jp/app-post/1498?appid=213)
       * DSQSS - 格子上で定義された量子多体系の計算プログラム
@@ -49,11 +49,14 @@
         * [HPhiのMateriApps LIVE!での使用例](https://ma.issp.u-tokyo.ac.jp/app-post/1374?appid=339)
       * Kwant - 量子伝導特性の計算を行うオープンソースのPythonパッケージ
         * [https://ma.issp.u-tokyo.ac.jp/app-post/1185?appid=589](https://ma.issp.u-tokyo.ac.jp/app-post/1185?appid=589)
-    * Data science and machine learning
-      * scikit-learn - Open-source library for data mining and data analysis
+    * データ科学・機械学習
+      * scikit-learn - データマイニング・データ解析のためのオープンソース計算ライブラリ
         * [MateriApps LIVE!とscikit-learnによるマテリアルズインフォマティクスチュートリアル](https://ma.issp.u-tokyo.ac.jp/app-post/1720?appid=1580)
-      * COMBO - Open source python library for machine learning techniques
+      * COMBO - 機械学習で使われるベイズ最適化のPythonライブラリ
         * [MateriApps LIVE! と COMBO によるベイズ最適化](https://ma.issp.u-tokyo.ac.jp/app-post/1684?appid=1432)
+    * 可視化
+      * VESTA - Windows, Linux, Mac OS Xで動作する結晶構造ならびにグリッドデータの可視化ソフト
+        * [VESTAの利用例](https://ma.issp.u-tokyo.ac.jp/app-post/1176?appid=701)
 
 ## イントロダクション/準備
 
