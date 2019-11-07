@@ -9,7 +9,7 @@
   * 講習会について
     * 資料0: [「MateriApps LIVE!講習会」](https://www.dropbox.com/s/v58rd4a3o7gx8z1/tutorial.pdf?dl=0) tutorial.pdf
   * MateriApps LIVE!の概要・インストール
-    * 資料1: [「MateriApps LIVE!の設定」](https://github.com/todo-group/malive-tutorial/blob/master/setup/setup.pdf)
+    * 資料1: [「MateriApps LIVE!の設定」](https://www.slideshare.net/cms_initiative/materiapps-live-154816291)
     * 資料2: [「MateriApps LIVE! / はじめの一歩」](https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted)
   * ALPS、HΦ、mVMCの概要
     * 資料3: [「ALPSチュートリアル 03 - アプリケーション実習(1)」](https://github.com/cmsi/alps-tutorial/releases/tag/20190716-ja) [03_tutorial1.pdf](https://github.com/cmsi/alps-tutorial/releases/download/20190716-ja/03_tutorial1.pdf)
