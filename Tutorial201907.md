@@ -23,7 +23,7 @@ Since MateriApps LIVE! image file is rather big (c.a. 2.4GB), we strongly recomm
 ## Agenda
 
 * First day (July 16)
-   * MateriApps & MateriApps LIVE! (PDF: https://github.com/todo-group/malive-tutorial/blob/master/setup/setup-en.pdf)
+   * MateriApps & MateriApps LIVE! (PDF: https://www.slideshare.net/cms_initiative/how-to-setup-materiapps-live-154816374)
    * First simulation using MateriApps LIVE! (PDF: https://github.com/cmsi/alps-tutorial/releases/download/20190716/03_tutorial1.pdf)
 * Second day (July 17)
    * ALPS Tutorial and Hands-on
