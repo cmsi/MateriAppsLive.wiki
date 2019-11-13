@@ -90,7 +90,7 @@
    ```sh
    cd $HOME/vagrant
    for j in debian8-amd64.json debian8-i386.json debian9-amd64.json debian9-i386.json debian10-amd64.json debian10-i386.json; do
-     wget https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
+     wget -O $j https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
    done
    ```
