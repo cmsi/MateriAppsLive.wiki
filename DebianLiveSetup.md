@@ -2,9 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 5.2.32 (32bit版サポートのため、しばらくはversion 6ではなく5を使う)
-- Vagrant 2.2.5
-- Packer 1.4.2
+- VirtualBox 5.2.34 (32bit版サポートのため、しばらくはversion 6ではなく5を使う)
+- Vagrant 2.2.6
+- Packer 1.4.5
 - バージョン確認
   ```sh
   VBoxManage -v
@@ -25,13 +25,13 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Download_Old_Builds_5_2
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.5
+   VERSION=2.2.6
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.4.2
+   VERSION=1.4.5
    wget -O $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
@@ -55,13 +55,13 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.5
+   VERSION=2.2.6
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
 1. Packer のインストール
    ```sh
-   VERSION=1.4.2
+   VERSION=1.4.5
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
