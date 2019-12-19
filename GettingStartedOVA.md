@@ -6,9 +6,9 @@
 
 ## USBメモリに含まれるファイル
 
-* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for macOS
-* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for Windows
-* [MateriAppsLive-\*-i386.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ(32bit版)
+* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for macOS (バージョン5)
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for Windows (バージョン5)
+* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ(64bit版)
 * [README.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README.html) : MateriApps LIVE! VirtualBox版について
 * [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 
@@ -19,7 +19,7 @@
    すべてのファイルをPC(デスクトップ等)にコピーしてください
 
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-\*-i386.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+2. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 3. VirutalBoxの不要なポップアップメッセージを非表示にする
    * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
    * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
