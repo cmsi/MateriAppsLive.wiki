@@ -6,9 +6,9 @@ In the followings, we explain the way to start MateriApps LIVE! VirtualBox Editi
 
 ## Contents of USB stick memory
 
-* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) : VirtualBox Installer for Mac OS X
-* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) : VirtualBox Installer for Windows
-* [MateriAppsLive-\*-i386.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image (32bit version)
+* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Mac OS X (version 5)
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Windows (version 5)
+* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image (64bit version)
 * [README-en.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README-en.html) : About MateriApps LIVE! VirtualBox Edition
 * [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox.
 
@@ -20,7 +20,7 @@ In the followings, we explain the way to start MateriApps LIVE! VirtualBox Editi
    Copy all the files to your PC (e.g., Desktop).
 
 2. Starts VirtualBox Installer and install VirtualBox software.
-3. Starts VirtualBox by double clicking MateriAppsLive-\*-i386.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
+3. Starts VirtualBox by double clicking MateriAppsLive-\*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
 4. Disable noisy popup menus in VirtualBox
    * Windows: double click vbconfig.bat
    * maxOS: double click vbconfig.command or execute the following in the Terminal.
