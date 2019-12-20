@@ -18,7 +18,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -66,6 +66,22 @@ For more detailed information, please look at "[ALPS Information](https://github
         $ new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 For more detailed information, please look at [BSA Official Page](http://kenjiharada.github.io/BSA/index_cc2.html).
+
+### <a name="dcore"></a>DCore
+
+1. Tutorials: Sample files are available in /usr/share/doc/dcore/doc/tutorial
+2. Example
+
+        $ cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+        $ cd square
+        $ dcore_pre dmft_square.ini
+        $ dcore dmft_square.ini --np 1
+        $ dcore_check dmft_square.ini
+        $ dcore_post dmft_square.ini --np 1
+        $ cd post
+        $ gnuplot -persistent square_akw.gp 
+
+For more detailed information, please look at [MateriApps DCore Page](https://ma.issp.u-tokyo.ac.jp/app/1004).
 
 ### <a name="ddmrg"></a>DDMRG (Dynamical DMRG) 
 
