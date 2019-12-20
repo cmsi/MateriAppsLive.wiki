@@ -18,7 +18,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -78,6 +78,22 @@
         $ DDMRG
 
 より詳しい情報は、[DDMRG公式ページ](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG.html)をご覧ください.
+
+### <a name="dcore"></a>DCore
+
+1. チュートリアル: /usr/share/doc/dcore/doc/tutorial にサンプルファイルが格納されています.
+2. サンプルの実行
+
+        $ cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+        $ cd square
+        $ dcore_pre dmft_square.ini
+        $ dcore dmft_square.ini --np 1
+        $ dcore_check dmft_square.ini
+        $ dcore_post dmft_square.ini --np 1
+        $ cd post
+        $ gnuplot -persistent square_akw.gp 
+
+より詳しい情報は、[MateriApps DCoreページ](https://ma.issp.u-tokyo.ac.jp/app/1003)をご覧ください.
 
 ### <a name="dsqss"></a>DSQSS
 
