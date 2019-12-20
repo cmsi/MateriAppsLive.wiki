@@ -81,7 +81,7 @@ For more detailed information, please look at [BSA Official Page](http://kenjiha
         $ cd post
         $ gnuplot -persistent square_akw.gp 
 
-For more detailed information, please look at [MateriApps DCore Page](https://ma.issp.u-tokyo.ac.jp/app/1004).
+For more detailed information, please look at [MateriApps DCore Page](https://ma.issp.u-tokyo.ac.jp/en/app/1004).
 
 ### <a name="ddmrg"></a>DDMRG (Dynamical DMRG) 
 
