@@ -68,17 +68,6 @@
 
 より詳しい情報は、[BSA公式ページ](http://kenjiharada.github.io/BSA/index_cc2.html)をご覧ください.
 
-### <a name="ddmrg"></a>DDMRG (Dynamical DMRG)
-
-1. チュートリアル: /usr/share/ddmrg/example にサンプルファイルが格納されています.
-2. サンプルの実行
-
-        $ cp -rp /usr/share/ddmrg/example .
-        $ cd example
-        $ DDMRG
-
-より詳しい情報は、[DDMRG公式ページ](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG.html)をご覧ください.
-
 ### <a name="dcore"></a>DCore
 
 1. チュートリアル: /usr/share/doc/dcore/doc/tutorial にサンプルファイルが格納されています.
@@ -94,6 +83,17 @@
         $ gnuplot -persistent square_akw.gp 
 
 より詳しい情報は、[MateriApps DCoreページ](https://ma.issp.u-tokyo.ac.jp/app/1003)をご覧ください.
+
+### <a name="ddmrg"></a>DDMRG (Dynamical DMRG)
+
+1. チュートリアル: /usr/share/ddmrg/example にサンプルファイルが格納されています.
+2. サンプルの実行
+
+        $ cp -rp /usr/share/ddmrg/example .
+        $ cd example
+        $ DDMRG
+
+より詳しい情報は、[DDMRG公式ページ](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG.html)をご覧ください.
 
 ### <a name="dsqss"></a>DSQSS
 
