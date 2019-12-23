@@ -130,6 +130,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   An open-source visualization tool... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/application-list/opendx)]
 
+* OVITO
+
+  An open-source application for visualization of atoms and molecules developed for molecular dynamics... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/1055)]
+
 * ParaView
 
   An open-source application for analysis and visualization of two- and three-dimensional data... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/495)]
