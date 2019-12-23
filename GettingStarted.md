@@ -124,7 +124,7 @@
         * 平均値と統計誤差（エラーバー）の組が得られる
         * 出力されるエネルギーがサイトあたりのものであることに注意
     
-               grep ene sample.log.000
+                grep ene sample.log.000
 
 より詳しい情報は MateriApp LIVE! wiki の「[DSQSSの情報](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)」をご覧ください.
 
