@@ -62,8 +62,8 @@ For more detailed information, please look at "[ALPS Information](https://github
 1. Tutorials: Sample files are available in /usr/share/bsa/Sample
 2. Example
 
-        $ new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
-        $ new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
+        new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
+        new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 For more detailed information, please look at [BSA Official Page](http://kenjiharada.github.io/BSA/index_cc2.html).
 
@@ -72,14 +72,14 @@ For more detailed information, please look at [BSA Official Page](http://kenjiha
 1. Tutorials: Sample files are available in /usr/share/doc/dcore/doc/tutorial
 2. Example
 
-        $ cp -rp /usr/share/doc/dcore/doc/tutorial/square .
-        $ cd square
-        $ dcore_pre dmft_square.ini
-        $ dcore dmft_square.ini --np 1
-        $ dcore_check dmft_square.ini
-        $ dcore_post dmft_square.ini --np 1
-        $ cd post
-        $ gnuplot -persistent square_akw.gp 
+        cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+        cd square
+        dcore_pre dmft_square.ini
+        dcore dmft_square.ini --np 1
+        dcore_check dmft_square.ini
+        dcore_post dmft_square.ini --np 1
+        cd post
+        gnuplot -persistent square_akw.gp 
 
 For more detailed information, please look at [MateriApps DCore Page](https://ma.issp.u-tokyo.ac.jp/en/app/1004).
 
@@ -88,9 +88,9 @@ For more detailed information, please look at [MateriApps DCore Page](https://ma
 1. Tutorials: Sample files are available in /usr/share/ddmrg/example
 2. Example
 
-        $ cp -rp /usr/share/ddmrg/example .
-        $ cd example
-        $ DDMRG
+        cp -rp /usr/share/ddmrg/example .
+        cd example
+        DDMRG
 
 For more detailed information, please look at [DDMRG Official Page](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG_en.html).
 
@@ -103,26 +103,26 @@ For more detailed information, please look at [DDMRG Official Page](http://www.r
         * S=1/2, J=-0.5 (antiferro), H=0 (zero field)
         * Due to the periodic boundary condition, let the interaction J be -0.5 instead of -1.0.
 
-                $ hamgen_H 1 -0.5 0.0
-                $ dla_alg
+                hamgen_H 1 -0.5 0.0
+                dla_alg
     
     2. Set up lattice (including inverse temperature)
         * D=1, L=2, beta=10.0
 
-                $ lattgene 1 2 10.0
+                lattgene 1 2 10.0
     
     3. Copy an input file from `/usr/share/dsqss/samples/manual_run/qmc.inp.org`
 
-                $ cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
+                cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
     
     4. Perfome simulation
 
-            $ dla qmc.inp
+            dla qmc.inp
     
     5. Check calculated energy per site
         * Expectation value and statistical error will be obtained
     
-                $ grep ene sample.log.000
+                grep ene sample.log.000
 
 For more detailed information, please look at "[DSQSS Information](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)" in MateriApp LIVE! wiki.
 
@@ -145,9 +145,9 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
 1. Tutorials: Sample files are available in /usr/share/hphi/samples
 2. Example: Solve 4x4-square lattice S=1/2 antiferromagnetic Heisenberg model by the LOBCG method
 
-        $ cp -rp /usr/share/hphi/samples/CG/Heisenberg .
-        $ cd Heisenberg
-        $ HPhi -s stan.in
+        cp -rp /usr/share/hphi/samples/CG/Heisenberg .
+        cd Heisenberg
+        HPhi -s stan.in
 
 For more detailed information, please look at [MateriApps HPhi Page](https://ma.issp.u-tokyo.ac.jp/app/339).
 
@@ -156,9 +156,10 @@ For more detailed information, please look at [MateriApps HPhi Page](https://ma.
 1. Tutorials: Sample files are available in /usr/share/lammps/examples
 2. Example: NaCl using the EIM potential
 
-        $ cp -rp /usr/share/lammps/examples/eim .
-        $ cd eim
-        $ lammps -in in.eim
+        mkdir eim
+        cp /usr/share/lammps/examples/eim/* eim
+        cd eim
+        lammps -in in.eim
 
 For more detailed information, please look at [MateriApps LAMMPS Page](https://ma.issp.u-tokyo.ac.jp/en/app/613).
 
@@ -167,9 +168,9 @@ For more detailed information, please look at [MateriApps LAMMPS Page](https://m
 1. Tutorials: Sample files are available in /usr/share/mvmc/sample
 2. Example: Antiferromagnetic S=1/2 Heisenberg chain
 
-        $ cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
-        $ cd HeisenbergChain
-        $ vmc -s StdFace.def
+        cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
+        cd HeisenbergChain
+        vmc -s StdFace.def
 
 For more detailed information, please look at [MateriApps mVMC Page](https://ma.issp.u-tokyo.ac.jp/app/81).
 
@@ -197,9 +198,9 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
 1. Tutorial: Sample files are available in /usr/share/espresso/examples
 2. Example
 
-        $ cp -rp /usr/share/espresso/examples .
-        $ cd examples/PW/examples/example01
-        $ ./run_example
+        cp -rp /usr/share/espresso/examples .
+        cd examples/PW/examples/example01
+        ./run_example
 
 For more detailed information, please look at [MateriApps Quantum ESPRESSO Page](https://ma.issp.u-tokyo.ac.jp/en/app/740).
 
@@ -208,9 +209,9 @@ For more detailed information, please look at [MateriApps Quantum ESPRESSO Page]
 1. Tutorial: Sample files are available in /usr/share/respack/sample.
 2. Example
 
-        $ cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
-        $ cd Al.fcc.6x6x6
-        $ sh Al.sh
+        cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
+        cd Al.fcc.6x6x6
+        sh Al.sh
 
 For more detailed information, please look at [MateriApps RESPACK Page](https://ma.issp.u-tokyo.ac.jp/en/app/772).
 
@@ -219,9 +220,9 @@ For more detailed information, please look at [MateriApps RESPACK Page](https://
 1. Tutorial: Sample files are available in /usr/share/salmon/examples.
 2. Example
 
-        $ cp -rp /usr/share/salmon/examples .
-        $ cd examples/C2H2
-        $ salmon.cpu < C2H2_gs.inp
+        cp -rp /usr/share/salmon/examples .
+        cd examples/exercise_01_C2H2_gs
+        salmon.cpu < C2H2_gs.inp
 
 For more detailed information, please look at [MateriApps SALMON Page](https://ma.issp.u-tokyo.ac.jp/en/app/326).
 
