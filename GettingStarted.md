@@ -73,7 +73,7 @@
 1. チュートリアル: /usr/share/doc/dcore/doc/tutorial にサンプルファイルが格納されています.
 2. サンプルの実行
 
-       cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+       cp -rp /usr/share/dcore/tutorial/square .
        cd square
        dcore_pre dmft_square.ini
        dcore dmft_square.ini --np 1
