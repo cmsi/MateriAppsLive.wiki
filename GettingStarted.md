@@ -184,12 +184,12 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
    1. 実行用ディレクトリの作成とインプットのコピー
    
-           mkdir openmx
-           cp /usr/share/openmx/work/Methane.dat openmx
-           cd openmx
+            mkdir openmx
+            cp /usr/share/openmx/work/Methane.dat openmx
+            cd openmx
    2. OpenMX の実行
    
-           openmx Methane.dat
+            openmx Methane.dat
    3. 結果の確認
 
       http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
@@ -236,19 +236,19 @@ http://loto.sourceforge.net/feram/ がホームページです．
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
-           mkdir smash
-           cd smash
-           cp /usr/share/smash/example/anthracene.inp .
+            mkdir smash
+            cd smash
+            cp /usr/share/smash/example/anthracene.inp .
    2. SMASHの実行
    
-           smash < anthracene.inp > anthracene.out
+            smash < anthracene.inp > anthracene.out
           
       アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成されます. 計算結果は, アウトプットはテキストファイルで開く事で確認できます. 内容は, 計算条件, 原子座標, 基底関数, SCF 繰り返し計算過程, 軌道エネルギー, 軌道係数です.
       
    3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LUMO.vtk)を作成
    
-           smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
-           smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
+            smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
+            smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
    4. 左下のメニュー > Education > ParaView Client を起動
    5. File メニューから Load State を選択し, /usr/share/smash/visual/mo-view.pvsm を開く.
    6. 新たに現れたウィンドウで anthracene-HOMO.vtk を開くと, HOMO が表示されます.
