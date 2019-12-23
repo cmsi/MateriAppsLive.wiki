@@ -25,13 +25,13 @@
 1. 実行例(Coの例)
     1. /usr/share/akaikkr/in をコピー
 
-            cp -rp /usr/share/akaikkr/in .
+           cp -rp /usr/share/akaikkr/in .
     2. out ディレクトリと data ディレクトリを作成
 
-            mkdir out data
+           mkdir out data
     3. AkaiKKRを実行
 
-            specx < in/co
+           specx < in/co
 
 より詳しい情報は MateriApp LIVE! wiki の「[AkaiKKRの情報](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)」をご覧ください.
 
@@ -42,15 +42,15 @@
 
     1. チュートリアルをコピー
     
-            cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities .
-            cd mc-02-susceptibilities
+           cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities .
+           cd mc-02-susceptibilities
     2. Pythonスクリプトを順番に実行
 
-            python tutorial2a.py
-            python tutorial2b.py
-            python tutorial2c.py
-            python tutorial2d.py
-            python tutorial2full.py
+           python tutorial2a.py
+           python tutorial2b.py
+           python tutorial2c.py
+           python tutorial2d.py
+           python tutorial2full.py
 
        Pythonスクリプトを実行する毎に結果がプロットされます. プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると, Pythonスクリプトが終了します. 最後のスクリプトを実行すると, それまでの計算結果がまとめてプロットされます.
 
@@ -63,8 +63,8 @@
 1. チュートリアル: /usr/share/bsa/Sample にサンプルファイルが格納されています.
 2. サンプルの実行
 
-        new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
-        new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
+       new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
+       new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 より詳しい情報は、[BSA公式ページ](http://kenjiharada.github.io/BSA/index_cc2.html)をご覧ください.
 
@@ -73,14 +73,14 @@
 1. チュートリアル: /usr/share/doc/dcore/doc/tutorial にサンプルファイルが格納されています.
 2. サンプルの実行
 
-        cp -rp /usr/share/doc/dcore/doc/tutorial/square .
-        cd square
-        dcore_pre dmft_square.ini
-        dcore dmft_square.ini --np 1
-        dcore_check dmft_square.ini
-        dcore_post dmft_square.ini --np 1
-        cd post
-        gnuplot -persistent square_akw.gp 
+       cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+       cd square
+       dcore_pre dmft_square.ini
+       dcore dmft_square.ini --np 1
+       dcore_check dmft_square.ini
+       dcore_post dmft_square.ini --np 1
+       cd post
+       gnuplot -persistent square_akw.gp 
 
 より詳しい情報は、[MateriApps DCoreページ](https://ma.issp.u-tokyo.ac.jp/app/1003)をご覧ください.
 
@@ -89,9 +89,9 @@
 1. チュートリアル: /usr/share/ddmrg/example にサンプルファイルが格納されています.
 2. サンプルの実行
 
-        cp -rp /usr/share/ddmrg/example .
-        cd example
-        DDMRG
+       cp -rp /usr/share/ddmrg/example .
+       cd example
+       DDMRG
 
 より詳しい情報は、[DDMRG公式ページ](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG.html)をご覧ください.
 
@@ -104,27 +104,27 @@
         * S=1/2, J=-0.5 (反強磁性), H=0 （ゼロ磁場）
         * 格子が周期境界条件になり、ダイマーだとボンドが2本になるので、Jを半分にしていることに注意
 
-                hamgen_H 1 -0.5 0.0
-                dla_alg
+              hamgen_H 1 -0.5 0.0
+              dla_alg
     
     2. 格子+逆温度を設定
         * D=1次元, L=2, 逆温度beta=10.0
 
-                lattgene 1 2 10.0
+              lattgene 1 2 10.0
     
     3. モンテカルロサンプル数などが書かれた入力ファイルの雛形をコピーしてくる
 
-            cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
+           cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
     
     4. 計算を実行
 
-            dla qmc.inp
+           dla qmc.inp
     
     5. 計算結果（エネルギー）を出力
         * 平均値と統計誤差（エラーバー）の組が得られる
         * 出力されるエネルギーがサイトあたりのものであることに注意
     
-                grep ene sample.log.000
+              grep ene sample.log.000
 
 より詳しい情報は MateriApp LIVE! wiki の「[DSQSSの情報](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)」をご覧ください.
 
@@ -137,20 +137,20 @@ http://loto.sourceforge.net/feram/ がホームページです．
 2. `feram`コマンドにはパスが通っています．LXTerminalから`feram foo123.feram`と実行できます．
 3. 実行例（数十分のシミュレーションの後，ヒステリシスループを描きます．）
 
-        cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
-        cd 27example-BaTiO3-new-param-E_wave
-        feram 360cos.feram 360sin.feram
-        ./hysteresis.gp
-        evince hysteresis.eps
+       cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
+       cd 27example-BaTiO3-new-param-E_wave
+       feram 360cos.feram 360sin.feram
+       ./hysteresis.gp
+       evince hysteresis.eps
 
 ### <a name="hphi"></a>HPhi
 
 1. チュートリアル: /usr/share/hphi/samples にサンプルファイルが格納されています.
 2. サンプルの実行: 4x4正方格子S=1/2反強磁性Heisenberg模型をLOBCG法で解く
 
-        cp -rp /usr/share/hphi/samples/CG/Heisenberg .
-        cd Heisenberg
-        HPhi -s stan.in
+       cp -rp /usr/share/hphi/samples/CG/Heisenberg .
+       cd Heisenberg
+       HPhi -s stan.in
 
 より詳しい情報は、[MateriApps HPhiページ](https://ma.issp.u-tokyo.ac.jp/app/339)をご覧ください.
 
@@ -159,9 +159,9 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/lammps/examples にサンプルファイルが格納されています.
 2. サンプルの実行: NaCl using the EIM potential
 
-        cp -rp /usr/share/lammps/examples/eim .
-        cd eim
-        lammps -in in.eim
+       cp -rp /usr/share/lammps/examples/eim .
+       cd eim
+       lammps -in in.eim
 
 より詳しい情報は、[MateriApps LAMMPSページ](https://ma.issp.u-tokyo.ac.jp/app/596)をご覧ください.
 
@@ -170,9 +170,9 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/mvmc/sample にサンプルファイルが格納されています.
 2. サンプルの実行: 反強磁性 S=1/2 Heisenberg chain
 
-        cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
-        cd HeisenbergChain
-        vmc -s StdFace.def
+       cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
+       cd HeisenbergChain
+       vmc -s StdFace.def
 
 より詳しい情報は、[MateriApps mVMCページ](https://ma.issp.u-tokyo.ac.jp/app/81)をご覧ください.
 
@@ -183,13 +183,12 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
    1. 実行用ディレクトリの作成とインプットのコピー
    
-            mkdir openmx
-            cp /usr/share/openmx/work/Methane.dat openmx
-            cd openmx
+          mkdir openmx
+          cp /usr/share/openmx/work/Methane.dat openmx
+          cd openmx
    2. OpenMX の実行
    
-            openmx Methane.dat
-          
+          openmx Methane.dat
    3. 結果の確認
 
       http://www.openmx-square.org/openmx_man3.7/node16.html に掲載されている結果と比較
@@ -199,9 +198,9 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/espresso/examples にサンプルファイルが格納されています.
 2. サンプルの実行:
 
-        cp -rp /usr/share/espresso/examples .
-        cd examples/PW/examples/example01
-        ./run_example
+       cp -rp /usr/share/espresso/examples .
+       cd examples/PW/examples/example01
+       ./run_example
 
 より詳しい情報は、[MateriApps Quantum ESPRESSOページ](https://ma.issp.u-tokyo.ac.jp/app/720)をご覧ください.
 
@@ -210,9 +209,9 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/respack/sample にサンプルファイルが格納されています.
 2. サンプルの実行:
 
-        cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
-        cd Al.fcc.6x6x6
-        sh Al.sh
+       cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
+       cd Al.fcc.6x6x6
+       sh Al.sh
 
 より詳しい情報は、[MateriApps RESPACKページ](https://ma.issp.u-tokyo.ac.jp/app/767)をご覧ください.
 
@@ -221,9 +220,9 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/salmon/examples にサンプルファイルが格納されています.
 2. サンプルの実行:
 
-        cp -rp /usr/share/salmon/examples .
-        cd examples/C2H2
-        salmon.cpu < C2H2_gs.inp
+      cp -rp /usr/share/salmon/examples .
+      cd examples/C2H2
+      salmon.cpu < C2H2_gs.inp
 
 より詳しい情報は、[MateriApps SALMONページ](https://ma.issp.u-tokyo.ac.jp/app/321)をご覧ください.
 
@@ -236,20 +235,20 @@ http://loto.sourceforge.net/feram/ がホームページです．
    
    1. 実行用ディレクトリの作成とインプットのコピー
    
-            mkdir smash
-            cd smash
-            cp /usr/share/smash/example/anthracene.inp .
+          mkdir smash
+          cd smash
+          cp /usr/share/smash/example/anthracene.inp .
 
    2. SMASHの実行
    
-            smash < anthracene.inp > anthracene.out
+          smash < anthracene.inp > anthracene.out
           
       アウトプットファイル anthracene.out とチェックポイントファイル anthracene.chk が生成されます. 計算結果は, アウトプットはテキストファイルで開く事で確認できます. 内容は, 計算条件, 原子座標, 基底関数, SCF 繰り返し計算過程, 軌道エネルギー, 軌道係数です.
       
    3. 表示したい軌道の vtk ファイル(anthracene-HOMO.vtk と anthracene-LUMO.vtk)を作成
    
-            smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
-            smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
+          smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
+          smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
 
    4. 左下のメニュー > Education > ParaView Client を起動
    5. File メニューから Load State を選択し, /usr/share/smash/visual/mo-view.pvsm を開く.
@@ -266,21 +265,21 @@ http://loto.sourceforge.net/feram/ がホームページです．
 2. 実行例
     1. サンプル実行用のディレクトリを作成
     
-            mkdirxtapp
+           mkdir xtapp
 
     2. サンプル用のシェルスクリプトをコピー
 
-            cp /usr/share/xtapp/check/* xtapp
-            cd xtapp
+           cp /usr/share/xtapp/check/* xtapp
+           cd xtapp
 
     3. 実行例1: シリコンの計算  
         si.shを実行し, シリコンの計算を行います.
 
-            sh si.sh
+           sh si.sh
     5. 実行例2: αクオーツの計算  
         quartz.shを実行し, αクオーツの計算を行います.
 
-            sh quartz.sh
+           sh quartz.sh
     6. TAPIOCAの起動
          TAPIOCAは, コマンドラインからtapiocaと入力するか, 左下のメニューから起動(MateriApps > Tapioca)します.
 
