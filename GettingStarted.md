@@ -159,7 +159,8 @@ http://loto.sourceforge.net/feram/ がホームページです．
 1. チュートリアル: /usr/share/lammps/examples にサンプルファイルが格納されています.
 2. サンプルの実行: NaCl using the EIM potential
 
-       cp -rp /usr/share/lammps/examples/eim .
+       mkdir eim
+       cp /usr/share/lammps/examples/eim/* eim
        cd eim
        lammps -in in.eim
 
