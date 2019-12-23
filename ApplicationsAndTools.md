@@ -129,6 +129,10 @@
 
   オープンソースの可視化ツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/ja/index/listapps/opendx)]
 
+* OVITO
+
+  分子動力学用に開発された原子・分子の可視化のためのオープンソースアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/1054)]
+
 * ParaView
 
   2次元・3次元データの解析・可視化を行うオープンソースアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/493)]
