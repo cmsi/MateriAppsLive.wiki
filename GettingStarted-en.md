@@ -244,14 +244,14 @@ For more detailed information, please look at [MateriApps SALMON Page](https://m
           smash < anthracene.inp > anthracene.out
       After the execution, two files are generated, the output file "anthracene.out" and the checkpoint file "anthracene.chk". The output file can be seen as a text file, which shows the computational conditions, atomic coordinates, basis functions, SCF processes, MO energies, and MO coefficients.
 
-  3. Generate vtk files for HOMO and LUMO (anthracene-HOMO.vtk and anthracene-LUMO.vtk).
+   3. Generate vtk files for HOMO and LUMO (anthracene-HOMO.vtk and anthracene-LUMO.vtk).
 
           smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
           smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
-  4. Bottom right menu > Education > ParView Client
-  5. Select Load State from File menu and open the /usr/share/smash/visual/mo-view.pvsm file.
-  6. Open the anthracene-HOMO.vtk file, and you can see the contour map of HOMO.
-  7. To display LUMO, open the anthracene-LUMO.vtk file after opening the /usr/share/smash/visual/mo-view.pvsm file.
+   4. Bottom right menu > Education > ParView Client
+   5. Select Load State from File menu and open the /usr/share/smash/visual/mo-view.pvsm file.
+   6. Open the anthracene-HOMO.vtk file, and you can see the contour map of HOMO.
+   7. To display LUMO, open the anthracene-LUMO.vtk file after opening the /usr/share/smash/visual/mo-view.pvsm file.
 
 For more detailed information, please look at "[SMASH Information](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)" in MateriApps LIVE! Wiki.
 
