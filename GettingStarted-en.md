@@ -25,13 +25,13 @@ In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA
 1. Example (Co)
     1. Copy /usr/share/akaikkr/in.
 
-            cp -rp /usr/share/akaikkr/in .
+           cp -rp /usr/share/akaikkr/in .
     2. Make out and data directories
 
-            mkdir out data
+           mkdir out data
     3. Run AkaiKKR
 
-            specx < in/co
+           specx < in/co
 
 For more detailed information, please look at "[AkaiKKR Information](https://github.com/cmsi/MateriAppsLive/wiki/AkaiKKR)" in MateriApp LIVE! wiki.
 
@@ -41,15 +41,15 @@ For more detailed information, please look at "[AkaiKKR Information](https://git
 2. Example ([Tutorial MC-02 Calculating magnetic susceptibilities by the classical MC and looper QMC codes](http://alps.comp-phys.org/mediawiki/index.php/ALPS_2_Tutorials:Overview))
     1. Copy tutorial files
     
-            cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities .
-            cd mc-02-susceptibilities
+           cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities .
+           cd mc-02-susceptibilities
     2. Execute Python scripts
 
-            python tutorial2a.py
-            python tutorial2b.py
-            python tutorial2c.py
-            python tutorial2d.py
-            python tutorial2full.py
+           python tutorial2a.py
+           python tutorial2b.py
+           python tutorial2c.py
+           python tutorial2d.py
+           python tutorial2full.py
 
        At the end of each Python script, calculation results will be plotted.  The Python scripts finishes after closing the window by clicking the top-right 'X' mark. By executing the last script, all the results will be plotted in one figure.
 
@@ -62,8 +62,8 @@ For more detailed information, please look at "[ALPS Information](https://github
 1. Tutorials: Sample files are available in /usr/share/bsa/Sample
 2. Example
 
-        new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
-        new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
+       new_bfss /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test.op 2>test.log
+       new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 For more detailed information, please look at [BSA Official Page](http://kenjiharada.github.io/BSA/index_cc2.html).
 
@@ -72,14 +72,14 @@ For more detailed information, please look at [BSA Official Page](http://kenjiha
 1. Tutorials: Sample files are available in /usr/share/doc/dcore/doc/tutorial
 2. Example
 
-        cp -rp /usr/share/doc/dcore/doc/tutorial/square .
-        cd square
-        dcore_pre dmft_square.ini
-        dcore dmft_square.ini --np 1
-        dcore_check dmft_square.ini
-        dcore_post dmft_square.ini --np 1
-        cd post
-        gnuplot -persistent square_akw.gp 
+       cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+       cd square
+       dcore_pre dmft_square.ini
+       dcore dmft_square.ini --np 1
+       dcore_check dmft_square.ini
+       dcore_post dmft_square.ini --np 1
+       cd post
+       gnuplot -persistent square_akw.gp 
 
 For more detailed information, please look at [MateriApps DCore Page](https://ma.issp.u-tokyo.ac.jp/en/app/1004).
 
@@ -88,9 +88,9 @@ For more detailed information, please look at [MateriApps DCore Page](https://ma
 1. Tutorials: Sample files are available in /usr/share/ddmrg/example
 2. Example
 
-        cp -rp /usr/share/ddmrg/example .
-        cd example
-        DDMRG
+       cp -rp /usr/share/ddmrg/example .
+       cd example
+       DDMRG
 
 For more detailed information, please look at [DDMRG Official Page](http://www.r-ccs.riken.jp/labs/cms/DMRG/Dynamical_DMRG_en.html).
 
@@ -103,26 +103,26 @@ For more detailed information, please look at [DDMRG Official Page](http://www.r
         * S=1/2, J=-0.5 (antiferro), H=0 (zero field)
         * Due to the periodic boundary condition, let the interaction J be -0.5 instead of -1.0.
 
-                hamgen_H 1 -0.5 0.0
-                dla_alg
+              hamgen_H 1 -0.5 0.0
+              dla_alg
     
     2. Set up lattice (including inverse temperature)
         * D=1, L=2, beta=10.0
 
-                lattgene 1 2 10.0
+              lattgene 1 2 10.0
     
     3. Copy an input file from `/usr/share/dsqss/samples/manual_run/qmc.inp.org`
 
-                cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
+           cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
     
     4. Perfome simulation
 
-            dla qmc.inp
+           dla qmc.inp
     
     5. Check calculated energy per site
         * Expectation value and statistical error will be obtained
     
-                grep ene sample.log.000
+              grep ene sample.log.000
 
 For more detailed information, please look at "[DSQSS Information](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)" in MateriApp LIVE! wiki.
 
@@ -134,20 +134,20 @@ feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More info
 2. `feram` command is placed in the search path. It can be executed as `feram foo123.feram` in LXTerminal.
 3. Example (hysteresis loop will be drawn after simulation for tens of minutes)
 
-        cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
-        cd 27example-BaTiO3-new-param-E_wave
-        feram 360cos.feram 360sin.feram
-        ./hysteresis.gp
-        evince hysteresis.eps
+       cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
+       cd 27example-BaTiO3-new-param-E_wave
+       feram 360cos.feram 360sin.feram
+       ./hysteresis.gp
+       evince hysteresis.eps
 
 ### <a name="hphi"></a>HPhi
 
 1. Tutorials: Sample files are available in /usr/share/hphi/samples
 2. Example: Solve 4x4-square lattice S=1/2 antiferromagnetic Heisenberg model by the LOBCG method
 
-        cp -rp /usr/share/hphi/samples/CG/Heisenberg .
-        cd Heisenberg
-        HPhi -s stan.in
+       cp -rp /usr/share/hphi/samples/CG/Heisenberg .
+       cd Heisenberg
+       HPhi -s stan.in
 
 For more detailed information, please look at [MateriApps HPhi Page](https://ma.issp.u-tokyo.ac.jp/app/339).
 
@@ -156,10 +156,10 @@ For more detailed information, please look at [MateriApps HPhi Page](https://ma.
 1. Tutorials: Sample files are available in /usr/share/lammps/examples
 2. Example: NaCl using the EIM potential
 
-        mkdir eim
-        cp /usr/share/lammps/examples/eim/* eim
-        cd eim
-        lammps -in in.eim
+       mkdir eim
+       cp /usr/share/lammps/examples/eim/* eim
+       cd eim
+       lammps -in in.eim
 
 For more detailed information, please look at [MateriApps LAMMPS Page](https://ma.issp.u-tokyo.ac.jp/en/app/613).
 
@@ -168,9 +168,9 @@ For more detailed information, please look at [MateriApps LAMMPS Page](https://m
 1. Tutorials: Sample files are available in /usr/share/mvmc/sample
 2. Example: Antiferromagnetic S=1/2 Heisenberg chain
 
-        cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
-        cd HeisenbergChain
-        vmc -s StdFace.def
+       cp -rp /usr/share/mvmc/samples/Standard/Spin/HeisenbergChain .
+       cd HeisenbergChain
+       vmc -s StdFace.def
 
 For more detailed information, please look at [MateriApps mVMC Page](https://ma.issp.u-tokyo.ac.jp/app/81).
 
@@ -181,13 +181,13 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
 
    1. Make a directory for execution and copy an input file
    
-            mkdir openmx
-            cp /usr/share/openmx/work/Methane.dat openmx
-            cd openmx
+          mkdir openmx
+          cp /usr/share/openmx/work/Methane.dat openmx
+          cd openmx
 
    2. Run OpenMX
    
-            openmx Methane.dat
+          openmx Methane.dat
           
    3. Check of execution results
 
@@ -198,9 +198,9 @@ For more detailed information, please look at [MateriApps mVMC Page](https://ma.
 1. Tutorial: Sample files are available in /usr/share/espresso/examples
 2. Example
 
-        cp -rp /usr/share/espresso/examples .
-        cd examples/PW/examples/example01
-        ./run_example
+       cp -rp /usr/share/espresso/examples .
+       cd examples/PW/examples/example01
+       ./run_example
 
 For more detailed information, please look at [MateriApps Quantum ESPRESSO Page](https://ma.issp.u-tokyo.ac.jp/en/app/740).
 
@@ -209,9 +209,9 @@ For more detailed information, please look at [MateriApps Quantum ESPRESSO Page]
 1. Tutorial: Sample files are available in /usr/share/respack/sample.
 2. Example
 
-        cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
-        cd Al.fcc.6x6x6
-        sh Al.sh
+       cp -rp /usr/share/respack/sample/xtapp/Al.fcc.6x6x6 .
+       cd Al.fcc.6x6x6
+       sh Al.sh
 
 For more detailed information, please look at [MateriApps RESPACK Page](https://ma.issp.u-tokyo.ac.jp/en/app/772).
 
@@ -220,9 +220,9 @@ For more detailed information, please look at [MateriApps RESPACK Page](https://
 1. Tutorial: Sample files are available in /usr/share/salmon/examples.
 2. Example
 
-        cp -rp /usr/share/salmon/examples .
-        cd examples/exercise_01_C2H2_gs
-        salmon.cpu < C2H2_gs.inp
+       cp -rp /usr/share/salmon/examples .
+       cd examples/exercise_01_C2H2_gs
+       salmon.cpu < C2H2_gs.inp
 
 For more detailed information, please look at [MateriApps SALMON Page](https://ma.issp.u-tokyo.ac.jp/en/app/326).
 
@@ -235,19 +235,19 @@ For more detailed information, please look at [MateriApps SALMON Page](https://m
 
    1. Generate a directory for execution and copy the input file.
 
-            mkdir smash
-            cd smash
-            cp /usr/share/smash/example/anthracene.inp .
+          mkdir smash
+          cd smash
+          cp /usr/share/smash/example/anthracene.inp .
 
    2. Exectute SMASH.
 
-            smash < anthracene.inp > anthracene.out
+          smash < anthracene.inp > anthracene.out
       After the execution, two files are generated, the output file "anthracene.out" and the checkpoint file "anthracene.chk". The output file can be seen as a text file, which shows the computational conditions, atomic coordinates, basis functions, SCF processes, MO energies, and MO coefficients.
 
   3. Generate vtk files for HOMO and LUMO (anthracene-HOMO.vtk and anthracene-LUMO.vtk).
 
-            smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
-            smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
+          smash-vtk-generator anthracene.chk anthracene-HOMO.vtk MO HOMO
+          smash-vtk-generator anthracene.chk anthracene-LUMO.vtk MO LUMO
   4. Bottom right menu > Education > ParView Client
   5. Select Load State from File menu and open the /usr/share/smash/visual/mo-view.pvsm file.
   6. Open the anthracene-HOMO.vtk file, and you can see the contour map of HOMO.
@@ -263,19 +263,19 @@ For more detailed information, please look at "[SMASH Information](https://githu
 2. Examples
     1. Make directory for execution
     
-            mkdir $HOME/xtapp
+           mkdir $HOME/xtapp
     2. Copy sample shell scripts
 
-            cp /usr/share/xtapp/check/* $HOME/xtapp
-            cd $HOME/xtapp
+           cp /usr/share/xtapp/check/* $HOME/xtapp
+           cd $HOME/xtapp
     3. Example 1: simulation of silicon
         Execute si.sh
 
-            sh si.sh
+           sh si.sh
     5. Example 2: simulation of alpha-quarts
         Execute quartz.sh
 
-            sh quartz.sh
+           sh quartz.sh
     6. Execution of TAPIOCA
         Type 'tapioca' in the terminal or execute from bottom-left menu (MateriApps > Tapioca).
 
