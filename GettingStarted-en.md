@@ -72,7 +72,7 @@ For more detailed information, please look at [BSA Official Page](http://kenjiha
 1. Tutorials: Sample files are available in /usr/share/doc/dcore/doc/tutorial
 2. Example
 
-       cp -rp /usr/share/doc/dcore/doc/tutorial/square .
+       cp -rp /usr/share/dcore/tutorial/square .
        cd square
        dcore_pre dmft_square.ini
        dcore dmft_square.ini --np 1
