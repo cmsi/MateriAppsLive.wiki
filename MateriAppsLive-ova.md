@@ -18,19 +18,21 @@
 
     オープンソースの仮想化ソフトウェア。macOSやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、macOS、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、macOS、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
 
-## USBに含まれるファイル
+## USBメモリに含まれるファイル
 
-* VirtualBox-\*-OSX.dmg : VirtualBoxインストーラ for macOS
-* VirtualBox-\*-Win.exe : VirtualBoxインストーラ for Windows
-* MateriAppsLive-\*-amd64.ova : MateriApps LIVE!仮想ディスクイメージ(64bit版)
-* README.html : このファイル
-* vbconfig.\* : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
+* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for macOS (バージョン5)
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for Windows (バージョン5)
+* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ(64bit版)
+* [README.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README.html) : このファイル
+* [setup.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup.pdf) : MateriApps LIVE!の設定
+* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
+* MD5SUM : チェックサム
 
 ## セットアップ
 
 1. USBメモリの内容をハードディスクにコピー
 
-   すべてのファイルをPC(デスクトップ等)にコピーしてください
+   すべてのファイルをPC(デスクトップ等)にコピーする
 
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
 2. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
