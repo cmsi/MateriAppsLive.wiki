@@ -263,19 +263,19 @@ For more detailed information, please look at "[SMASH Information](https://githu
 2. Examples
     1. Make directory for execution
     
-             mkdir $HOME/xtapp
+            mkdir $HOME/xtapp
     2. Copy sample shell scripts
 
-             cp /usr/share/xtapp/check/* $HOME/xtapp
-             cd $HOME/xtapp
+            cp /usr/share/xtapp/check/* $HOME/xtapp
+            cd $HOME/xtapp
     3. Example 1: simulation of silicon
         Execute si.sh
 
-             sh si.sh
+            sh si.sh
     5. Example 2: simulation of alpha-quarts
         Execute quartz.sh
 
-             sh quartz.sh
+            sh quartz.sh
     6. Execution of TAPIOCA
         Type 'tapioca' in the terminal or execute from bottom-left menu (MateriApps > Tapioca).
 
