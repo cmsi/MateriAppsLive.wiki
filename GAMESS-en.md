@@ -2,7 +2,7 @@
 
 # How to install GAMESS using GAMESS Setup
 
-  1. Make a registration at http://www.msg.ameslab.gov/gamess/download.html (choose "Source Code Distribution" or  "GAMESS ... for 64bit (x86_64...)" for "desired programs"), and obtain download password. Note that download password changes every week, and you have to obtain new password again after expiration
+  1. Obtain a download password from https://www.msg.chem.iastate.edu/gamess/License_Agreement.html (with choosing ""GAMESS ... for 64bit x86_64..." in "Source Code Distribution" section). Note that the password changes every week, and you have to obtain a new password again after expiration
   1. Start MateriApps LIVE!
   1. Start "GAMESS Setup" from "MateriApps" menu (or you can start "gamess-setup" from terminal)
   1. Input username (```source```) and download password, and click "Install" bottun
