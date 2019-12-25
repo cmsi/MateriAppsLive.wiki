@@ -2,7 +2,7 @@
 
 # GAMESS SetupによるGAMESSのインストール
 
-  1. ユーザ登録をまだ行っていない場合は http://www.msg.ameslab.gov/gamess/download.html から登録(登録時に"Source Code Distribution"から"GAMESS ... for 64bit (x86_64...)"を選ぶこと)を行い、パスワードを取得する。(パスワードが期限切れになっている場合も再取得する)
+  1. パスワードをまだ取得していない場合(あるいはパスワー後が期限切れになっている場合)は、 https://www.msg.chem.iastate.edu/gamess/License_Agreement.html からメールアドレスを登録(登録時に"Source Code Distribution"から"GAMESS ... for 64bit x86_64..."を選ぶこと)し、パスワードを取得する
   1. MateriApps LIVE!を起動
   1. 「MateriApps」メニューから「GAMESS Setup」を実行 (ターミナルでgamess-setupを直接実行しても良い)
   1. ユーザ名(```source```)とパスワードを入力し、「Install」をクリック
