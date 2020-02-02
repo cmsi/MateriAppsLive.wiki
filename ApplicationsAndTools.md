@@ -19,6 +19,12 @@
 
   格子振動の非調和性を露わに考慮した原子間ポテンシャルを構築するプログラムパッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/151)]
  
+* CASINO
+
+  拡散モンテカルロ法に基づくオープンソースの電子状態計算アプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/262)]
+
+  注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています. [CASINOダウンロードページ](https://vallico.net/casinoqmc/download-casino/)からユーザ登録を行い、ダウンロード用一時URL、あるいはユーザ名とパスワードを取得した上で、自動インストールスクリプト(casino-setup)を起動してください
+
 * CP2K
 
   擬ポテンシャル法および全電子計算法に対応したオープンソースの第一原理計算ライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/413)]
