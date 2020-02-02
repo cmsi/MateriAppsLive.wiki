@@ -19,6 +19,12 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A program package for constructing interatomic force fields which explicitly consider lattice anharmonicity... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/155)]
 
+* CASINO
+
+  An open-source application for electronic structure calculation based on the diffusion Monte Carlo method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/277)]
+
+  N.B. MateriApps LIVE! contains a setup tool for installing CASINO automatically. Please register yourself on [CASINO download page](https://vallico.net/casinoqmc/download-casino/) and obtain a temporary download URL, or username and password, before executing the automatic installer (casino-setup)
+
 * CP2K
 
   A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems... 
