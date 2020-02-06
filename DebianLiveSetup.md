@@ -2,8 +2,8 @@
 
 ## バージョン
 
-- VirtualBox 5.2.34 (32bit版サポートのため、しばらくはversion 6ではなく5を使う)
-- Vagrant 2.2.6
+- VirtualBox 5.2.36 (32bit版サポートのため、しばらくはversion 6ではなく5を使う)
+- Vagrant 2.2.7
 - Packer 1.4.5
 - バージョン確認
   ```sh
@@ -25,7 +25,7 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Download_Old_Builds_5_2
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.6
+   VERSION=2.2.7
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    ```
@@ -55,7 +55,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.6
+   VERSION=2.2.7
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    ```
 
