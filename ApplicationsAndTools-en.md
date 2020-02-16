@@ -173,7 +173,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 ### Operating System, Development Tools, etc
 
-* Debian GNU/Linux basic system (including LXDE desktop, Japanese environment)
+* Debian GNU/Linux basic system (including LXDE desktop)
 * Editors
     * emacs, nano, vim
 * Development tools
