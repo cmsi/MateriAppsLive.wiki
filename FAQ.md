@@ -57,28 +57,22 @@
 
   * MateriApps LIVE!の終了方法が分からない
 
-    画面右下の赤いボタンをクリックしたのち、「Shutdown」ボタンを押す
+    画面左下のスタートメニュー→「Logout」→「Shutdown」
 
 ***
 
 * <a name="keyboard"></a>Keyboard / キーボード
   * 起動後にキーボードのレイアウトを日本語に変更したい
 
-    ```sh
-    setxkbmap -layout jp
-    ```
+    * 「スタートメニュー」⇒「System Tools」⇒「Switch to Japanese Keyboard Layout」 (あるいはターミナルで「setxkbmap -layout jp」を実行)
 
   * 起動後にキーボードのレイアウトを英語に変更したい
 
-    ```sh
-    setxkbmap -layout us
-    ```
+    * 「スタートメニュー」⇒「System Tools」⇒「Switch to English Keyboard Layout」 (あるいはターミナルで「setxkbmap -layout us」を実行)
 
   * キーボードの CapsLock と Control を入れ替えたい
 
-    ```sh
-    setxkbmap -option ctrl:swapcaps
-    ```
+    * 「スタートメニュー」⇒「System Tools」⇒「Swap CapsLock and Control」 (あるいはターミナルで「setxkbmap -option ctrl:swapcaps」を実行)
 
 ***
 
