@@ -177,6 +177,6 @@
 * エディタ
     * emacs, nano, vim
 * 開発ツール
-    * gcc, g++, gfortran, python2/3, ruby, cmake, subversion, git, 他
+    * gcc, g++, gfortran, python2/3, cmake, git, 他
 * ライブラリ
     * blas, boost, eigen3, hdf5, lapack, spglib, 他
