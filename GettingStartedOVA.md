@@ -2,7 +2,7 @@
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)/日本語\]
 
-以下では, MateriApps LIVE! VirtualBox版の起動方法について説明します。ブート用USBメモリを使ってMateriApps LIVE!を起動する方法については、「[MateriApps LIVE!ブート用USBメモリからの起動方法](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedUSB)」をご覧ください.
+以下では, MateriApps LIVE! VirtualBox版の起動方法について説明します
 
 ## USBメモリに含まれるファイル
 
@@ -13,6 +13,7 @@
 * [setup.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup.pdf) : MateriApps LIVE!の設定
 * [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 * MD5SUM : チェックサム
+* その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれている場合があります
 
 ## セットアップ
 
@@ -29,23 +30,23 @@
      sh vbconfig.command
      ```
    * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
-4. ホストOSとMateriApps LIVE!との間でファイルをやりとりするための設定を行う
-
-   下記「[MateriApps LIVE! とのファイルのやりとり](#sharing)」を参照
-
-5. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
-6. ログイン画面で以下の内容を入力してログイン
+4. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
+5. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
 ## <a name="sharing"></a>MateriApps LIVE! とのファイルのやりとり
 
-1. ホストOSとの間でファイルをやりとりする
-    1. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「設定」
-    2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
-    3. 「フォルダーのパス」の右側の「ｖ」をクリックし、「その他」を選択。共有したいフォルダーを選択する
-    4. 「自動マウント」をチェックし、「OK」。
-    5. 仮想マシンを起動(再起動)すると、3で選択したフォルダが、/media/sf_... の下に見える
+1. ISOイメージファイル(*.iso)の中身を仮想マシンから参照する
+    1. 仮想マシンウインドウの枠の下にあるCD-ROMのアイコンをクリック、「Choose disk image...」を選択し、ISOイメージファイルを開く
+    2. ISOイメージファイルの中身が、/media/cdrom0 の下に見える
 
-2. USBフラッシュメモリを仮想マシンに接続する
+2. ホストOSと仮想マシン間のファイル共有
+    1. VirtualBox マネージャー画面で MateriAppsLive-* を選択し「設定」
+    2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
+    3. 「フォルダーのパス」の右側の「ｖ」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
+    4. 「自動マウント」をチェックし「OK」⇒ さらに「OK」
+    5. 仮想マシンを再起動すると、上で選択したフォルダが、/media/sf_... の下に見える
+
+2. USBメモリを仮想マシンに接続する
     * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
