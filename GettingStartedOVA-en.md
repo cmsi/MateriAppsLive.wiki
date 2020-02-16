@@ -2,8 +2,6 @@
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)\]
 
-Here, we explain the way to start MateriApps LIVE! VirtualBox (OVA) Edition
-
 ## Contents of USB stick memory
 
 * [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Mac OS X (version 5)
