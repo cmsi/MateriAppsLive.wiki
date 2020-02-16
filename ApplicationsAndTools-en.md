@@ -64,10 +64,6 @@ The latest version of this document is available at https://github.com/cmsi/Mate
   An open source software for massively parallel quantum chemistry calculations... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/351)]
   
 ### Molecular dynamics
-* ERmod
-
-  Software for calculating the free energy in soft, molecular aggregate... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/274)]
-
 * Gromacs
 
   An open-source package for molecular dynamics simulation designed for biological macromolecules... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/670)]
@@ -181,6 +177,6 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * Editors
     * emacs, nano, vim
 * Development tools
-    * gcc, g++, gfortran, python, ruby, cmake, subversion, git, etc
+    * gcc, g++, gfortran, python2/3, ruby, cmake, subversion, git, etc
 * Libraries
     * 	blas, boost, eigen3, hdf5, lapack, spglib, etc
