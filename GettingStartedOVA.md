@@ -19,17 +19,17 @@
 
    すべてのファイルをPC(デスクトップ等)にコピーする
 
-1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-2. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
-3. VirutalBoxの不要なポップアップメッセージを非表示にする
+2. VirtualBoxインストーラを起動し、VirtualBoxをインストール
+3. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+4. VirutalBoxの不要なポップアップメッセージを非表示にする
    * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
    * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
      ```
      sh vbconfig.command
      ```
    * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
-4. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
-5. ログイン画面で以下の内容を入力してログイン
+5. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
+6. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
 
