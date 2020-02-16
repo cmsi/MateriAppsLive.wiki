@@ -63,10 +63,6 @@
   オープンソースの大規模並列量子化学計算ソフトウェア... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/344)]
   
 ### 分子動力学計算
-* ERmod
-
-  ソフト分子集団系の自由エネルギーを計算するソフトウェア... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/272)]
-
 * Gromacs
 
   生体分子向けにデザインされたオープンソースの分子動力学パッケージ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/663)]
@@ -181,6 +177,6 @@
 * エディタ
     * emacs, nano, vim
 * 開発ツール
-    * gcc, g++, gfortran, python, ruby, cmake, subversion, git, 他
+    * gcc, g++, gfortran, python2/3, ruby, cmake, subversion, git, 他
 * ライブラリ
     * blas, boost, eigen3, hdf5, lapack, spglib, 他
