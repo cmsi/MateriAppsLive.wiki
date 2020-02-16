@@ -173,7 +173,7 @@
 
 ### OS, 開発ツール, 他
 
-* Debian GNU/Linux基本システム(含LXDEデスクトップ, 日本語環境)
+* Debian GNU/Linux基本システム(含LXDEデスクトップ)
 * エディタ
     * emacs, nano, vim
 * 開発ツール
