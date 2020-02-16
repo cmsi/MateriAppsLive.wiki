@@ -2,7 +2,7 @@
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)/日本語\]
 
-以下では, MateriApps LIVE! VirtualBox版の起動方法について説明します
+MateriApps LIVE! VirtualBox (OVA)版の起動方法について説明します
 
 ## USBメモリに含まれるファイル
 
