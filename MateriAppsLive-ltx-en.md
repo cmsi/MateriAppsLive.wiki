@@ -27,6 +27,7 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
 * [setup-en.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup-en.pdf) : How to setup MateriApps LIVE!
 * [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox
 * MD5SUM : Checksum
+* In addition, sample files (* .tar.gz, * .zip, * .iso, etc.) used for hands-on sessions are included
 
 ## How to setup MateriApps LIVE!
 
@@ -35,7 +36,7 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
    Copy all the files to your PC (e.g., Desktop).
 
 2. Starts VirtualBox Installer and install VirtualBox software.
-3. Starts VirtualBox by double clicking MateriAppsLive-ltx-\*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
+3. Starts VirtualBox by double clicking MateriAppsLive-\*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
 4. Disable noisy popup menus in VirtualBox
    * Windows: double click vbconfig.bat
    * maxOS: double click vbconfig.command or execute the following in the Terminal.
@@ -43,10 +44,6 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
      sh vbconfig.command
      ```
    * To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
-4. Setup file transfer between host OS and MateriApps LIVE!
-
-   Please refer to "[How to transfer files from/to MateriApps LIVE!](#sharing)" below.
-
 5. Choose "MateriAppsLive" on Oracle VM VirtualBox Manager panel and click "Start" button.
 6. Login to MateriApps LIVE! by using the following username and password
     * Login(user name): `user`
@@ -54,14 +51,18 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
 
 ## <a name="sharing"></a>How to transfer files from/to MateriApps LIVE!
 
-1. Transfer files between Host OS (macOS X or Windows) and MateriApps LIVE!
-    1. Choose "MateriAppsLive" on Oracle VM VirtualBox Manager panel and click "Settings"
-    2. Open "Shared Folders" tab, and click "+" icon on the right to add a new shared folder definition
-    3. Click "v" sign on the right of "Folder Path:" field, and choose "Other". In the file dialog box, select a folder being shared between Host OS and MateriApps LIVE!
-    4. Enable "Auto-mount" check box and press "OK" button.
-    5. After booting (rebooting) the virtual machine, you can see the folder selected in step 3 under /media/sf_... in MateriApps LIVE!
+1. Settings: browsing contents of ISO image file (* .iso) from the virtual machine
+    1. click CD-ROM icon at the bottom of the virtual machine window frame, select "Choose disk image ...", and select the ISO image file
+    2. contents of ISO image file are accessible via /media/cdrom0
 
-2. Connect a USB stick memory to MateriApps LIVE!
+2. Setting: file sharing between host OS and virtual machine
+    1. choose MateriAppsLive-* in VirtualBox Manager window, and press “Settings”
+    2. open “Shared Folders” tab and click “+” on the right
+    3. click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
+    4. check “Auto-mount” box and press “OK”.  Then press “OK” again
+    5. the folder specified above can be accessed as /media/sf_... after rebooting  the virtual machine
+
+3. Connect a USB stick memory to MateriApps LIVE!
     * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
 
 ## References
