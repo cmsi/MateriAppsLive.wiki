@@ -2,8 +2,6 @@
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)/日本語\]
 
-MateriApps LIVE! VirtualBox (OVA)版の起動方法について説明します
-
 ## USBメモリに含まれるファイル
 
 * [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for macOS (バージョン5)
@@ -48,5 +46,5 @@ MateriApps LIVE! VirtualBox (OVA)版の起動方法について説明します
     4. 「自動マウント」をチェックし「OK」⇒ さらに「OK」
     5. 仮想マシンを再起動すると、上で選択したフォルダが、/media/sf_... の下に見える
 
-2. USBメモリを仮想マシンに接続する
+3. USBメモリを仮想マシンに接続する
     * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
