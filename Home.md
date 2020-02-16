@@ -4,7 +4,6 @@ Welcome to the MateriApps LIVE! wiki!
     * [MateriApps LIVE! Users Forum](https://github.com/cmsi/MateriAppsLive-forum/wiki) / [MateriApps LIVE!ユーザフォーラム](https://github.com/cmsi/MateriAppsLive-forum/wiki)
     * [Getting Started](wiki/GettingStarted-en) / [はじめの一歩](wiki/GettingStarted)
     * [How to start MateriApps LIVE! VirtualBox Edition](wiki/GettingStartedOVA-en) / [MateriApps LIVE! VirtualBox版の起動方法](wiki/GettingStartedOVA)
-    * [How to start MateriApps LIVE! from bootable USB memory stick](wiki/GettingStartedUSB-en) / [MateriApps LIVE! ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
     * [Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en) / [MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)
     * [MateriApps LIVE! による物質科学シミュレーション --- チュートリアル資料](MaLiveTutorial)
     * [バージョンアップ](wiki/versionup)
@@ -25,7 +24,6 @@ Welcome to the MateriApps LIVE! wiki!
     * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
     * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
-    * [How to make Bootable Live USB (in English)](wiki/HowToMakeLiveUSB-en) / [ブート用ライブUSBの作成方法(日本語)](wiki/HowToMakeLiveUSB)
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
@@ -39,3 +37,7 @@ Welcome to the MateriApps LIVE! wiki!
 * References / 参考文献
     * [Live Systems Manual](https://debian-live.alioth.debian.org/live-manual/stable/manual/html/live-manual.en.html)
     * [Debian 新メンテナーガイド](https://www.debian.org/doc/manuals/maint-guide/index.ja.html)
+* 古い情報
+    * [How to start MateriApps LIVE! from bootable USB memory stick](wiki/GettingStartedUSB-en) / [MateriApps LIVE! ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
+    * [How to make Bootable Live USB](wiki/HowToMakeLiveUSB-en) / [ブート用ライブUSBの作成方法](wiki/HowToMakeLiveUSB)
+
