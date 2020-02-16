@@ -13,7 +13,7 @@
 * [setup.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup.pdf) : MateriApps LIVE!の設定
 * [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 * MD5SUM : チェックサム
-* その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれている場合があります
+* その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれています
 
 ## セットアップ
 
