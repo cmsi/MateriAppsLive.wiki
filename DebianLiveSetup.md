@@ -83,7 +83,7 @@
 
 1. SourceForge https://sourceforge.net/projects/materiappslive/files/Debian/box/ へのアップロード
    ```sh
-   cd $HOME/vagrant/development/MateriAppsLive/vagrant-box
+   cd $HOME/vagrant/development/MateriAppsLive/box
    sh upload.sh
    ```
 
