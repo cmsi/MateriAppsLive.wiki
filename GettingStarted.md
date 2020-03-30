@@ -18,7 +18,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -67,6 +67,19 @@
         new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 より詳しい情報は、[BSA公式ページ](http://kenjiharada.github.io/BSA/index_cc2.html)をご覧ください.
+
+### <a name="conquest"></a>CONQUEST
+
+1. /usr/share/conquest/check にサンプルファイルが格納されています.
+2. サンプルの実行
+
+        cp -rp /usr/share/conquest/check .
+        cd check
+        Conquest
+
+3. Conquest_outの内容をConquest_out.refと比較
+
+より詳しい情報は、[MateriApps CONQUESTページ](https://ma.issp.u-tokyo.ac.jp/app/392)をご覧ください.
 
 ### <a name="dcore"></a>DCore
 
