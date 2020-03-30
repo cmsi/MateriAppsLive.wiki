@@ -18,7 +18,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -66,6 +66,19 @@ For more detailed information, please look at "[ALPS Information](https://github
         new_bfss -c /usr/share/bsa/Sample/Ising-square-Binder.dat 1 0.42 1 0.9 1 0.1 > test_mc.op 2>test_mc.log
 
 For more detailed information, please look at [BSA Official Page](http://kenjiharada.github.io/BSA/index_cc2.html).
+
+### <a name="conquest"></a>CONQUEST
+
+1. Sample files are available in /usr/share/conquest/check
+2. Example
+
+        cp -rp /usr/share/conquest/check .
+        cd check
+        Conquest
+
+3. Compare Conquest_out with Conquest_out.ref
+
+For more detailed information, please look at [MateriApps CONQUEST Page](https://ma.issp.u-tokyo.ac.jp/en/app/402).
 
 ### <a name="dcore"></a>DCore
 
