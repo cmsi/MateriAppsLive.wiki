@@ -21,9 +21,6 @@ Welcome to the MateriApps LIVE! wiki!
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
     * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
-    * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
-    * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
-    * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
@@ -40,4 +37,7 @@ Welcome to the MateriApps LIVE! wiki!
 * 古い情報
     * [How to start MateriApps LIVE! from bootable USB memory stick](wiki/GettingStartedUSB-en) / [MateriApps LIVE! ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
     * [How to make Bootable Live USB](wiki/HowToMakeLiveUSB-en) / [ブート用ライブUSBの作成方法](wiki/HowToMakeLiveUSB)
+    * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
+    * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
+    * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
 
