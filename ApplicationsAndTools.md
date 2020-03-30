@@ -25,6 +25,10 @@
 
   注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています. [CASINOダウンロードページ](https://vallico.net/casinoqmc/download-casino/)からユーザ登録を行い、ダウンロード用一時URL、あるいはユーザ名とパスワードを取得した上で、自動インストールスクリプト(casino-setup)を起動してください
 
+* CONQUEST
+
+  密度行列最適化手法に基づくオーダーN法第一原理計算プログラム... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/392)]
+
 * CP2K
 
   擬ポテンシャル法および全電子計算法に対応したオープンソースの第一原理計算ライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/413)]
@@ -129,7 +133,7 @@
 
 * OpenDX
 
-  オープンソースの可視化ツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/ja/index/listapps/opendx)]
+  オープンソースの可視化ツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/525)]
 
 * OVITO
 
@@ -169,7 +173,7 @@
 
 * XCrySDen
 
-  UNIX系プラットフォームで動作する結晶構造ならびにグリッドデータの可視化のためのオープンソースアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/ja/listapps/xcrisden)]
+  UNIX系プラットフォームで動作する結晶構造ならびにグリッドデータの可視化のためのオープンソースアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/718)]
 
 ### OS, 開発ツール, 他
 
