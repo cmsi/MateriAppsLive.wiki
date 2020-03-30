@@ -25,10 +25,15 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   N.B. MateriApps LIVE! contains a setup tool for installing CASINO automatically. Please register yourself on [CASINO download page](https://vallico.net/casinoqmc/download-casino/) and obtain a temporary download URL, or username and password, before executing the automatic installer (casino-setup)
 
+* CONQUEST
+
+  A linear-scaling DFT (Density Functional Theory) code based on the density matrix minimization method...   [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/402)]
+
+
 * CP2K
 
   A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems... 
-  [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/application-list/cp2k)]
+  [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/421)]
  
 * OpenMX
 
@@ -36,7 +41,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * Quantum ESPRESSO
 
-  An open-source program for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/listapps/quantum-espresso)]
+  An open-source program for first-principles calculation based on pseudo-potential and plane-wave basis... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/740)]
 
 * RESPACK
 
@@ -130,7 +135,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * OpenDX
 
-  An open-source visualization tool... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/application-list/opendx)]
+  An open-source visualization tool... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/530)]
 
 * OVITO
 
@@ -169,7 +174,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * XCrySDen
 
-  An open-source application for visualization of crystal structures and grid data that runs on most UNIX and UNIX-like platforms... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/listapps/xcrisden)]
+  An open-source application for visualization of crystal structures and grid data that runs on most UNIX and UNIX-like platforms... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/725)]
 
 ### Operating System, Development Tools, etc
 
