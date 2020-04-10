@@ -4,9 +4,9 @@
 
 ## Contents of USB stick memory
 
-* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Mac OS X (version 5)
-* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Windows (version 5)
-* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image (64bit version)
+* [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for macOS
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Windows
+* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image
 * [README-en.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README-en.html) : About MateriApps LIVE! VirtualBox Edition
 * [setup-en.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup-en.pdf) : How to setup MateriApps LIVE!
 * [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox
