@@ -21,6 +21,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [Mac Book動作状況](wiki/MacBook)
     * [Known Problems](wiki/KnownProblems)
     * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
+    * [About ceenv for MateriApps LIVE!](wiki/ceenv-en) / [ceenv for MateriApps LIVE!について](wiki/ceenv)
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
