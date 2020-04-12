@@ -3,8 +3,8 @@
 * [VirtualBox関連](#virtualbox)
 * [Software update / ソフトウェアアップデート](#update)
 * [Login and Logout / ログイン・ログアウト](#login)
+* [Display / ディスプレイ](#display)
 * [Keyboard / キーボード](#keyboard)
-* [Japanese Input / 日本語入力](#japanese)
 * [Teminal / ターミナル](#terminal)
 
 ***
