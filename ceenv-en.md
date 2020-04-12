@@ -15,3 +15,9 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * Relation between ceenv and MateriApps LIVE!
 
     MateriApps LIVE! is a VirtualBox virtual machine environment based on ceenv and pre-installed with various computational materials science applications and visualization tools. By simply importing it into VirtualBox, one can immediately start various computational material science simulations, such as first-principles calculations, molecular dynamics, and effective model simulations. All the computational materials science applications included in MateriApps LIVE! have been released as Debian packages, thus one can be easily installed and run on ceenv.
+
+## Files to be downloaded
+
+* [VirtualBox-*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows) or [VirtualBox-*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS): VirtualBox installer (110-130MB)
+* [ceenv-*-amd64.ova](https://sourceforge.net/projects/ceenv/files): ceenv virtual disk image (1.5GB)
+* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/archive/master/ova/vbconfig.bat) (for Windows) or [vbconfig.command](https://github.com/cmsi/MateriAppsLive/archive/master/ova/vbconfig.command) (for macOS): Script to hide unnecessary popup menus in VirtualBox (100B)
