@@ -14,7 +14,7 @@
 
 * ceenvと[MateriApps LIVE!](https://cmsi.github.io/MateriAppsLive/)との関係
 
-    MateriApps LIVE!は、ceenvを基礎としてその上にさまざまな計算物質科学アプリケーションや可視化ツールがあらかじめインストールされたVirtualBox仮想マシン環境です。VirtualBoxにインポートするだけで、第一原理計算、分子動力学計算や有効模型計算など、さまざまな計算物質科学シミュレーションをすぐに始めることができます。MateriApps LIVE!に収録されている計算物質科学アプリケーションは、Debian Packageとして公開されており、簡単にceenvにインストールして実行できます。
+    MateriApps LIVE!は、ceenvを基礎としてその上にさまざまな計算物質科学アプリケーションや可視化ツールがあらかじめインストールされたVirtualBox仮想マシン環境です。VirtualBoxにインポートするだけで、第一原理計算、分子動力学計算や有効模型計算など、さまざまな計算物質科学シミュレーションをすぐに始めることができます。MateriApps LIVE!に収録されている計算物質科学アプリケーションは全て、Debianパッケージとして公開されており、簡単にceenvにインストールして実行できます。
 
 ## 必要なファイル
 
