@@ -36,7 +36,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 1. Start VirtualBox.
 1. Choose "ceenv" on VM VirtualBox Manager panel and click "Start" button.
-1. Login to MateriApps LIVE! by using the following username and password
+1. Login to ceenv by using the following username and password
     * Login(user name): user
     * Password: live
 
