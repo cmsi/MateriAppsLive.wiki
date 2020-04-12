@@ -58,7 +58,7 @@
   * 「自動マウント」をチェックし「OK」⇒ さらに「OK」
   * 仮想マシンを再起動。上で選択したフォルダが、/media/sf_... の下に見える
 * USBメモリを仮想マシンに接続する
-    * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
+  * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
 
 ## 参考資料
 
