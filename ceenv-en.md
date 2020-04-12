@@ -39,3 +39,29 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 1. Login to MateriApps LIVE! by using the following username and password
     * Login(user name): user
     * Password: live
+
+## Tips
+
+* Copy & Paste: How to paste strings copied from a PDF file on host OS?
+    * right click on terminal window ⇒ “Paste” (or press “V” with “shift” and “control” keys)
+    * right click ⇒ “Copy”, or “shift + control + C” to copy a string
+* Using Japanese keyboard
+    * start menu ⇒ “System Tools” ⇒ “Switch to Japanese Keyboard Layout”  (or execute “setxkbmap -layout jp” in terminal window)
+    * check if “＠” key works correctly
+* Characters in the window are too small
+    * “View” menu on the host OS, then choose “200%” in “Virtual Screen 1”
+* Browsing contents of ISO image file (* .iso) from the virtual machine
+    * click CD-ROM icon at the bottom of the virtual machine window frame, select “Choose disk image ...", and select the ISO image file
+    * contents of ISO image file are accessible via /media/cdrom0
+* File sharing between host OS and virtual machine
+    * choose ceenv-* in VirtualBox Manager window, then “Settings”
+    * open “Shared Folders” tab and click “+” on the right
+    * click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
+    * check “Auto-mount” box and press “OK”.  Then press “OK” again
+    * the folder specified above can be accessed as /media/sf_… after rebooting  the virtual machine
+* Connect a USB stick memory to ceenv
+    * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
+
+## References
+
+* MateriApps LIVE!: FAQ Frequently Asked Questions https://github.com/cmsi/MateriAppsLive/wiki/FAQ
