@@ -6,7 +6,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * What is ceenv?
 
-  [ceenv (Computer Experiment Environment)] (https://github.com/cmsi/MateriAppsLive/wiki/ceenv-en) is a virtual machine that works on VirtualBox. It is being developed and distributed as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran, Python 2/3, MPI, OpenMP, BLAS/LAPACK), etc. The whole environment is included in one VirtualBox virtual disk image, and users can use immediately by simply importing the image into VirtualBox.
+  [ceenv (Computer Experiment Environment)] (https://github.com/cmsi/MateriAppsLive/wiki/ceenv-en) is a virtual machine that works on VirtualBox. It is being developed and distributed as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran, Python 2/3, MPI, OpenMP, BLAS/LAPACK), etc. The whole environment is included in one VirtualBox virtual disk image, and users can use it immediately by simply importing the image into VirtualBox.
 
  * What's [VirtualBox](https://www.virtualbox.org)?
 
