@@ -4,5 +4,35 @@
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/ceenv にあります。
 
-[ceenv (Computer Experiment Environment)](https://github.com/cmsi/MateriAppsLive/wiki/ceenv)はコンピュータ実習のためのVirtualBox仮想マシンです。UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)やプログラミング(C, C++, Fortran, Python2/3, MPI, OpenMP, BLAS/LAPACKなど)の実習に必要な環境一式が一つのVirtualBox仮想ディスクイメージに収められており、VirtualBoxにインポートするだけですぐに使い始めることができます。
+* ceenvとは?
+
+    [ceenv (Computer Experiment Environment)](https://github.com/cmsi/MateriAppsLive/wiki/ceenv)はコンピュータ実習のためのVirtualBox仮想マシンです。UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)やプログラミング(C, C++, Fortran, Python2/3, MPI, OpenMP, BLAS/LAPACKなど)の実習に必要な環境一式が一つのVirtualBox仮想ディスクイメージに収められており、VirtualBoxにインポートするだけですぐに使い始めることができます。
+
+ * [VirtualBox](https://www.virtualbox.org)とは?
+
+    オープンソースの仮想化ソフトウェア。macOSやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、macOS、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、macOS、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
+
+## 必要なファイル
+
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ
+* [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ
+* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat) (Windows用) あるいは [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) (macOS用): VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
+
+## セットアップ
+
+1. 上記のファイルをダウンロード
+1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
+1. ceenv-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+1. VirutalBoxの不要なポップアップメッセージを非表示にする
+   * Windows: vbconfig.bat をダブルクリック
+   * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで ```sh vbconfig.command``` を実行
+   * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
+
+## スタート
+
+1. VirtualBoxを起動
+1. VirtualBoxマネージャー画面で「ceenv」を選択し、「起動」
+1. ログイン画面で以下の内容を入力してログイン
+    * Login(ユーザ名): `user`
+    * Password(パスワード): `live`
 
