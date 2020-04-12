@@ -8,9 +8,11 @@
 
     [ceenv (Computer Experiment Environment)](https://github.com/cmsi/MateriAppsLive/wiki/ceenv)はコンピュータ実習のためのVirtualBox仮想マシンです。UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)やプログラミング(C, C++, Fortran, Python2/3, MPI, OpenMP, BLAS/LAPACKなど)の実習に必要な環境一式が一つのVirtualBox仮想ディスクイメージに収められており、VirtualBoxにインポートするだけですぐに使い始めることができます。
 
- * [VirtualBox](https://www.virtualbox.org)とは?
+* [VirtualBox](https://www.virtualbox.org)とは?
 
     オープンソースの仮想化ソフトウェア。macOSやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、macOS、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、macOS、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
+
+* [MateriApps LIVE!](https:
 
 ## 必要なファイル
 
@@ -44,14 +46,20 @@
 * 日本語キーボードの使用: 日本語キーボード(「@」が「P」の右にあるタイプ)で正しく記号を入力する方法
   * 「スタートメニュー」⇒「System Tools」⇒「Switch to Japanese KeyboardLayout」 (あるいはターミナルで「setxkbmap -layout jp」を実行)
   * 「@」が正しく入力できることを確認
-* 設定: ウインドウの文字が小さすぎる
+* ウインドウの文字が小さすぎる
   * ホストOSの「ビュー」メニュー ⇒「仮想スクリーン 1」⇒「200%」を選択
-* 設定: ISOイメージファイル(*.iso)の中身を仮想マシンから参照する
+* ISOイメージファイル(*.iso)の中身を仮想マシンから参照する
   * 仮想マシンウインドウの枠の下にあるCD-ROMのアイコンをクリック、
   * 「Choose disk image...」を選択し、ISOイメージファイルを開く • ISOイメージファイルの中身が、/media/cdrom0 の下に見える
-* 設定: ホストOSと仮想マシン間のファイル共有
+* ホストOSと仮想マシン間のファイル共有
   * VirtualBox マネージャー画面で ceenv-* を選択し「設定」
   * 「共有フォルダー」タブを開き、右側の「+」をクリック
   * 「フォルダーのパス」の右側の「v」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
   * 「自動マウント」をチェックし「OK」⇒ さらに「OK」
   * 仮想マシンを再起動。上で選択したフォルダが、/media/sf_... の下に見える
+* USBメモリを仮想マシンに接続する
+    * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
+
+## 参考資料
+
+* MateriApps LIVE!: FAQ よくある質問 https://github.com/cmsi/MateriAppsLive/wiki/FAQ
