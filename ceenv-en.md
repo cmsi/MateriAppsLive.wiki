@@ -48,8 +48,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * Using Japanese keyboard
     * start menu ⇒ “System Tools” ⇒ “Switch to Japanese Keyboard Layout”  (or execute “setxkbmap -layout jp” in terminal window)
     * check if “＠” key works correctly
-* Characters in the window are too small
-    * “View” menu on the host OS, then choose “200%” in “Virtual Screen 1”
+* Making characters in the window larger (smaller)
+    * “View” menu on the host OS, then choose a scale in “Virtual Screen 1”
 * Browsing contents of ISO image file (* .iso) from the virtual machine
     * click CD-ROM icon at the bottom of the virtual machine window frame, select “Choose disk image ...", and select the ISO image file
     * contents of ISO image file are accessible via /media/cdrom0
