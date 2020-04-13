@@ -39,6 +39,8 @@
 1. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
     * Password(パスワード): `live`
+1. ターミナルウィンドウを開く
+    * 左下の「スタートメニュー」⇒「System Tools」⇒「LXTerminal」
 
 ## Tips
 
