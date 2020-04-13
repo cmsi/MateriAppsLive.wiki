@@ -6,17 +6,17 @@
    ```sh
    git checkout -b release-2.0 develop
    ```
-* packer2/version.shにバージョン番号を設定し、commit (```git commit -m "Bump version to 2.0"```)
+* packer/version.shにバージョン番号を設定し、commit (```git commit -m "Bump version to 2.0"```)
 * MateriApps LIVE! (64bit, 32bit)を[ビルド](VirtualBoxOVABuild)し、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
   - ```wget -O - https://github.com/cmsi/ma-materiappslive/raw/master/files/test/test.sh | sh```
 
 ## リリース
 
-* README.mdをアップデート、commit
-* materiappslive パッケージを更新
-* OVA版のREADME.htmlを更新
-* バージョン番号の確認: 
+* README.md, README-ceenv.mdをアップデート、commit
+* materiappslive パッケージを更新: ```(cd $HOME/vagrant/development/ma-materiappslive && sh host-update.sh && git status)```
+* ova/ceenv版のREADME.htmlを更新: ```sh host-update-readme.sh```
+* バージョン番号の確認: ```cat packer/version.sh```
 * MateriApps LIVE!を[ビルド](VirtualBoxOVABuild)
 * SourceForgeへアップロード
   - Webインターフェースでフォルダ(例: Release-2.0)を作成
