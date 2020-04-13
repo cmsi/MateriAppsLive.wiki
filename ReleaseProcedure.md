@@ -20,10 +20,11 @@
 * MateriApps LIVE!を[ビルド](VirtualBoxOVABuild)
 * SourceForgeへアップロード
   - Webインターフェースでフォルダ(例: Release-2.0)を作成
-  - rsync を使ってアップロード. 例) 
+  - rsync を使ってアップロード. 例 ma3とce3) 
 
      ```sh
-     rsync -avP -e ssh MateriAppsLive-* frs.sourceforge.net:/home/frs/project/materiappslive/Release-2.0
+     rsync -avP -e ssh MateriAppsLive-*.ova frs.sourceforge.net:/home/frs/project/materiappslive/Release-3.0
+     rsync -avP -e ssh ceenv-*.ova frs.sourceforge.net:/home/frs/project/ceenv/Release-3.0
      ```
   - ファイル名: MateriAppsLive-(バージョン)-(アーキテクチャ).ova
   - リリースノート(README.md)をWebインターフェースを用いてアップロード
