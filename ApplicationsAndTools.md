@@ -37,7 +37,8 @@
 
   原子局在基底と擬ポテンシャルを用いた第一原理計算プログラム... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/594)]
 
-  注意事項: jx analysis_example esp polB 等のツールは/usr/share/openmx/utilにインストールされています
+  注意事項: jx, analysis_example, esp, polB 等のツールは/usr/share/openmx/utilにインストールされています
+
 * Quantum ESPRESSO
 
   擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/720)]
