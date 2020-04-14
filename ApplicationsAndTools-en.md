@@ -29,7 +29,6 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A linear-scaling DFT (Density Functional Theory) code based on the density matrix minimization method...   [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/402)]
 
-
 * CP2K
 
   A program to perform atomistic and molecular simulations of solid state, liquid, molecular, and biological systems... 
@@ -38,6 +37,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * OpenMX
 
   First-principles software based on the pseudo-atomic localized basis functions... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/649)]
+
+  N.B. various tools, such as jx, analysis_example, esp, polB, are installed under /usr/share/openmx/util
 
 * Quantum ESPRESSO
 
