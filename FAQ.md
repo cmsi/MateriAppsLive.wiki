@@ -13,7 +13,7 @@
     macOSのセキュリティー機能により、VirtualBoxが正しくインストールできていないことが原因。「システム環境設定」の「セキュリティーとプライバシー」を開くと、Oracleのソフトウェアがブロックされているので、「許可」した後、VirtualBoxを再インストールする。
     参考: https://apple.stackexchange.com/questions/300510/virtualbox-5-1-8-installation-didnt-install-kernel-extensions-how-do-i-fix-thi
 
-  * <a name="virtualbox-2"></a>Windows Home上のVirtualBoxにMateriApps LIVE!をインポートして起動しようとすると、
+  * <a name="virtualbox-2"></a>WindowsでVirtualBoxにMateriApps LIVE!をインポートして起動しようとすると、
 
     > ホストマシンの仮想化支援機能(VT-x/AMD-V)が使用できません。
     > 64ビットゲストOSは64ビットCPUを検出できず、起動できません。
@@ -21,7 +21,10 @@
     というエラーがでる
 
     BIOSでCPUの仮想化機能がオフになっていることが原因。起動時にBIOSの設定画面を開き、「Intel(R) Virtualization Technology（Intel-VT）」のような項目をオンにする。
-    参考: http://syrup-factory.com/memo/archives/31
+
+    参考: 
+    * https://ascii.jp/elem/000/000/913/913933/2/
+    * https://support.lenovo.com/se/ja/solutions/ht500006 (Lenovo ThinkPad等の場合)
 
 ***
 
