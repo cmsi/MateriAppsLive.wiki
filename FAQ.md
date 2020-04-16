@@ -25,6 +25,7 @@
     参考: 
     * https://ascii.jp/elem/000/000/913/913933/2/
     * https://support.lenovo.com/se/ja/solutions/ht500006 (Lenovo ThinkPad等の場合)
+    * https://forest.watch.impress.co.jp/library/software/virtualcheck/ (Intel VT-xがオンになっているかどうか確認するためのツール)
 
 ***
 
