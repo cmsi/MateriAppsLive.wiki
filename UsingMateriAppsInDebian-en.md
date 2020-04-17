@@ -3,6 +3,24 @@ How to Install MateriApps Applications on Normal Debian Buster/Stretch/Jessie, U
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
+1. Download the setup script ([setup.sh](https://github.com/cmsi/MateriAppsLive/blob/develop/repos/sources/setup.sh)) and run it as a superuser.
+
+   ```
+   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
+   sudo sh setup.sh
+   ```
+
+1. Installation of MateriApps applications/tools
+    1. AkaiKKR
+
+       ```sh
+       sudo apt-get install akaikkr
+       ```
+
+       ALPS (task-alps), BSA (bsa), DSQSS (dsqss), ERmod (ermod), Feram (feram), FermiSurfer (fermisurfer), GAMESS Setup Tool (gamess-setup), HPhi (hphi), LAMMPS (lammps), mVMC (mvmc), OPenMX (openmx), ParaView (paraview), Quantum ESPRESSO （quantum−espresso), RESPACK (respack), VESTA (vesta), VMD Setup Tool (vmd-setup), XCrysDen (xcrysden) can be installed in a similar way: ```sudo apt-get install (package name)```.
+
+### FYI: What ```setup.sh``` does?
+
 1. Put one of the following files in /etc/apt/sources.list.d/
 
    * [materiapps-buster.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
@@ -54,48 +72,3 @@ How to Install MateriApps Applications on Normal Debian Buster/Stretch/Jessie, U
    ```
 
    There should appear no warning message this time.
-
-1. Installation of MateriApps applications/tools
-    1. AkaiKKR
-
-       ```sh
-       sudo apt-get install akaikkr
-       ```
-
-       BSA (bsa), DSQSS (dsqss), ERmod (ermod), Feram (feram), FermiSurfer (fermisurfer), HPhi (hphi), LAMMPS (lammps), mVMC (mvmc), ParaView (paraview), RESPACK (respack), VESTA (vesta), XCrysDen (xcrysden)についても、同様に ```sudo apt-get install (パッケージ名)```でインストール可能
-
-    1. ALPS
-
-       ```sh
-       sudo apt-get install alps-applications alps-tutorials
-       ```
-
-    1. DCore, DRIQS/CTHYB, TRIQS/DFT tools, TRIQS/HubbardI
-
-       ```
-       sudo apt-get install dcore triqs triqs-cthyb triqs-dfttools triqs-hubbardi
-       ```
-
-    1. GAMESS Setup Tool
-
-       ```sh
-       sudo apt-get install gamess-setup
-       ```
-
-    1. OpenMX
-
-       ```sh
-       sudo apt-get install openmx openmx-data openmx-example
-       ```
-
-    1. xTAPP, C-Tools, Tapioca
-
-       ```sh
-       sudo apt-get install xtapp xtapp-ps xtapp-util c-tools tapioca
-       ```
-
-    1. VMD Setup Tool
-
-       ```sh
-       sudo apt-get install vmd-setup
-       ```
