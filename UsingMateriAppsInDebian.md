@@ -3,7 +3,7 @@ MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessie, Ubun
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
 
-1. セットアップ用スクリプト([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh))をダウンロードして管理者権限で実行する
+1. セットアップ用スクリプト([setup.sh](https://github.com/cmsi/MateriAppsLive/blob/develop/repos/sources/setup.sh))をダウンロードして管理者権限で実行する
 
    ```
    wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
