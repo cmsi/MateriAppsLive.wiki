@@ -10,13 +10,13 @@ Since MateriApps LIVE! image file is rather big (c.a. 2.4GB), we strongly recomm
 1. Download the following files to your laptop PC
    * VirtualBox Installer from https://www.virtualbox.org/wiki/Downloads
    * MateriApps LIVE! image MateriAppsLive-2.3-amd64.ova (c.a. 2.4GB) from https://sourceforge.net/projects/materiappslive/files/Release-2.3/
-   * README-en.html from https://github.com/cmsi/MateriAppsLive/blob/master/ova/README-en.html
+   * README-en.html from https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova-en
    * How to setup MateriApps LIVE!
      * Slide share: https://www.slideshare.net/cms_initiative/clipboards/how-to-setup-materiapps-live
-     * PDF: https://github.com/todo-group/malive-tutorial/blob/master/setup/setup-en.pdf
+     * PDF: https://github.com/cmsi/malive-tutorial/raw/master/setup/setup-en.pdf
    * VirtualBox configuration script
-     * for Windows https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat
-     * for macOS and Linux https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command
+     * for Windows https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat
+     * for macOS and Linux https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command
 2. Install VirtulBox to your laptop PC
 3. Do not forget to bring your laptop PC to the tutorial!
 

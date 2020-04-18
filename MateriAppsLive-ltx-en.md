@@ -23,9 +23,9 @@ MateriApps LIVE! LTX Edition is a virtual disk image for VirtualBox, in which th
 * [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Mac OS X (version 5)
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBox Installer for Windows (version 5)
 * [MateriAppsLive-ltx-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image (64bit version)
-* [README-en.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README-en.html) : This file
-* [setup-en.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup-en.pdf) : How to setup MateriApps LIVE!
-* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox
+* [README-en.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx-en) : This file
+* [setup-en.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup-en.pdf) : How to setup MateriApps LIVE!
+* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat), [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox
 * MD5SUM : Checksum
 * In addition, sample files (* .tar.gz, * .zip, * .iso, etc.) used for hands-on sessions are included
 

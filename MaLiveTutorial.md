@@ -14,7 +14,7 @@
   * ALPS、HΦ、mVMCの概要
     * 資料3: [「ALPSチュートリアル 03 - アプリケーション実習(1)」](https://github.com/cmsi/alps-tutorial/releases/tag/20190716-ja) [03_tutorial1.pdf](https://github.com/cmsi/alps-tutorial/releases/download/20190716-ja/03_tutorial1.pdf)
     * 資料4: [「HPhiの概要」](http://issp-center-dev.github.io/HPhi/presentation/presentation_jp.html) [ITO-Handson-yamaji.pdf](http://issp-center-dev.github.io/HPhi/presentation/2019/ito_20190318/ITO-Handson-yamaji.pdf)
-    * 資料5: [「mVMCの概要」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [17_Aug_mVMC_HandsOn.pdf](https://github.com/issp-center-dev/mVMC-tutorial/blob/master/HandsOn/2017_0830/Refs/jp/17_Aug_mVMC_HandsOn.pdf)
+    * 資料5: [「mVMCの概要」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [17_Aug_mVMC_HandsOn.pdf](https://github.com/issp-center-dev/mVMC-tutorial/raw/master/HandsOn/2017_0830/Refs/jp/17_Aug_mVMC_HandsOn.pdf)
   * ALPS実習
     * 資料6: [「ALPSチュートリアル 01 - 概要」](https://github.com/cmsi/alps-tutorial/releases/tag/20190716-ja) [01_overview.pdf](https://github.com/cmsi/alps-tutorial/releases/download/20190716-ja/01_overview.pdf)
     * 資料7: [「ALPSチュートリアル 06 - アプリケーション実習(2)」](https://github.com/cmsi/alps-tutorial/releases/tag/20190716-ja) [06_tutorial2.pdf](https://github.com/cmsi/alps-tutorial/releases/download/20190716-ja/06_tutorial2.pdf)
@@ -23,7 +23,7 @@
   * HΦ実習
     * 資料10: [「高性能汎用格子模型ソルバーHΦ 利用の手引き」](https://github.com/issp-center-dev/HPhi/releases/tag/v3.3.0) [userguide_jp.pdf](https://github.com/issp-center-dev/HPhi/releases/download/v3.3.0/userguide_HPhi_ja.pdf) 3章「チュートリアル」
   * mVMC実習
-    * 資料11: [「mVMCの演習問題」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [mVMC_problem.pdf](https://github.com/issp-center-dev/mVMC-tutorial/blob/master/HandsOn/2017_0830/Refs/jp/mVMC_problem.pdf)
+    * 資料11: [「mVMCの演習問題」](https://github.com/issp-center-dev/mVMC-tutorial/tree/master/HandsOn/2017_0830/Refs/jp) [mVMC_problem.pdf](https://github.com/issp-center-dev/mVMC-tutorial/raw/master/HandsOn/2017_0830/Refs/jp/mVMC_problem.pdf)
   * MateriApps LIVE! レビュー記事 @ MateriApps
     * 第一原理計算
       * Quantum ESPRESSO - 擬ポテンシャル法と平面波基底を用いた第一原理計算ライブラリ

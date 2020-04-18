@@ -23,9 +23,9 @@ MateriApps LIVE! LTX版は、通常の[MateriApps LIVE!](http://cmsi.github.io/M
 * [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for macOS (バージョン5)
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) : VirtualBoxインストーラ for Windows (バージョン5)
 * [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ(64bit版)
-* [README.html](https://github.com/cmsi/MateriAppsLive/blob/master/ova/README.html) : MateriApps LIVE! VirtualBox版について
-* [setup.pdf](https://github.com/cmsi/malive-tutorial/blob/master/setup/setup.pdf) : MateriApps LIVE!の設定
-* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat), [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
+* [README.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ltx) : MateriApps LIVE! VirtualBox版について
+* [setup.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup.pdf) : MateriApps LIVE!の設定
+* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat), [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 * MD5SUM : チェックサム
 * その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれています
 

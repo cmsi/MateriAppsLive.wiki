@@ -1,12 +1,12 @@
 How to Install MateriApps Applications on Normal Debian Buster/Stretch/Jessie, Ubuntu Xenial/Bionic
 ===================================================================================================
 
-\[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
+\[English/[日本語(https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
-1. Download the setup script ([setup.sh](https://github.com/cmsi/MateriAppsLive/blob/develop/repos/sources/setup.sh)) and run it as a superuser.
+1. Download the setup script ([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh)) and run it as a superuser.
 
    ```
-   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
+   wgethttps://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
    sudo sh setup.sh
    ```
 
@@ -17,7 +17,7 @@ How to Install MateriApps Applications on Normal Debian Buster/Stretch/Jessie, U
        sudo apt-get install akaikkr
        ```
 
-       ALPS (task-alps), BSA (bsa), DSQSS (dsqss), ERmod (ermod), Feram (feram), FermiSurfer (fermisurfer), GAMESS Setup Tool (gamess-setup), HPhi (hphi), LAMMPS (lammps), mVMC (mvmc), OPenMX (openmx), ParaView (paraview), Quantum ESPRESSO （quantum−espresso), RESPACK (respack), VESTA (vesta), VMD Setup Tool (vmd-setup), XCrysDen (xcrysden) can be installed in a similar way: ```sudo apt-get install (package name)```.
+       ALPS (task-alps), BSA (bsa), DSQSS (dsqss), ERmod (ermod), Feram (feram), FermiSurfer (fermisurfer), GAMESS Setup Tool (gamess-setup), HPhi (hphi), LAMMPS (lammps), mVMC (mvmc), OPenMX (openmx), ParaView (paraview), Quantum ESPRESSO ��������uantum竏弾spresso), RESPACK (respack), VESTA (vesta), VMD Setup Tool (vmd-setup), XCrysDen (xcrysden) can be installed in a similar way: ```sudo apt-get install (package name)```.
 
 ### FYI: What ```setup.sh``` does?
 
