@@ -20,7 +20,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * [VirtualBox-*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows) or [VirtualBox-*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS): VirtualBox installer (110-130MB)
 * [ceenv-*-amd64.ova](https://sourceforge.net/projects/ceenv/files): ceenv virtual disk image (1.5GB)
-* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/raw/master/ova/vbconfig.bat) (for Windows) or [vbconfig.command](https://github.com/cmsi/MateriAppsLive/raw/master/ova/vbconfig.command) (for macOS): Script to hide unnecessary popup menus in VirtualBox (100B)
+* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat) (for Windows) or [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) (for macOS): Script to hide unnecessary popup menus in VirtualBox (100B)
 
 ## How to setup ceenv
 
