@@ -22,11 +22,13 @@
 
     BIOSでCPUの仮想化機能がオフになっていることが原因。起動時にBIOSの設定画面を開き、「Intel(R) Virtualization Technology（Intel-VT）」のような項目をオンにする。(BIOS画面の開き方は機種によってことなるので注意)
 
-    参考: 
-    * https://ascii.jp/elem/000/000/913/913933/2/
-    * https://support.lenovo.com/se/ja/solutions/ht500006 (Lenovo ThinkPad等の場合)
-    * https://forest.watch.impress.co.jp/library/software/virtualcheck/ (Intel VT-xがオンになっているかどうか確認するためのツール)
-    * http://sos110.jpn.com/pc-trouble/solution/unavailable/not-work-windows/windows10/ (機種ごとのBIOS画面の開き方)
+    * 仮想化機能の設定を確認する方法
+      * Ctrl + Shift + ESCで「タスクマネージャ」を起動
+      * 「パフォーマンス」タブを選択 →「CPU」をクリック
+      * 「仮想化：有効」となっていればOK
+
+    * Lenovo ThinkPadでのBIOSの設定変更の例: https://support.lenovo.com/se/ja/solutions/ht500006
+    * 機種ごとのBIOS設定画面の開き方: http://sos110.jpn.com/pc-trouble/solution/unavailable/not-work-windows/windows10/
 
 ***
 
