@@ -8,14 +8,14 @@
      * Ctrl + Shift + ESCで「タスクマネージャ」を起動
      * 「パフォーマンス」タブを選択 →「CPU」をクリック
      * 「仮想化：有効」となっていればOK
-     * 仮想化機能がOFFになっている場合、BIOSの設定を変更するか、あるいは、VirtualBox 5.2 と MateriApps LIVE! 2.5 (32bit版)の組み合わせ利用
+     * 仮想化機能がOFFになっている場合、BIOSの設定を変更するか、あるいは、VirtualBox 5.2 と MateriApps LIVE! 2.5 (32bit版)の組み合わせを利用
 
 * 必要なファイルのダウンロード
   * macOS、Windows (仮想化機能ON)の場合
       * MateriApps LIVE! 3.0 1式 2.56GB (VirtualBox 6.1, MateriApps LVIE! 3.0 (64bit), setup.pdf 他)
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.0/MateriAppsLive-3.0-dist.zip あるいは
           * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTTdrc5I4g9J5rcg?e=HRRSyO
-  * Windowsで仮想化機能OFFの場合
+  * Windows (仮想化機能OFF)の場合
       * MateriApps LIVE! 2.5 1式 2.50GB (VirtualBox 5.2, MateriApps LVIE! 2.5 (32bit), setup.pdf 他) (BIOSの設定のため64bit版が動かない人用)
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-2.5/MateriAppsLive-2.5-i386-dist.zip あるいは
           * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTNgB_dwWTO1mkZG?e=ZpQvCW
@@ -24,11 +24,11 @@
       * English: https://
 
 * VirtualBoxのインストール
-  * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgを開いてインストールを行う
-  * macOSではOSのセキュリティー、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
+  * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgをダブルクリックしてインストールを実行する
+  * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
 
 * Web会議システム: Webex Meetingsの動作確認
-  * 講習者受講者あてに届いているメールを参照して、講習会前日までにWebex Meetingsの動作確認を行ってください
+  * 講習者受講者あてに届いているメールを参照して、講習会前日までにWebex Meetingsの動作確認を行う
 
 * Slackの設定
-  * 講習者受講者あてに届いているメールを参照して、講習会前日までにSlackの設定を行ってください
+  * 講習者受講者あてに届いているメールを参照して、講習会前日までにSlackの設定を行う
