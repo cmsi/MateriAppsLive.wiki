@@ -4,11 +4,11 @@
 
 * PCの確認
   * Windows, macOS, Linuxなど, VirtualBoxが動作するx86 PCが必要
-  * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する(参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2)
+  * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
      * Ctrl + Shift + ESCで「タスクマネージャ」を起動
      * 「パフォーマンス」タブを選択 →「CPU」をクリック
      * 「仮想化：有効」となっていればOK
-     * 仮想化機能がOFFになっている場合、BIOSの設定を変更するか、あるいは、VirtualBox 5.2 と MateriApps LIVE! 2.5 (32bit版)の組み合わせを利用
+     * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更するか、あるいは、VirtualBox 5.2 と MateriApps LIVE! 2.5 (32bit版)の組み合わせを利用
 
 * 必要なファイルのダウンロード
   * macOS、Windows (仮想化機能ON)の場合
