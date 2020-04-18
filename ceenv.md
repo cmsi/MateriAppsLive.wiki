@@ -20,7 +20,7 @@
 
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ (110-130MB)
 * [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ (1.5GB)
-* [vbconfig.bat](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.bat) (Windows用) あるいは [vbconfig.command](https://github.com/cmsi/MateriAppsLive/blob/master/ova/vbconfig.command) (macOS用): VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト (100B)
+* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat) (Windows用) あるいは [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) (macOS用): VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト (100B)
 
 ## セットアップ
 
