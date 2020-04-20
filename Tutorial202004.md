@@ -19,9 +19,6 @@
       * MateriApps LIVE! 2.5 1式 2.50GB (VirtualBox 5.2, MateriApps LVIE! 2.5 (32bit), setup.pdf 他) (BIOSの設定のため64bit版が動かない人用)
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-2.5/MateriAppsLive-2.5-i386-dist.zip あるいは
           * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTNgB_dwWTO1mkZG?e=ZpQvCW
-  * Quantum ESPRESSO講習資料
-      * 日本語: https://
-      * English: https://
 
 * VirtualBoxのインストール
   * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgをダブルクリックしてインストールを実行する
@@ -32,3 +29,10 @@
 
 * Slackの設定
   * 講習者受講者あてに届いているメールを参照して、講習会前日までにSlackの設定を行う
+
+## 講習会資料
+
+* 「MateriApps LIVE!の設定/How to setup MateriApps LIVE!」 (setup.pdf/setup-en.pdf): ダウンロードしたzipファイル(MateriApps LIVE! 一式)に含まれています。Slackの```#general```チャンネルでも配布
+* 「Quantum ESPRESSO講習資料」: 準備中
+* 「物質科学シミュレーションのポータルサイト MateriApps」: 第一原理計算アプリケーションの選び方についての参考資料。Slackの```#general```チャンネルで配布(第三者への再配布は厳禁)
+
