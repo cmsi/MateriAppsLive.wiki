@@ -21,6 +21,7 @@
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ (110-130MB)
 * [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ (1.5GB)
 * [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat) (Windows用) あるいは [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) (macOS用): VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト (100B)
+* 32bit版 Windowsの場合には、[VirtualBox-5.2.\*-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads)と[ceenv-\*-i386.ova](https://sourceforge.net/projects/ceenv/files)をダウンロードしてください
 
 ## セットアップ
 
