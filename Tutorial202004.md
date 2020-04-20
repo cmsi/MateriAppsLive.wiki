@@ -28,7 +28,8 @@
   * 講習者受講者あてに届いているメールを参照して、講習会前日までにWebex Meetingsの動作確認を行う
 
 * Slackの設定
-  * 講習者受講者あてに届いているメールを参照して、講習会前日までにSlackの設定を行う
+  * 以下のリンク先よりダウンロードできる資料を参照して、講習会前日までにSlackの設定を行う
+https://www.dropbox.com/s/v7ftdrlpq4qkzgf/How_to_use_Slack.pdf?dl=0
 
 ## 講習会資料
 
