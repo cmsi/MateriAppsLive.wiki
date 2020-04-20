@@ -35,6 +35,6 @@
 * 「MateriApps LIVE!の設定/How to setup MateriApps LIVE!」 (setup.pdf/setup-en.pdf): ダウンロードしたzipファイル(MateriApps LIVE! 一式)に含まれています。Slackの```#general```チャンネルでも配布
 * 「Quantum ESPRESSO講習会資料」:
   * 日本語 https://www.dropbox.com/s/rc7h9ic20amytlt/QuantumESPRESSO20200423.pdf?dl=0
-  * 英語 Engligh: https://www.dropbox.com/s/jhi0dqhn8u8rciy/QuantumESPRESSO20200423en.pdf?dl=0
+  * 英語 https://www.dropbox.com/s/jhi0dqhn8u8rciy/QuantumESPRESSO20200423en.pdf?dl=0
 * 「物質科学シミュレーションのポータルサイト MateriApps」: 第一原理計算アプリケーションの選び方についての参考資料。Slackの```#general```チャンネルで配布(第三者への再配布は厳禁)
 
