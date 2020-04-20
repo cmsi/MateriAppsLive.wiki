@@ -10,7 +10,7 @@
 * <a name="virtualbox"></a>VirtualBox関連
   * <a name="virtualbox-1"></a>macOSで、VirtualBoxへのMateriApps LIVE!のインポートは成功するが、その後MateriApps LIVE!を起動しようとすると、「Kernel driver not installed」というエラーが表示されて、起動しない
 
-    macOSのセキュリティー機能により、VirtualBoxが正しくインストールできていないことが原因。「システム環境設定」の「セキュリティーとプライバシー」を開くと、Oracleのソフトウェアがブロックされているので、「許可」した後、VirtualBoxを再インストールする。
+    macOSのセキュリティー機能により、VirtualBoxが正しくインストールできていないことが原因。「システム環境設定」の「セキュリティーとプライバシー」を開くと、Oracleのソフトウェアがブロックされているので、「許可」した後VirtualBoxを再インストールする。
     参考: https://apple.stackexchange.com/questions/300510/virtualbox-5-1-8-installation-didnt-install-kernel-extensions-how-do-i-fix-thi
 
   * <a name="virtualbox-2"></a>WindowsでVirtualBoxにMateriApps LIVE!をインポートして起動しようとすると、「ホストマシンの仮想化支援機能(VT-x/AMD-V)が使用できません。64ビットゲストOSは64ビットCPUを検出できず、起動できません。」というエラーがでる
