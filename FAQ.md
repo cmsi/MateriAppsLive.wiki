@@ -13,22 +13,24 @@
     macOSのセキュリティー機能により、VirtualBoxが正しくインストールできていないことが原因。「システム環境設定」の「セキュリティーとプライバシー」を開くと、Oracleのソフトウェアがブロックされているので、「許可」した後、VirtualBoxを再インストールする。
     参考: https://apple.stackexchange.com/questions/300510/virtualbox-5-1-8-installation-didnt-install-kernel-extensions-how-do-i-fix-thi
 
-  * <a name="virtualbox-2"></a>WindowsでVirtualBoxにMateriApps LIVE!をインポートして起動しようとすると、
-
-    > ホストマシンの仮想化支援機能(VT-x/AMD-V)が使用できません。
-    > 64ビットゲストOSは64ビットCPUを検出できず、起動できません。
-
-    というエラーがでる
+  * <a name="virtualbox-2"></a>WindowsでVirtualBoxにMateriApps LIVE!をインポートして起動しようとすると、「ホストマシンの仮想化支援機能(VT-x/AMD-V)が使用できません。64ビットゲストOSは64ビットCPUを検出できず、起動できません。」というエラーがでる
 
     BIOSでCPUの仮想化機能がオフになっていることが原因。起動時にBIOSの設定画面を開き、「Intel(R) Virtualization Technology（Intel-VT）」のような項目をオンにする。(BIOS画面の開き方は機種によってことなるので注意)
 
-    * 仮想化機能の設定を確認する方法
-      * Ctrl + Shift + ESCで「タスクマネージャ」を起動
-      * 「パフォーマンス」タブを選択 →「CPU」をクリック
-      * 「仮想化：有効」となっていればOK
-
-    * Lenovo ThinkPadでのBIOSの設定変更の例: https://support.lenovo.com/se/ja/solutions/ht500006
+    * 仮想化機能の設定を確認する方法: Ctrl + Shift + ESCで「タスクマネージャ」を起動 →「パフォーマンス」タブを選択 →「CPU」をクリック →「仮想化：有効」となっていればOK
     * 機種ごとのBIOS設定画面の開き方: http://sos110.jpn.com/pc-trouble/solution/unavailable/not-work-windows/windows10/
+    * Lenovo ThinkPadでのBIOSの設定変更
+の例: https://support.lenovo.com/se/ja/solutions/ht500006
+
+  * <a name="virtualbox-3"></a>VirtualBox Guest Additionsをアップデートしたら、MateriApps LIVE!とホストOSとの間で、クリップボード共有や共有フォルダの機能が使えなくなった
+
+    VirtualBox 6.1.4/6.1.6に付属のVirtualBox Guest Additionsにはバグがあり、ホストとゲストの間で「クリップボードの共有」や「共有フォルダ」がうまく働かない。6.1.2に戻すには、VirtualBoxマネージャーでMateriApps LIVE!を一旦削除してインポートしなおす(MateriApps LIVE!内で作成したファイルは全て失われることに注意)、あるいは、LXTerminalで以下のコマンドを実行し、Guest Additions 6.1.2をインストールしなおす
+
+    ```
+    $ wget http://download.virtualbox.org/virtualbox/6.1.2/VBoxGuestAdditions_6.1.2.iso
+    $ sudo mount -o loop /home/user/VBoxGuestAdditions_6.1.2.iso /mnt
+    $ sh /mnt/autorun.sh
+    ```
 
 ***
 
