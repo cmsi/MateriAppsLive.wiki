@@ -32,6 +32,8 @@
     $ sh /mnt/autorun.sh
     ```
 
+    (2行目と3行目の実行時にはパスワードを訊かれるので、```live```と入力する)
+
 ***
 
 * <a name="login"></a>Login and Logout / ログイン・ログアウト
