@@ -29,6 +29,7 @@
    VERSION=2.2.7
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
+   vagrant plugin install vagrant-vbguest
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
@@ -58,6 +59,7 @@
    ```sh
    VERSION=2.2.7
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
+   vagrant plugin install vagrant-vbguest
    ```
 
 1. Packer のインストール
