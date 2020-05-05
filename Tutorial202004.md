@@ -16,9 +16,9 @@
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.0/MateriAppsLive-3.0-dist.zip あるいは
           * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTTdrc5I4g9J5rcg?e=HRRSyO
   * Windows (仮想化機能OFF)の場合
-      * MateriApps LIVE! 3.0 1式 2.50GB (VirtualBox 5.2, MateriApps LVIE! 3.0 (32bit), setup.pdf 他) (BIOSの設定のため64bit版が動かない人用)
+      * MateriApps LIVE! 3.0 1式 2.24GB (VirtualBox 5.2, MateriApps LVIE! 3.0 (32bit), setup.pdf 他) (BIOSの設定のため64bit版が動かない人用)
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.0/MateriAppsLive-3.0-i386-dist.zip あるいは
-          * OneDrive: xxxx
+          * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTZ3o0dfUHdJbbHU?e=CjTs16
 
 * VirtualBoxのインストール
   * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgをダブルクリックしてインストールを実行する
