@@ -26,6 +26,16 @@
   * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgをダブルクリックしてインストールを実行する
   * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
 
+* MateriApps LIVE!のインポート
+  * 配布ファイルに含まれているMateriAppsLive-3.0-amd64.ova (32bit版を使う場合はMateriAppsLive-3.0-i386.ova)をダブルクリック
+  * VirtualBoxが起動してインポート画面が開くので「インポート」ボタンを押す
+  * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-3.0が表示されていることを確認する
+
+* MateriApps LIVE!の起動
+  * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-3.0を選択し「起動」
+  * 新しいウィンドウが開き、MateriApps LIVE!が起動する
+  * MateriApps LIVE!へのログイン、ターミナルの立ち上げ、キーボードの設定、ファイル共有等についてはsetup.pdfを参照
+
 * Web会議システム: Webex Meetings/Zoomの動作確認
   * 講習者受講者あてに届いているメールを参照して、講習会前日までにWebex Meetings (あるいはZoom)の動作確認を行う
 
