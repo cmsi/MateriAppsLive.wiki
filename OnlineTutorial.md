@@ -33,8 +33,10 @@
 
 * MateriApps LIVE!の起動
   * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-3.0を選択し「起動」
-  * 新しいウィンドウが開き、MateriApps LIVE!が起動する
-  * MateriApps LIVE!へのログイン、ターミナルの立ち上げ、キーボードの設定、ファイル共有等についてはsetup.pdfを参照
+  * 新しいウィンドウが開き、MateriApps LIVE!が起動
+  * ユーザ名: user パスワード: live でログインする
+  * スタートメニュー → System Tools → LXTerminalでターミナルが立ち上がる
+  * キーボードの設定、ファイル共有等についてはsetup.pdfを参照
 
 * Web会議システム: Webex Meetings/Zoomの動作確認
   * 講習者受講者あてに届いているメールを参照して、講習会前日までにWebex Meetings (あるいはZoom)の動作確認を行う
