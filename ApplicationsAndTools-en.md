@@ -179,7 +179,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * Wannier90
 
-   program for generating maximally-localized Wannier functions from results of first-principles calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/689)]
+  A program for generating maximally-localized Wannier functions from results of first-principles calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/689)]
 
 * XCrySDen
 
