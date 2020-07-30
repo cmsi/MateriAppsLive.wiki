@@ -133,6 +133,10 @@
 
   密度汎関数理論に基づく第一原理計算アプリケーション(DFTコード)の入力ファイル作成の補助ツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/215)]
 
+* CIF2Cell
+
+  CIF形式の結晶構造のデータファイルから第一原理計算アプリのインプットファイルの結晶構造部分を生成するツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/2490)]
+
 * OpenDX
 
   オープンソースの可視化ツール... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/525)]
@@ -172,6 +176,10 @@
   タンパク質、核酸、脂質二重層などの生体系のモデリング、可視化、解析のためのソフトウェア... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/724)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
   
   注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています。[VMD 公式ページ](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD)からユーザ登録を行い、ユーザ名とパスワードを設定した上で、自動インストールスクリプト(vmd-setup)を起動してください
+
+* Wannier90
+
+  第一原理計算アプリケーションの計算結果から最局在ワニエ関数(MLWF)を求めるプログラム... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/687)]
 
 * XCrySDen
 
