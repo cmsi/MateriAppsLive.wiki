@@ -134,6 +134,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A tool for producing input files of various applications for density functional theory (DFT) calculations... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/220)]
 
+* CIF2Cell
+
+  CIF2Cell is a tool to generate a crystal structure part of an input file of first-principles calculation software... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/2491)]
+
 * OpenDX
 
   An open-source visualization tool... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/530)]
@@ -172,6 +176,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
   An open-source application for modeling, visualization, and analysis of biomolecule systems such as proteins, nuclear acids, and lipid bilayers... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/728)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/VMD)]
   
   N.B. MateriApps LIVE! contains a setup tool for installing VMD automatically. Please register yourself at [VMD official web site](http://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) and set your username and password before executing the automatic installer (vmd-setup).
+
+* Wannier90
+
+   program for generating maximally-localized Wannier functions from results of first-principles calculation... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/689)]
 
 * XCrySDen
 
