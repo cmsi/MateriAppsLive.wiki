@@ -3,7 +3,7 @@
 ## バージョン
 
 - VirtualBox 5.2.44 (Linux & macOS: 32bit版サポートのため、しばらくはversion 6ではなく5も使う)
-- VirtualBox 6.1.12 (macOS
+- VirtualBox 6.1.12 (macOS)
 - Vagrant 2.2.9
 - Packer 1.6.0
 - バージョン確認
