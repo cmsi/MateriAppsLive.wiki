@@ -53,12 +53,12 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     * click CD-ROM icon at the bottom of the virtual machine window frame, select “Choose disk image ...", and select the ISO image file
     * contents of ISO image file are accessible via /media/cdrom0
 * File sharing between host OS and virtual machine
-    * shutdown the virtual machine (ceenv) if it is running
+    * shutdown the virtual machine (ceenv), if it is running
     * choose ceenv-* in VirtualBox Manager window, then “Settings”
     * open “Shared Folders” tab and click “+” on the right
     * click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
     * check “Auto-mount” box and press “OK”.  Then press “OK” again
-    * the folder specified above can be accessed as /media/sf_... after starting the virtual machine
+    * the folder specified above can be accessed as /media/sf_... after restarting the virtual machine
 * Connect a USB stick memory to ceenv
     * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
 
