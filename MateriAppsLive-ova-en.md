@@ -25,8 +25,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image (64bit version)
 * [README-en.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova-en) : About MateriApps LIVE! VirtualBox Edition
 * [setup-en.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup-en.pdf) : How to setup MateriApps LIVE!
-* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat), [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) : Scripts for disabling noisy popup menus in VirtualBox
-* MD5SUM : Checksum
+* MD5SUM : Checksums
 * In addition, sample files (* .tar.gz, * .zip, * .iso, etc.) used for hands-on sessions are included
 
 ## How to setup MateriApps LIVE!
@@ -37,15 +36,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 2. Starts VirtualBox Installer and install VirtualBox software.
 3. Starts VirtualBox by double clicking MateriAppsLive-\*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
-4. Disable noisy popup menus in VirtualBox
-   * Windows: double click vbconfig.bat
-   * maxOS: double click vbconfig.command or execute the following in the Terminal.
-     ```
-     sh vbconfig.command
-     ```
-   * To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
-5. Choose "MateriAppsLive" on Oracle VM VirtualBox Manager panel and click "Start" button.
-6. Login to MateriApps LIVE! by using the following username and password
+4. Choose "MateriAppsLive" on Oracle VM VirtualBox Manager panel and click "Start" button.
+5. Login to MateriApps LIVE! by using the following username and password
     * Login(user name): `user`
     * Password: `live`
 
@@ -56,11 +48,12 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     2. contents of ISO image file are accessible via /media/cdrom0
 
 2. Setting: file sharing between host OS and virtual machine
-    1. choose MateriAppsLive-* in VirtualBox Manager window, and press “Settings”
-    2. open “Shared Folders” tab and click “+” on the right
-    3. click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
-    4. check “Auto-mount” box and press “OK”.  Then press “OK” again
-    5. the folder specified above can be accessed as /media/sf_... after rebooting  the virtual machine
+    1. shutdown the virtual machine (ceenv), if it is running
+    2. choose MateriAppsLive-* in VirtualBox Manager window, and press “Settings”
+    3. open “Shared Folders” tab and click “+” on the right
+    4. click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
+    5. check “Auto-mount” box and press “OK”.  Then press “OK” again
+    5. the folder specified above can be accessed as /media/sf_... after restarting the virtual machine
 
 3. Connect a USB stick memory to MateriApps LIVE!
     * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
