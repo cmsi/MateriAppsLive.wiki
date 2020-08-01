@@ -24,15 +24,9 @@
 
   * <a name="virtualbox-3"></a>VirtualBox Guest Additionsをアップデートしたら、MateriApps LIVE!とホストOSとの間で、クリップボード共有や共有フォルダの機能が使えなくなった
 
-    VirtualBox 6.1.4/6.1.6に付属のVirtualBox Guest Additionsにはバグがあり、ホストとゲストの間で「クリップボードの共有」や「共有フォルダ」がうまく働かない。6.1.2に戻すには、VirtualBoxマネージャーでMateriApps LIVE!を一旦削除してインポートしなおす(MateriApps LIVE!内で作成したファイルは全て失われることに注意)、あるいは、LXTerminalで以下のコマンドを実行し、Guest Additions 6.1.2をインストールしなおす
+    VirtualBox 6.1.4/6.1.6に付属のVirtualBox Guest Additionsにはバグがあり、ホストとゲストの間で「クリップボードの共有」や「共有フォルダ」がうまく働かない
 
-    ```
-    $ wget http://download.virtualbox.org/virtualbox/6.1.2/VBoxGuestAdditions_6.1.2.iso
-    $ sudo mount -o loop /home/user/VBoxGuestAdditions_6.1.2.iso /mnt
-    $ sh /mnt/autorun.sh
-    ```
-
-    (2行目と3行目の実行時にはパスワードを訊かれるので、```live```と入力する)
+    [2020/08/01 更新] VirtualBox 6.1.12 付属のVirtualBox Guest Additionsではクリップボード共有、共有フォルダともに正常動作することを確認
 
 ***
 
