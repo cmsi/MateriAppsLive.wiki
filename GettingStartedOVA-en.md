@@ -1,4 +1,4 @@
-# How to start MateriApps LIVE! VirtualBox Edition
+# How to start MateriApps LIVE!
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA)\]
 
