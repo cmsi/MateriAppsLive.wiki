@@ -20,18 +20,13 @@
 
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ (110-130MB)
 * [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ (1.5GB)
-* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat) (Windows用) あるいは [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) (macOS用): VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト (100B)
-* 32bit版 Windowsの場合には、[VirtualBox-5.2.\*-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads)と[ceenv-\*-i386.ova](https://sourceforge.net/projects/ceenv/files)をダウンロードしてください
+* 32bit版 Windowsの場合には、[VirtualBox-5.2.\*-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2)と[ceenv-\*-i386.ova](https://sourceforge.net/projects/ceenv/files)をダウンロードしてください
 
 ## セットアップ
 
 1. 上記のファイルをダウンロード
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
 1. ceenv-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
-1. VirutalBoxの不要なポップアップメッセージを非表示にする
-   * Windows: vbconfig.bat をダブルクリック
-   * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで ```sh vbconfig.command``` を実行
-   * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
 
 ## スタート
 
@@ -57,11 +52,12 @@
   * 仮想マシンウインドウの枠の下にあるCD-ROMのアイコンをクリック、
   * 「Choose disk image...」を選択し、ISOイメージファイルを開く • ISOイメージファイルの中身が、/media/cdrom0 の下に見える
 * ホストOSと仮想マシン間のファイル共有
+  * 仮想マシンが走っている場合には終了する
   * VirtualBox マネージャー画面で ceenv-* を選択し「設定」
   * 「共有フォルダー」タブを開き、右側の「+」をクリック
   * 「フォルダーのパス」の右側の「v」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
   * 「自動マウント」をチェックし「OK」⇒ さらに「OK」
-  * 仮想マシンを再起動。上で選択したフォルダが、/media/sf_... の下に見える
+  * 仮想マシンを起動すると、上で選択したフォルダが、/media/sf_... の下に見える
 * USBメモリを仮想マシンに接続する
   * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
 
