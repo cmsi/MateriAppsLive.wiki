@@ -1,4 +1,4 @@
-MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessie, Ubuntu Xenial/Bionicにインストールする方法
+MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ubuntu (Focal/Bionic/Xenial)にインストールする方法
 ==================================================================================================
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
@@ -27,6 +27,7 @@ MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessie, Ubun
    * [materiapps-buster.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
    * [materiapps-stretch.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
    * [materiapps-jessie.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
+   * [materiapps-focal.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-focal.list): MateriApps LIVE! repository for Ubuntu 20 (focal)
    * [materiapps-bionic.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-bionic.list): MateriApps LIVE! repository for Ubuntu 18 (bionic)
    * [materiapps-xenial.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-xenial.list): MateriApps LIVE! repository for Ubuntu 16 (xenial)
 
@@ -38,7 +39,7 @@ MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessie, Ubun
 
 1. Debian パッケージのリストを更新
 
-   * Debian 10 (buster), Debian 9 (stretch), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
+   * Debian 10 (buster), Debian 9 (stretch), Ubuntu 20 (Focal), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
 
       ```sh
       sudo apt-get -o Acquire::AllowInsecureRepositories=true update
@@ -54,7 +55,7 @@ MateriAppsアプリケーションを通常のDebian Buster/Stretch/Jessie, Ubun
 
 1. MateriApps LIVE!のGPG公開鍵パッケージをインストール
 
-   * Debian 10 (buster), Debian 9 (stretch), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
+   * Debian 10 (buster), Debian 9 (stretch), Ubuntu20 (Focal), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
 
       ```sh
       sudo apt-get -y --allow-unauthenticated install materiapps-keyring
