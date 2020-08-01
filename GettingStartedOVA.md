@@ -1,4 +1,4 @@
-# MateriApps LIVE! VirtualBox版の起動方法
+# MateriApps LIVE!の起動方法
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedOVA-en)/日本語\]
 
