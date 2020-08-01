@@ -20,17 +20,14 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * [VirtualBox-*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows) or [VirtualBox-*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS): VirtualBox installer (110-130MB)
 * [ceenv-*-amd64.ova](https://sourceforge.net/projects/ceenv/files): ceenv virtual disk image (1.5GB)
-* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat) (for Windows) or [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) (for macOS): Script to hide unnecessary popup menus in VirtualBox (100B)
+* If you are using a 32bit version of Windows, download [VirtualBox-5.2.*-*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) and [ceenv-*-i386.ova](https://sourceforge.net/projects/ceenv/files).
+
 
 ## How to setup ceenv
 
 1. Download filed listed above.
 1. Start VirtualBox Installer and install VirtualBox software.
 1. Start VirtualBox by double clicking ceenv-*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
-1. Disable noisy popup menus in VirtualBox
-   * Windows: double click vbconfig.bat
-   * maxOS: double click vbconfig.command or execute ```sh vbconfig.command``` in the Terminal.
-   * To enable popups again, choose "Reset All Warnings" from "Help" menu in VirtualBox.
 
 ## How to start ceenv
 
@@ -56,11 +53,12 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     * click CD-ROM icon at the bottom of the virtual machine window frame, select “Choose disk image ...", and select the ISO image file
     * contents of ISO image file are accessible via /media/cdrom0
 * File sharing between host OS and virtual machine
+    * shutdown the virtual machine (ceenv) if it is running
     * choose ceenv-* in VirtualBox Manager window, then “Settings”
     * open “Shared Folders” tab and click “+” on the right
     * click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
     * check “Auto-mount” box and press “OK”.  Then press “OK” again
-    * the folder specified above can be accessed as /media/sf_… after rebooting  the virtual machine
+    * the folder specified above can be accessed as /media/sf_... after starting the virtual machine
 * Connect a USB stick memory to ceenv
     * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
 
