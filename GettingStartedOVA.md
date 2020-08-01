@@ -9,7 +9,6 @@
 * [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ
 * [README.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova) : MateriApps LIVE! VirtualBox版について
 * [setup.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup.pdf) : MateriApps LIVE!の設定
-* [vbconfig.bat](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.bat), [vbconfig.command](https://sourceforge.net/projects/materiappslive/files/Debian/scripts/vbconfig.command) : VirtualBox で不要なポップアップメニューを非表示にするためのスクリプト
 * MD5SUM : チェックサム
 * その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれています
 
@@ -21,13 +20,6 @@
 
 2. VirtualBoxインストーラを起動し、VirtualBoxをインストール
 3. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
-4. VirutalBoxの不要なポップアップメッセージを非表示にする
-   * Windows: USBメモリからコピーした vbconfig.bat をダブルクリック
-   * macOS: vbconfig.command をダブルクリック 。あるいはターミナルで以下を実行
-     ```
-     sh vbconfig.command
-     ```
-   * ポップアップを再度表示するには、VirtualBoxの「ヘルプ」メニューから「Reset All Warnings」
 5. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
 6. ログイン画面で以下の内容を入力してログイン
     * Login(ユーザ名): `user`
@@ -40,11 +32,12 @@
     2. ISOイメージファイルの中身が、/media/cdrom0 の下に見える
 
 2. ホストOSと仮想マシン間のファイル共有
-    1. VirtualBox マネージャー画面で MateriAppsLive-* を選択し「設定」
-    2. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
-    3. 「フォルダーのパス」の右側の「ｖ」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
-    4. 「自動マウント」をチェックし「OK」⇒ さらに「OK」
-    5. 仮想マシンを再起動すると、上で選択したフォルダが、/media/sf_... の下に見える
+    1. 仮想マシンが走っている場合には終了する
+    2. VirtualBox マネージャー画面で MateriAppsLive-* を選択し「設定」
+    3. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
+    4. 「フォルダーのパス」の右側の「ｖ」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
+    5. 「自動マウント」をチェックし「OK」⇒ さらに「OK」
+    6. 仮想マシンを起動すると、上で選択したフォルダが、/media/sf_... の下に見える
 
 3. USBメモリを仮想マシンに接続する
     * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
