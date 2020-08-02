@@ -48,7 +48,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     2. contents of ISO image file are accessible via /media/cdrom0
 
 2. Setting: file sharing between host OS and virtual machine
-    1. shutdown the virtual machine (ceenv), if it is running
+    1. shutdown the virtual machine, if it is running
     2. choose MateriAppsLive-* in VirtualBox Manager window, and press “Settings”
     3. open “Shared Folders” tab and click “+” on the right
     4. click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
