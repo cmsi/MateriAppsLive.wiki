@@ -3,7 +3,7 @@
 このページでは、Web上で公開されている物質科学シミュレーションのチュートリアル資料をまとめています。
 これらのチュートリアルは全て、MateriApps LIVE!で実行することができます。
 
-## MateriApps LIVE!講習会 (2020-04-23/05-14/06-18)
+## MateriApps LIVE!講習会 (2020-04-23/05-14/06-18/08-06)
 
 * [OnlineTutorial](OnlineTutorial) Web講習会(オンラインチュートリアル)のための準備
 * [Tutorial202004](Tutorial202004)
