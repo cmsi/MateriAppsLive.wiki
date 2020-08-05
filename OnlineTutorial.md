@@ -15,11 +15,11 @@
 * 必要なファイルのダウンロード
   * macOS、Windows (仮想化機能ON)の場合
       * MateriApps LIVE! 3.1 1式 2.70GB (VirtualBox 6.1, MateriApps LVIE! 3.1 (64bit), setup.pdf 他)
-          * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTqFPk1eYhiczL1E?e=KRj6g0 あるいは
+          * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTqFPk1eYhiczL1E あるいは
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.1/MateriAppsLive-3.1-amd64-dist.zip
   * Windows (仮想化機能OFF)の場合
       * MateriApps LIVE! 3.1 1式 2.54GB (VirtualBox 5.2, MateriApps LVIE! 3.1 (32bit), setup.pdf 他) (BIOSの設定のため64bit版が動かない人用)
-          * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTlLQCT4B53olGU4?e=cfPfle あるいは
+          * OneDrive: https://1drv.ms/u/s!Aiwat40kj6WroTlLQCT4B53olGU4 あるいは
           * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.1/MateriAppsLive-3.1-i386-dist.zip
 
 * VirtualBoxのインストール
