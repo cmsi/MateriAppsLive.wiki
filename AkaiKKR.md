@@ -10,7 +10,7 @@
 
 ## サンプルファイル
 
-* /usr/share/machkkr/in
+* /usr/share/akaikkr/in
 
 ## AkaiKKR の実行方法
 
