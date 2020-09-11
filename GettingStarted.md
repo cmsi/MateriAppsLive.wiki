@@ -18,7 +18,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [Octa](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -190,9 +190,27 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
 より詳しい情報は、[MateriApps mVMCページ](https://ma.issp.u-tokyo.ac.jp/app/81)をご覧ください.
 
+### <a name="octa"></a>Octa
+
+1. チュートリアル: /usr/share/octa/tutorial にサンプルファイルが格納されています.
+2. サンプルの実行: Sushiによるポリマーブレンドの界面の計算
+
+   1. インプットのコピーとSushiの実行
+
+           cp /usr/share/octa/tutorial/sushi/Input/interface_uin.udf .
+           sushi -Iinterface_uin.udf
+
+   2. Gourmetによるグラフの描画
+
+           gourmet interface_uot.pdf
+
+      一番下のスライドバーを動かし、stepを1に変更する。SUSHIOutputフォルダを右クリックし、「Plot 1D field...」を選択。パラメータパネルが現れるので「OK」をクリックする
+
+より詳しい情報は、[MateriApps Octaページ](https://ma.issp.u-tokyo.ac.jp/app/436)をご覧ください.
+
 ### <a name="openmx"></a>OpenMX
 
-1. チュートリアル: /usr/share/openmx/work にサンプルファイルが格納されています。
+1. チュートリアル: /usr/share/openmx/work にサンプルファイルが格納されています.
 2. 実行例
 
    1. 実行用ディレクトリの作成とインプットのコピー
