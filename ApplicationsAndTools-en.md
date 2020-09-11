@@ -82,7 +82,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   OCTA is an integrated simulation system for soft materials developed by the joint project of industry and academia... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/446)]
 
-  N.B. Please read ["Software License Agreement"](https://github.com/cmsi/ma-octa/blob/master/debian/copyright) (/usr/share/doc/octa/License_jp.txt.gz) for terms of use.
+  N.B. Please read ["Software License Agreement"](https://github.com/cmsi/ma-octa/blob/master/debian/copyright) (/usr/share/doc/octa/License_jp.txt.gz) for terms of use. In addition, registration to [OCTA BBS](http://49.212.191.63/phpBB/) (free of charge) is highly recommended.
 
 ### Strongly correlated systems/effective model calculation
 * ALPS
