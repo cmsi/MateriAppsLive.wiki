@@ -77,6 +77,12 @@
 
   オープンソースの汎用古典分子動力学アプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/596)]
 
+* OCTA
+
+  経済産業省の提案による産学連携プロジェクトで開発されたソフトマテリアルに対する統合的なシミュレータ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/436)]
+
+  注意事項: 利用条件については「ソフトウェア使用許諾」(/usr/share/doc/octa/License_jp.txt.gz)をご覧ください
+
 ### 強相関系・有効模型計算
 * ALPS
 
@@ -119,14 +125,6 @@
 * TRIQS/CTHYB
 
   連続時間量子モンテカルロ法によるオープンソースの不純物問題ソルバー... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/481)]
-
-### 連続体シミュレーション
-
-* OCTA
-
-  経済産業省の提案による産学連携プロジェクトで開発されたソフトマテリアルに対する統合的なシミュレータ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/436)]
-
-  注意事項: 利用条件については「ソフトウェア使用許諾」(/usr/share/doc/octa/License_jp.txt.gz)をご覧ください
 
 ### 可視化・モデリング・データ解析・補助ツール
 * Avogadro
