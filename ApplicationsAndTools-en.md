@@ -78,6 +78,12 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A general-purpose open-source application for classical molecular dynamics simulation, distributed under the GPL license... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/613)]
 
+* OCTA
+
+  OCTA is an integrated simulation system for soft materials developed by the joint project of industry and academia... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/446)]
+
+  N.B. Please read "Software License Agreement" (/usr/share/doc/octa/License_jp.txt.gz) for terms of use.
+
 ### Strongly correlated systems/effective model calculation
 * ALPS
 
