@@ -18,7 +18,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -186,6 +186,24 @@ For more detailed information, please look at [MateriApps LAMMPS Page](https://m
         vmc -s StdFace.def
 
 For more detailed information, please look at [MateriApps mVMC Page](https://ma.issp.u-tokyo.ac.jp/app/81).
+
+### <a name="octa"></a>OCTA
+
+1. Tutorials: Sample files are available in /usr/share/octa/tutorial
+2. Example: Sushi calculation of polymer blend interface
+
+   1. Copy an input file and execute Sushi
+
+           cp /usr/share/octa/tutorial/sushi/Input/interface_uin.udf .
+           sushi -Iinterface_uin.udf
+
+   2. Plot by using Gourmet
+
+           gourmet interface_uot.pdf
+
+      Move the slide bar at the bottom and change "Step" to 1. Right-click on the "SUSHIOutput" folder and select "Plot 1D field ...". Click "OK" in the parameter panel.
+
+For more detailed information, please look at [MateriApps OCTA Page](https://ma.issp.u-tokyo.ac.jp/en/app/446).
 
 ### <a name="openmx"></a>OpenMX
 
