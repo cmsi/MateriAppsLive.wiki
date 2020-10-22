@@ -18,7 +18,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [TeNeS](#tenes), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -286,6 +286,18 @@ http://loto.sourceforge.net/feram/ がホームページです．
    7. LUMO を表示したいときは, /usr/share/smash/visual/mo-view.pvsm を開いた後, anthracene-LUMO.vtk を開く
 
 より詳しい情報は MateriApp LIVE! wiki の「[SMASHの情報](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)」をご覧ください.
+
+### <a name="tenes"></a>TeNeS
+
+1. チュートリアル: /usr/share/tenes/1.1.0/sample にサンプルファイルが格納されています.
+2. サンプルの実行:
+
+        cp -rp /usr/share/tenes/1.1.0/sample .
+        cd sample/01_transverse_field_ising
+        python3 tutorial_example.py
+        python3 tutorial_read.py
+
+より詳しい情報は、[MateriApps TeNeSページ](https://ma.issp.u-tokyo.ac.jp/app/2290)をご覧ください.
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
