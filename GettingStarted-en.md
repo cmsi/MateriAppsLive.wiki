@@ -18,7 +18,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [TeNeS](#tenes), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -285,6 +285,18 @@ For more detailed information, please look at [MateriApps SALMON Page](https://m
    7. To display LUMO, open the anthracene-LUMO.vtk file after opening the /usr/share/smash/visual/mo-view.pvsm file.
 
 For more detailed information, please look at "[SMASH Information](https://github.com/cmsi/MateriAppsLive/wiki/SMASH)" in MateriApps LIVE! Wiki.
+
+### <a name="tenes"></a>TeNeS
+
+1. Tutorial: Sample files are available in /usr/share/tenes/1.1.0/sample.
+2. Example
+
+        cp -rp /usr/share/tenes/1.1.0/sample .
+        cd sample/01_transverse_field_ising
+        python3 tutorial_example.py
+        python3 tutorial_read.py
+
+For more detailed information, please look at [MateriApps TeNeS Page](https://ma.issp.u-tokyo.ac.jp/en/app/2291).
 
 ### <a name="xtapp"></a>xTAPP & TAPIOCA
 
