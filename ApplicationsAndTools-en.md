@@ -123,6 +123,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   N.B. Execute binaries are installed as vmc and vmcdry. Pre/Postprocess tools (greenr2k, respack2wan90.py, UHF, and wout2geom.sh) are installed in /usr/share/mvmc/tool.
 
+* TeNeS
+
+  A solver program for two dimensional quantum lattice model based on a projected entangled pair state wavefunction... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/2291)]
+
 * TRIQS/CTHYB
 
   An open-source solver for the impurity problem based on the continuous-time quantum Monte Carlo method... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/482)]
@@ -195,8 +199,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 * Debian GNU/Linux basic system (including LXDE desktop)
 * Editors
-    * emacs, nano, vim
+    * mousepad, nano, vim, emacs
 * Development tools
     * gcc, g++, gfortran, python2/3, cmake, git, etc
 * Libraries
-    * 	blas, boost, eigen3, hdf5, lapack, spglib, etc
+    * blas, boost, eigen3, hdf5, lapack, spglib, etc
