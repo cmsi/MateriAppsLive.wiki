@@ -122,6 +122,10 @@
 
   注意事項: 実行バイナリはvmc, vmcdryという名前でインストールされています。前処理・後処理用のツール(greenr2k, respack2wan90.py, UHF, wout2geom.sh)は/usr/share/mvmc/toolにインストールされています
 
+* TeNeS
+
+  テンソルネットワーク法、特にPEPS 波動関数状態と角転送行列くりこみ群法を用いた、二次元量子格子模型の基底状態ソルバー... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/2290)]
+
 * TRIQS/CTHYB
 
   連続時間量子モンテカルロ法によるオープンソースの不純物問題ソルバー... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/481)]
@@ -195,7 +199,7 @@
 
 * Debian GNU/Linux基本システム(含LXDEデスクトップ)
 * エディタ
-    * emacs, nano, vim
+    * mousepad, nano, vim, emacs
 * 開発ツール
     * gcc, g++, gfortran, python2/3, cmake, git, 他
 * ライブラリ
