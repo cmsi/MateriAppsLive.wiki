@@ -13,10 +13,9 @@
      * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
 
 * 必要なファイルのダウンロード
-  * macOS、Windows (仮想化機能ON)の場合
-      * MateriApps LIVE! 3.2 1式 3.01GB (VirtualBox 6.1, MateriApps LVIE! 3.2, setup.pdf 他)
-          * DropBox: https://www.dropbox.com/s/ic1qv3afe9f3sdb/MateriAppsLive-3.2-amd64.zip?dl=0 あるいは
-          * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.2/MateriAppsLive-3.2-amd64.zip/download
+  * MateriApps LIVE! 3.2 1式 3.01GB (VirtualBox 6.1, MateriApps LVIE! 3.2, setup.pdf 他)
+     * DropBox: https://www.dropbox.com/s/ic1qv3afe9f3sdb/MateriAppsLive-3.2-amd64.zip?dl=0 あるいは
+     * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.2/MateriAppsLive-3.2-amd64.zip/download
 
 * VirtualBoxのインストール
   * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgをダブルクリックしてインストールを実行する
