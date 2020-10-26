@@ -14,7 +14,7 @@
 
 * 必要なファイルのダウンロード
   * macOS、Windows (仮想化機能ON)の場合
-      * MateriApps LIVE! 3.2 1式 2.82GB (VirtualBox 6.1, MateriApps LVIE! 3.2, setup.pdf 他)
+      * MateriApps LIVE! 3.2 1式 3.01GB (VirtualBox 6.1, MateriApps LVIE! 3.2, setup.pdf 他)
           * DropBox: あるいは
           * SourceForge: 
 
