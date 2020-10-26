@@ -289,10 +289,10 @@ http://loto.sourceforge.net/feram/ がホームページです．
 
 ### <a name="tenes"></a>TeNeS
 
-1. チュートリアル: /usr/share/tenes/1.1.0/sample にサンプルファイルが格納されています.
+1. チュートリアル: /usr/share/tenes/sample にサンプルファイルが格納されています.
 2. サンプルの実行:
 
-        cp -rp /usr/share/tenes/1.1.0/sample .
+        cp -rp /usr/share/tenes/sample .
         cd sample/01_transverse_field_ising
         python3 tutorial_example.py
         python3 tutorial_read.py
