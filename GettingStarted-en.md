@@ -288,10 +288,10 @@ For more detailed information, please look at "[SMASH Information](https://githu
 
 ### <a name="tenes"></a>TeNeS
 
-1. Tutorial: Sample files are available in /usr/share/tenes/1.1.0/sample.
+1. Tutorial: Sample files are available in /usr/share/tenes/sample.
 2. Example
 
-        cp -rp /usr/share/tenes/1.1.0/sample .
+        cp -rp /usr/share/tenes/sample .
         cd sample/01_transverse_field_ising
         python3 tutorial_example.py
         python3 tutorial_read.py
