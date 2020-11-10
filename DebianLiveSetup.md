@@ -3,8 +3,8 @@
 ## バージョン
 
 - VirtualBox 6.1.16
-- Vagrant 2.2.10
-- Packer 1.6.4
+- Vagrant 2.2.13
+- Packer 1.6.5
 - バージョン確認
   ```sh
   VBoxManage -v
@@ -25,14 +25,14 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.10
+   VERSION=2.2.13
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    vagrant plugin install vagrant-vbguest
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.6.4
+   VERSION=1.6.5
    wget -O $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
@@ -56,14 +56,14 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.10
+   VERSION=2.2.13
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    vagrant plugin install vagrant-vbguest
    ```
 
 1. Packer のインストール
    ```sh
-   VERSION=1.6.4
+   VERSION=1.6.5
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
