@@ -7,9 +7,7 @@
 - Packer 1.6.5
 - バージョン確認
   ```sh
-  VBoxManage -v
-  vagrant --version
-  packer --version
+  VBoxManage -v; vagrant --version; packer --version
   ```
 
 ## ディレクトリ構造
