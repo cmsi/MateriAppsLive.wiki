@@ -3,7 +3,7 @@
 ## バージョン
 
 - VirtualBox 6.1.16
-- Vagrant 2.2.13
+- Vagrant 2.2.14
 - Packer 1.6.5
 - バージョン確認
   ```sh
@@ -23,7 +23,7 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.13
+   VERSION=2.2.14
    wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    vagrant plugin install vagrant-vbguest
@@ -54,7 +54,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.13
+   VERSION=2.2.14
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    vagrant plugin install vagrant-vbguest
    ```
