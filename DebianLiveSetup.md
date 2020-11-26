@@ -24,14 +24,14 @@
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
    VERSION=2.2.14
-   wget -O $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
+   curl -L -o $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    vagrant plugin install vagrant-vbguest
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
    VERSION=1.6.5
-   wget -O $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
+   curl -L -o $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
    sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
@@ -45,8 +45,7 @@
 
 1. VirtualBox のインストール (参考資料: https://wiki.centos.org/HowTos/Virtualization/VirtualBox)
    ```sh
-   cd /etc/yum.repos.d
-   sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
+   sudo curl -L -o /etc/yum.repos.d/virtualbox.repo http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
    sudo yum -y install dkms
    sudo yum -y install VirtualBox-5.2
    sudo usermod -a -G vboxusers username
@@ -64,7 +63,7 @@
    VERSION=1.6.5
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
-   sudo wget https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
+   sudo curl -L -o packer_${VERSION}_linux_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
    sudo unzip packer_${VERSION}_linux_amd64.zip
    sudo rm -f packer_${VERSION}_linux_amd64.zip
    sudo rm -f /opt/packer
@@ -90,7 +89,7 @@
    ```sh
    cd $HOME/vagrant
    for j in debian8-amd64.json debian8-i386.json debian9-i386.json debian10-i386.json; do
-     wget -O $j https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
+     curl -L -o $j https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
    done
    ```
