@@ -88,7 +88,7 @@
 1. box の vagrant への取り込み
    ```sh
    cd $HOME/vagrant
-   for j in debian8-amd64.json debian8-i386.json debian9-i386.json debian10-i386.json; do
+   for j in debian9-amd64.json debian10-amd64.json; do
      curl -L -o $j https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
    done
@@ -126,7 +126,7 @@
 1. 仮想マシンの作成
    ```sh
    cd $HOME/vagrant
-   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
+   for m in madev9-amd64 madev10-amd64 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
      mkdir -p $m
      rm -f $m/Vagrantfile
      ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
@@ -136,7 +136,7 @@
 1. 仮想マシンの立ち上げとセットアップ
    ```sh
    cd $HOME/vagrant
-   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
+   for m in madev9-amd64 madev10-amd64 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
      (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh")
    done
    ```
@@ -144,7 +144,7 @@
 1. 仮想マシンの停止
    ```sh
    cd $HOME/vagrant
-   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
+   for m in madev9-amd64 madev10-amd64 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
      (cd $m && vagrant halt)
    done
    ```
@@ -152,7 +152,7 @@
 1. 仮想マシンの破棄
    ```sh
    cd $HOME/vagrant
-   for m in madev8-amd64 madev8-i386 madev9-amd64 madev9-i386 madev10-amd64 madev10-i386 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
+   for m in madev9-amd64 madev10-amd64 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
      (cd $m && vagrant destroy -f)
    done
 
