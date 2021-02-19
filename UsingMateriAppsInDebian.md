@@ -12,13 +12,37 @@ MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ub
 
 1. MateriAppsアプリケーション・ツールのインストール
 
-    1. AkaiKKRの例
-
-    ```sh
-    sudo apt-get install akaikkr
-    ```
-
-    ALPS (task-alps), BSA (bsa), DSQSS (dsqss), ERmod (ermod), Feram (feram), FermiSurfer (fermisurfer), GAMESS Setup Tool (gamess-setup), HPhi (hphi), LAMMPS (lammps), mVMC (mvmc), OPenMX (openmx), ParaView (paraview), Quantum ESPRESSO （quantum−espresso), RESPACK (respack), VESTA (vesta), VMD Setup Tool (vmd-setup), XCrysDen (xcrysden)などについても、同様に ```sudo apt-get install (パッケージ名)```でインストール可能
+    * Abinit: `sudo apt -y install abinit`
+    * AkaiKKR: `sudo apt -y install akaikkr`
+    * ALAMODE: `sudo apt -y install alamode`
+    * ALPS: `sudo apt -y install alps-applications alps-tutorials`
+    * ALPSCore: `sudo apt -y install libalpscore-dev`
+    * BSA: `sudo apt -y install bsa`
+    * C-Tools: `sudo apt -y install c-tools`
+    * CASINO (setup tool): `sudo apt -y install casino-setup`
+    * Conquest: `sudo apt -y install conquest`
+    * DCore: `sudo apt -y install triqs triqs-cthyb triqs-dfttools triqs-hubbardi dcore`
+    * DDMRG: `sudo apt -y install ddmrg`
+    * Feram: `sudo apt -y install feram`
+    * FermiSurfer: `sudo apt -y install fermisurfer`
+    * HPhi: `sudo apt -y install hphi`
+    * GAMESS (setup tool): `sudo apt -y install gamess-setup`
+    * Gromacs: `sudo apt -y install gromacs gromacs-data gromacs-openmpi`
+    * LAMMPS: `sudo apt -y install lammps lammps-data lammps-doc liblammps`
+    * mVMC: `sudo apt -y install mVMC`
+    * OCTA: `sudo apt -y install octa octa-data`
+    * OpenMX: `sudo apt -y install openmx openmx-data openmx-example`
+    * Ovito: `sudo apt -y install ovito`
+    * Quantum ESPRESSO: `sudo apt -y install quantum-espresso quantum-espresso-data`
+    * RESPACK: `sudo apt -y install respack`
+    * Salmon: `sudo apt -y install salmon`
+    * SMASH: `sudo apt -y install smash`
+    * Tapioca: `sudo apt -y install tapioca`
+    * TeNeS: `sudo apt -y install tenes`
+    * VESTA: `sudo apt -y install vesta`
+    * VMD (setup tool): `sudo apt -y install vmd-setup`
+    * Xcrysden: `sudo apt -y install xcrysden`
+    * XTAPP: `sudo apt -y install xtapp xtapp-ps xtapp-util`
 
 ### 参考: スクリプトの中では以下を実行している
 
