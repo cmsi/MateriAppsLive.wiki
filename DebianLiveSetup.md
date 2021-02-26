@@ -2,9 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 6.1.16
+- VirtualBox 6.1.18
 - Vagrant 2.2.14
-- Packer 1.6.5
+- Packer 1.7.0
 - バージョン確認
   ```sh
   VBoxManage -v; vagrant --version; packer --version
@@ -30,7 +30,7 @@
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.6.5
+   VERSION=1.7.0
    curl -L -o $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
@@ -60,7 +60,7 @@
 
 1. Packer のインストール
    ```sh
-   VERSION=1.6.5
+   VERSION=1.7.0
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo curl -L -o packer_${VERSION}_linux_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
