@@ -32,12 +32,13 @@ Welcome to the MateriApps LIVE! wiki!
     * gitのブランチ命名規則は[Successful Git Branching Model](http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html)に従う
     * [リリース手順](wiki/ReleaseProcedure)
 * References / 参考文献
-    * [Live Systems Manual](https://debian-live.alioth.debian.org/live-manual/stable/manual/html/live-manual.en.html)
     * [Debian 新メンテナーガイド](https://www.debian.org/doc/manuals/maint-guide/index.ja.html)
+    * [Debian メンテナー用ガイド](https://www.debian.org/doc/manuals/debmake-doc/index.ja.html)
 * 古い情報
     * [How to start MateriApps LIVE! from bootable USB memory stick](wiki/GettingStartedUSB-en) / [MateriApps LIVE! ブート用USBメモリからの起動方法](wiki/GettingStartedUSB)
     * [How to make Bootable Live USB](wiki/HowToMakeLiveUSB-en) / [ブート用ライブUSBの作成方法](wiki/HowToMakeLiveUSB)
     * [About MateriApps LIVE! LTX Edition](wiki/MateriAppsLive-ltx-en) / [MateriApps LIVE! LTX版について](wiki/MateriAppsLive-ltx)
     * [Using MateriApps LIVE! on VirtualBox](wiki/Using-MateriApps-LIVE!-on-VirtualBox)
     * [Using MateriApps LIVE! on VMware Player](wiki/Using-MateriApps-LIVE!-on-VMWare)
+    * [Live Systems Manual](https://debian-live.alioth.debian.org/live-manual/stable/manual/html/live-manual.en.html)
 
