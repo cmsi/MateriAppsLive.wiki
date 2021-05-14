@@ -41,6 +41,30 @@
 
    環境変数PATHに /opt/packer を追加
 
+### VirtualBox, Vagrant, Packerのインストール (Debian Buster)
+
+1. VirtualBox のインストール
+1. Vagrant のインストール
+   ```sh
+   VERSION=2.2.16
+   wget https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.deb
+   sudo dpkg -i vagrant_${VERSION}_x86_64.deb
+   vagrant plugin install vagrant-vbguest
+   ```
+
+1. Packer のインストール
+   ```sh
+   VERSION=1.7.0
+   sudo mkdir -p /opt/packer-${VERSION}
+   cd /opt/packer-${VERSION}
+   sudo curl -L -o packer_${VERSION}_linux_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
+   sudo unzip packer_${VERSION}_linux_amd64.zip
+   sudo rm -f packer_${VERSION}_linux_amd64.zip
+   sudo rm -f /opt/packer
+   sudo ln -s packer-${VERSION} /opt/packer
+   ```
+   環境変数PATHに /opt/packer を追加
+
 ### VirtualBox, Vagrant, Packerのインストール (CentOS)
 
 1. VirtualBox のインストール (参考資料: https://wiki.centos.org/HowTos/Virtualization/VirtualBox)
