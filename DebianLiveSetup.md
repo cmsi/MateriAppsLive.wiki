@@ -12,9 +12,9 @@
 
 ## ディレクトリ構造
 
-- $HOME/vagrant 以下に仮想マシン、git リポジトリ、共有フォルダ等一式を置く
-- $HOME/vagrant/development 以下に、https://github.com/cmsi/MateriAppsLive https://github.com/cmsi/ma-alps 等の git リポジトリ一式を clone して仮想マシンと共有
-- $HOME/vagrant/data を生成物の共有に使用
+- $HOME/vagrant に仮想マシンを置く
+- $HOME/malive/development に https://github.com/cmsi/MateriAppsLive https://github.com/cmsi/ma-alps 等の git リポジトリ一式を clone して仮想マシンと共有
+- $HOME/malive/data を生成物の共有に使用
 
 ## Debian仮想環境の準備
 
@@ -163,7 +163,7 @@
    for m in madev9-amd64 madev10-amd64 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
      mkdir -p $m
      rm -f $m/Vagrantfile
-     ln -s $HOME/vagrant/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
+     ln -s $HOME/malive/development/MateriAppsLive/vagrant/Vagrantfile.$m $m/Vagrantfile
    done
    ```
 
