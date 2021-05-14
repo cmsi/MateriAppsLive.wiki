@@ -2,9 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 6.1.18
-- Vagrant 2.2.14
-- Packer 1.7.0
+- VirtualBox 6.1.22
+- Vagrant 2.2.16
+- Packer 1.7.2
 - バージョン確認
   ```sh
   VBoxManage -v; vagrant --version; packer --version
