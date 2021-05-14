@@ -43,7 +43,17 @@
 
 ### VirtualBox, Vagrant, Packerのインストール (Debian Buster)
 
-1. VirtualBox のインストール
+1. VirtualBox のインストール (参考資料: https://wiki.debian.org/VirtualBox#Debian_10_.22Buster.22)
+   ```sh
+   echo "deb http://download.virtualbox.org/virtualbox/debian buster contrib" > virtualbox.list
+   sudo cp virtualbox.list /etc/apt/sources.list.d/
+   wget https://www.virtualbox.org/download/oracle_vbox_2016.asc
+   sudo apt-key add oracle_vbox_2016.asc
+   rm -f virtualbox.list oracle_vbox_2016.asc
+   sudo apt update
+   sudo apt -y install virtualbox-6.1
+   ```
+
 1. Vagrant のインストール
    ```sh
    VERSION=2.2.16
@@ -77,7 +87,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.14
+   VERSION=2.2.16
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    vagrant plugin install vagrant-vbguest
    ```
