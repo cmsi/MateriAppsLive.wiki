@@ -171,7 +171,7 @@
    ```sh
    cd $HOME/vagrant
    for m in madev9-amd64 madev10-amd64 ubuntu16-amd64 ubuntu18-amd64 ubuntu20-amd64; do 
-     (cd $m && vagrant up && vagrant ssh -c "sh /development/MateriAppsLive/vagrant/setup.sh")
+     (cd $m && vagrant up)
    done
    ```
 
