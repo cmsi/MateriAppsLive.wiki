@@ -25,6 +25,10 @@
 
   注意事項: MateriApps LIVE! には自動インストールスクリプトのみが含まれています. [CASINOダウンロードページ](https://vallico.net/casinoqmc/download-casino/)からユーザ登録を行い、ダウンロード用一時URL、あるいはユーザ名とパスワードを取得した上で、自動インストールスクリプト(casino-setup)を起動してください
 
+* CIF2Cell
+
+  CIF形式の結晶構造のデータファイルから第一原理計算アプリのインプットファイルの結晶構造部分を生成するツール...  [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/2490)]
+
 * CONQUEST
 
   密度行列最適化手法に基づくオーダーN法第一原理計算プログラム... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/392)]
