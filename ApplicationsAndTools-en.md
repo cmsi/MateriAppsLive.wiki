@@ -25,6 +25,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   N.B. MateriApps LIVE! contains a setup tool for installing CASINO automatically. Please register yourself on [CASINO download page](https://vallico.net/casinoqmc/download-casino/) and obtain a temporary download URL, or username and password, before executing the automatic installer (casino-setup)
 
+* CIF2Cell
+
+  A tool to generate a crystal structure part of an input file of first-principles calculation software... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/2491)]
+
 * CONQUEST
 
   A linear-scaling DFT (Density Functional Theory) code based on the density matrix minimization method...   [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/402)]
