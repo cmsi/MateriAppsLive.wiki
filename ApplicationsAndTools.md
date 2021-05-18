@@ -159,7 +159,7 @@
 
   2次元・3次元データの解析・可視化を行うオープンソースアプリケーション... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/493)]
 
-* Physbo
+* PHYSBO
 
   主に物性分野の研究者をターゲットに開発された、高速でスケーラブルなベイズ最適化のためのPythonライブラリ... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/app/4994)]
 
