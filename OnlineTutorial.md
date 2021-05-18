@@ -13,7 +13,7 @@
      * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
 
 * 必要なファイルのダウンロード
-  * MateriApps LIVE! 3.3 1式 2.7GB (VirtualBox 6.1, MateriApps LVIE! 3.3, setup.pdf 他)
+  * MateriApps LIVE! 3.3 1式 2.9GB (VirtualBox 6.1, MateriApps LVIE! 3.3, setup.pdf 他)
      * DropBox: https://www.dropbox.com/s/d597japr0gxlky5/MateriAppsLive-3.3.zip?dl=0 あるいは
      * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.3/MateriAppsLive-3.3.zip/download
 
