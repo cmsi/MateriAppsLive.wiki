@@ -164,6 +164,10 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   An open-source application for analysis and visualization of two- and three-dimensional data... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/495)]
 
+* PHYSBO
+
+  A Python library for researchers mainly in the materials science field to perform fast and scalable Bayesian optimization... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/4996)]
+
 * Pymol
 
   An application for visualization of biopolymers... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/679)]
