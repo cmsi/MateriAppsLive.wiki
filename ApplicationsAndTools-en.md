@@ -93,7 +93,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
   A numerical simulation library for strongly correlated systems such as magnetic materials or correlated electrons... [[MateriApps](https://ma.issp.u-tokyo.ac.jp/en/app/217)] [[Wiki](https://github.com/cmsi/MateriAppsLive/wiki/ALPS)]
 
-  N.B. Since all ALPS tools, applications, and Python modules are placed under the standard paths, there is no need to execute alpsvars.sh. Also, please use python instead of alpspython.
+  N.B. Since all ALPS tools, applications, and Python modules are placed under the standard paths, there is no need to execute alpsvars.sh. Also, please use python3 instead of alpspython.
 
 * DCore
 
