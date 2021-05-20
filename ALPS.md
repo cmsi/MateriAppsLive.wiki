@@ -2,7 +2,7 @@
 
 ## 実行方法
 
-* 全てのツール、アプリケーション、Pythonモジュールにはパスが通っているので、あらかじめalpsvars.sh等を読み込む必要はない。Pythonもalpspythonではなく、普通のpythonで良い。
+* 全てのツール、アプリケーション、Pythonモジュールにはパスが通っているので、あらかじめalpsvars.sh等を読み込む必要はない。Pythonもalpspythonではなく、普通のpython3で良い。
 
 ## チュートリアル
 
