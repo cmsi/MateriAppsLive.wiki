@@ -44,13 +44,14 @@
     
             cp -rp /usr/share/alps/tutorials/mc-02-susceptibilities .
             cd mc-02-susceptibilities
+
     2. Pythonスクリプトを順番に実行
 
-            python tutorial2a.py
-            python tutorial2b.py
-            python tutorial2c.py
-            python tutorial2d.py
-            python tutorial2full.py
+            python3 tutorial2a.py
+            python3 tutorial2b.py
+            python3 tutorial2c.py
+            python3 tutorial2d.py
+            python3 tutorial2full.py
 
        Pythonスクリプトを実行する毎に結果がプロットされます. プロットウィンドウの右上の×印をクリックしてウィンドウを閉じると, Pythonスクリプトが終了します. 最後のスクリプトを実行すると, それまでの計算結果がまとめてプロットされます.
 
