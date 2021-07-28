@@ -6,6 +6,7 @@
 
 * PCの確認
   * Windows, macOS, Linuxなど, VirtualBoxが動作するx86 PCが必要
+     * 注意: Apple M1チップ搭載のMacではVirtualBoxは動作しません
   * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
      * Ctrl + Shift + ESCで「タスクマネージャ」を起動
      * 「パフォーマンス」タブを選択 →「CPU」をクリック
