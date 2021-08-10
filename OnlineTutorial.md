@@ -15,7 +15,7 @@
 
 * 必要なファイルのダウンロード
   * MateriApps LIVE! 3.3 1式 2.9GB (VirtualBox 6.1, MateriApps LVIE! 3.3, setup.pdf 他)
-     * DropBox: https://www.dropbox.com/s/d597japr0gxlky5/MateriAppsLive-3.3.zip?dl=0 あるいは
+     * DropBox: https://www.dropbox.com/s/d597japr0gxlky5/MateriAppsLive-3.3.zip?dl=1 あるいは
      * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.3/MateriAppsLive-3.3.zip/download
 
 * VirtualBoxのインストール
