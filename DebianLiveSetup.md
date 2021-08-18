@@ -2,9 +2,9 @@
 
 ## バージョン
 
-- VirtualBox 6.1.22
-- Vagrant 2.2.16
-- Packer 1.7.2
+- VirtualBox 6.1.26
+- Vagrant 2.2.18
+- Packer 1.7.4
 - バージョン確認
   ```sh
   VBoxManage -v; vagrant --version; packer --version
@@ -23,14 +23,14 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.16
+   VERSION=2.2.18
    curl -L -o $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
    open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
    vagrant plugin install vagrant-vbguest
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.7.2
+   VERSION=1.7.4
    curl -L -o $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
    sudo mkdir -p /opt/packer-${VERSION}
@@ -56,7 +56,7 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.16
+   VERSION=2.2.18
    wget https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.deb
    sudo dpkg -i vagrant_${VERSION}_x86_64.deb
    vagrant plugin install vagrant-vbguest
@@ -64,7 +64,7 @@
 
 1. Packer のインストール
    ```sh
-   VERSION=1.7.2
+   VERSION=1.7.4
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo curl -L -o packer_${VERSION}_linux_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
@@ -87,14 +87,14 @@
 
 1. Vagrant のインストール
    ```sh
-   VERSION=2.2.16
+   VERSION=2.2.18
    sudo yum -y install https://releases.hashicorp.com/vagrant/$VERSION/vagrant_${VERSION}_x86_64.rpm
    vagrant plugin install vagrant-vbguest
    ```
 
 1. Packer のインストール
    ```sh
-   VERSION=1.7.2
+   VERSION=1.7.4
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
    sudo curl -L -o packer_${VERSION}_linux_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
@@ -122,7 +122,7 @@
 1. box の vagrant への取り込み
    ```sh
    cd $HOME/vagrant
-   for j in debian9-amd64.json debian10-amd64.json; do
+   for j in debian9-amd64.json debian10-amd64.json debian11-amd64.json; do
      curl -L -o $j https://sourceforge.net/projects/materiappslive/files/Debian/box/$j
      vagrant box add $j
    done
