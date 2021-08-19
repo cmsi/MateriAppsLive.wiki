@@ -6,8 +6,8 @@ MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ub
 1. セットアップ用スクリプト([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh))をダウンロードして管理者権限で実行する
 
    ```
-   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
-   sudo sh setup.sh
+   apt -y install wget
+   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh | sh
    ```
 
 1. MateriAppsアプリケーション・ツールのインストール
