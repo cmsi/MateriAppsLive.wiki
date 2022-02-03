@@ -20,6 +20,13 @@
 
 ### VirtualBox, Vagrant, Packerのインストール (macOS)
 
+1. Homebrewを使う場合
+   ```
+   brew install --cask virtualbox
+   brew install --cask vagrant
+   brew install packer
+   ```
+
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
