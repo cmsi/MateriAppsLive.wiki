@@ -21,7 +21,7 @@
      * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.3/MateriAppsLive-3.3.zip/download
 
 * VirtualBoxのインストール
-  * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。Windowsではexeファイル、macOSではdmgをダブルクリックしてインストールを実行する
+  * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。WindowsではVirutalBox-6.1...-Win.exeファイル、macOSではVirutalBox-6.1...-OSX.dmgをダブルクリックしてインストールを実行する
   * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
 
 * MateriApps LIVE!のインポート
