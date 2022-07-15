@@ -1,20 +1,14 @@
-# Debian Live開発・テスト環境の整備
+# Environment for MateriApps LIVE! Development
 
-## バージョン
+## Versions of Software/ソフトウェアのバージョン
 
 - VirtualBox 6.1.32
 - Vagrant 2.2.19
 - Packer 1.7.9
-- バージョン確認
+- Check versions/バージョン確認
   ```sh
   VBoxManage -v; vagrant --version; packer --version
   ```
-
-## ディレクトリ構造
-
-- $HOME/vagrant に仮想マシンを置く
-- $HOME/malive/development に https://github.com/cmsi/MateriAppsLive https://github.com/cmsi/ma-alps 等の git リポジトリ一式を clone して仮想マシンと共有
-- $HOME/malive/data を生成物の共有に使用
 
 ## Debian仮想環境の準備
 
