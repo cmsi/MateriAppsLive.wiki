@@ -1,6 +1,6 @@
-# How to build customized MateriApps LIVE! OVA/カスタマイズ版MateriApps LIVE! OVAの作成方法
+# How to build customized MateriApps LIVE! OVA / カスタマイズ版MateriApps LIVE! OVAの作成方法
 
-## build environment/ビルド環境
+## build environment / ビルド環境
 
 VirtualBox and Packer are required for build customized MateriApps LIVE! OVA.
 
@@ -41,20 +41,20 @@ brew install packer
    sudo apt install packer
    ```
    
-### how to check the version of software
+### how to check software versions
 
 ```sh
 VBoxManage -v
 packer --version
 ```
 
-## download script files from GitHub/スクリプトファイルをダウンロード
+## download script files from GitHub / スクリプトファイルをダウンロード
 
 ```
 git clone https://github.com/cmsi/MateriAppsLive.git
 ```
 
-## customize MateriApps LIVE!/カスタマイズ
+## customize MateriApps LIVE! / カスタマイズ
 
 * add new Debian packages or remove packages/Debianパッケージの追加・削除
   * edit `MateriAppsLive/packer/script/materiapps.sh`
@@ -64,7 +64,7 @@ git clone https://github.com/cmsi/MateriAppsLive.git
 * version number
   * edit `MA3_VERSION` in `MateriAppsLive/packer/version.sh`
 
-## build MateriApps LIVE! OVA/作成
+## build MateriApps LIVE! OVA / 作成
 
 ```
 cd MateriAppsLive/packer
