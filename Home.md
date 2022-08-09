@@ -17,7 +17,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [Quantum ESPRESSO](wiki/QuantumESPRESSO)
       * [xTAPP & TAPIOCA](wiki/xTAPPTapioca)
       * [VMD](wiki/VMD)
-    * [How to Install MateriApps Applications on Normal Debian (Buster/Stretch/Jessie), Ubuntu (Focal/Bionic/Xenial)](wiki/UsingMateriAppsInDebian-en) / [MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ubuntu (Focal/Bionic/Xenial)にインストールする方法](wiki/UsingMateriAppsInDebian)
+    * [How to Install MateriApps Applications on Debian (Bullseye/Buster/Stretch), Ubuntu (Jammy/Focal/Bionic)](wiki/UsingMateriAppsInDebian-en) / [MateriAppsアプリケーションをDebian (Bullseye/Buster/Stretch), Ubuntu (Jammy/Focal/Bionic)にインストールする方法](wiki/UsingMateriAppsInDebian)
     * [How to build customized MateriApps LIVE! OVA / カスタマイズ版MateriApps LIVE! OVAの作成方法](wiki/CustomizeOVA)
     * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
     * [About ceenv for MateriApps LIVE!](wiki/ceenv-en) / [ceenv for MateriApps LIVE!について](wiki/ceenv)

@@ -1,4 +1,4 @@
-MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ubuntu (Focal/Bionic/Xenial)にインストールする方法
+MateriAppsアプリケーションをDebian (Bullseye/Buster/Stretch), Ubuntu (Jammy/Focal/Bionic)にインストールする方法
 ==================================================================================================
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian-en)/日本語\]
@@ -6,8 +6,9 @@ MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ub
 1. セットアップ用スクリプト([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh))をダウンロードして管理者権限で実行する
 
    ```
-   apt -y install wget
-   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh | sh
+   sudo apt -y install wget
+   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
+   sudo sh setup.sh
    ```
 
 1. MateriAppsアプリケーション・ツールのインストール
@@ -48,12 +49,12 @@ MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ub
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
-   * [materiapps-buster.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
-   * [materiapps-stretch.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
-   * [materiapps-jessie.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-jessie.list): MateriApps LIVE! repository for Debian 8 (jessie)
-   * [materiapps-focal.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-focal.list): MateriApps LIVE! repository for Ubuntu 20 (focal)
-   * [materiapps-bionic.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-bionic.list): MateriApps LIVE! repository for Ubuntu 18 (bionic)
-   * [materiapps-xenial.list](https://sf.net/projects/materiappslive/files/Debian/sources/materiapps-xenial.list): MateriApps LIVE! repository for Ubuntu 16 (xenial)
+   * [materiapps-bullseye.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-bullseye.list): MateriApps LIVE! repository for Debian 11 (bullseye)
+   * [materiapps-buster.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
+   * [materiapps-stretch.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
+   * [materiapps-jammy.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-jammy.list): MateriApps LIVE! repository for Ubuntu 22 (jammy)
+   * [materiapps-focal.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-focal.list): MateriApps LIVE! repository for Ubuntu 20 (focal)
+   * [materiapps-bionic.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-bionic.list): MateriApps LIVE! repository for Ubuntu 18 (bionic)
 
    例) for Debian 10 (buster)
    ```sh
@@ -63,7 +64,7 @@ MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ub
 
 1. Debian パッケージのリストを更新
 
-   * Debian 10 (buster), Debian 9 (stretch), Ubuntu 20 (Focal), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
+   * Debian 9 (stretch), Ubuntu 18 (Bionic)以降
 
       ```sh
       sudo apt-get -o Acquire::AllowInsecureRepositories=true update
@@ -79,7 +80,7 @@ MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ub
 
 1. MateriApps LIVE!のGPG公開鍵パッケージをインストール
 
-   * Debian 10 (buster), Debian 9 (stretch), Ubuntu20 (Focal), Ubuntu 18 (Bionic), Ubuntu 16 (Xenial)
+   * Debian 9 (stretch), Ubuntu 18 (Bionic)以降
 
       ```sh
       sudo apt-get -y --allow-unauthenticated install materiapps-keyring
