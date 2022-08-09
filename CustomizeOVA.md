@@ -41,11 +41,7 @@ brew install packer
    sudo apt install packer
    ```
    
-<<<<<<< HEAD
 ### how to check the version of software
-=======
-### how to check software versions
->>>>>>> origin/master
 
 ```sh
 VBoxManage -v
