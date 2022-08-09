@@ -18,7 +18,7 @@ Welcome to the MateriApps LIVE! wiki!
       * [xTAPP & TAPIOCA](wiki/xTAPPTapioca)
       * [VMD](wiki/VMD)
     * [How to Install MateriApps Applications on Normal Debian (Buster/Stretch/Jessie), Ubuntu (Focal/Bionic/Xenial)](wiki/UsingMateriAppsInDebian-en) / [MateriAppsアプリケーションを通常のDebian (Buster/Stretch/Jessie), Ubuntu (Focal/Bionic/Xenial)にインストールする方法](wiki/UsingMateriAppsInDebian)
-    * [How to build customized MateriApps LIVE! OVA/カスタマイズ版MateriApps LIVE! OVAの作成方法](wiki/CustomizeOVA)
+    * [How to build customized MateriApps LIVE! OVA / カスタマイズ版MateriApps LIVE! OVAの作成方法](wiki/CustomizeOVA)
     * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
     * [About ceenv for MateriApps LIVE!](wiki/ceenv-en) / [ceenv for MateriApps LIVE!について](wiki/ceenv)
 * For Developers / 開発者向け情報
