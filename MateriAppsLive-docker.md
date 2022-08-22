@@ -93,7 +93,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
     docker system prune -f
     ```
     
-上記の操作を行っても、`/home/user` 以下は消えず、新しいバージョンのMateriApps LIVE!をインストールすると、以前の`/home/user`の内容が保存されいる。`/home/user`の内容も完全に削除するには以下を実行する
+上記の操作を行っても、`/home/user` 以下は消えず、新しいバージョンのMateriApps LIVE!をインストールすると、以前の`/home/user`の内容が保存されている。`/home/user`の内容も完全に削除するには以下を実行する
 
 ```
 docker volume rm malive-vol
