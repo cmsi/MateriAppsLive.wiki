@@ -20,6 +20,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [How to Install MateriApps Applications on Debian (Bullseye/Buster/Stretch), Ubuntu (Jammy/Focal/Bionic)](wiki/UsingMateriAppsInDebian-en) / [MateriAppsアプリケーションをDebian (Bullseye/Buster/Stretch), Ubuntu (Jammy/Focal/Bionic)にインストールする方法](wiki/UsingMateriAppsInDebian)
     * [How to build customized MateriApps LIVE! OVA / カスタマイズ版MateriApps LIVE! OVAの作成方法](wiki/CustomizeOVA)
     * [About MateriApps LIVE! VirtualBox Edition](wiki/MateriAppsLive-ova-en) / [MateriApps LIVE! VirtualBox版について](wiki/MateriAppsLive-ova)
+    * About MateriApps LIVE! Docker Edition / [MateriApps LIVE! Docker版について](wiki/MateriAppsLive-docker)
     * [About ceenv for MateriApps LIVE!](wiki/ceenv-en) / [ceenv for MateriApps LIVE!について](wiki/ceenv)
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
