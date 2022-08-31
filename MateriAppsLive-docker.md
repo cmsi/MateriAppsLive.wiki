@@ -27,8 +27,8 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 
     2. Docker Desktopを起動する
 
-2. XQuartzのインストール (optional)
-    1. https://www.xquartz.org からインストーラ(XQuartz-2.8.2.dmg)をダウンロード・インストール
+2. XQuartzのインストール
+    1. https://www.xquartz.org からインストーラ(XQuartz-*.dmg)をダウンロード・インストール
 
     2. XQuartzを起動する (アプリケーション > ユーティリティ > XQuartz)
 
