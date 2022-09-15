@@ -4,8 +4,6 @@
 
 本ドキュメントの最新版は https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-docker にあります。
 
-注: MateriApps LIVE! Docker版はまだ実験版です。まだ、限られたアプリ(Quantum ESPRESSO, gnuplot)しかインストールされていません。
-
 [MateriApps LIVE! (Docker版)](http://cmsi.github.io/MateriAppsLive/)はDocker上で動作するMateriApps LIVE!イメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
 VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIntel/Apple M1のいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
@@ -63,44 +61,45 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 
 1. `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
 
-## MateriApps LIVE!のアンインストール
+## MateriApps LIVE!のバージョンアップ
 
-警告: コンテナ・イメージを削除すると、 /home/user 以外のファイルは全て消去される
+警告: バージョンアップ作業を行うと、追加でインストールしたDebianパッケージなど、`/home/user`以外のファイルは全て消去される
 
-1. アンインストールするMateriApps LIVE!のバージョン(TAG)の確認
-
-    ターミナルで以下を実行する。TAGの欄に表示されている数字(4.0, 4.1b0等がバージョン番号)
+1. 公開されているバージョンと現在インストールされているバージョンの確認
 
     ```
-    docker images malive
+    ./malive list
+    ```
+
+2. 最新版へのアップデート(と起動)
+
+    ```
+    ./malive update
+    ```
+
+## MateriApps LIVE!のアンインストール
+
+警告: アンインストール作業を行うと、`/home/user`以外のファイルは全て消去される
+
+1. 現在インストールされているバージョンの確認
+
+    ```
+    ./malive list
     ```
 
     以下では、削除するバージョン番号を 4.0 と仮定する
 
-2. コンテナの削除
+2. MateriApps LIVE!のアンインストール
 
     ```
-    docker container rm malive-4.0
+    ./malive remove 4.0
     ```
     
-3. イメージの削除
-
-    ```
-    docker rmi malive:4.0
-    ```
-
-4. キャッシュファイルの削除
-
-    ```
-    docker system prune -f
-    ```
-    
-上記の操作を行っても、`/home/user` 以下は消えず、新しいバージョンのMateriApps LIVE!をインストールすると、以前の`/home/user`の内容が保存されている。`/home/user`の内容も完全に削除するには以下を実行する
+上記の操作を行っても、`/home/user` 以下は消えない。新しいバージョンのMateriApps LIVE!をインストールすると、以前の`/home/user`の内容が保存されている。`/home/user`の内容も完全に削除するには以下を実行する
 
 ```
 docker volume rm malive-vol
 ```
-
 
 ## 参考資料
 
