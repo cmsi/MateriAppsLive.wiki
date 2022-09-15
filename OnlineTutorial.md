@@ -5,36 +5,44 @@
 ## 講習会前日までの準備
 
 * PCの確認
-  * Windows, macOS, Linuxなど, VirtualBoxが動作するx86 PCが必要
-     * 注意: Apple M1チップ搭載のMacではVirtualBoxは動作しません
-  * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
-     * Ctrl + Shift + ESCで「タスクマネージャ」を起動
-     * 「パフォーマンス」タブを選択 →「CPU」をクリック
-     * 「仮想化：有効」となっていればOK
-     * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
+  * Windows, Intel Mac, Linuxなど, VirtualBoxが動作するx86 PC
+     * MateriApps LIVE! VirtualBox版を利用します
+     * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
+        * Ctrl + Shift + ESCで「タスクマネージャ」を起動
+        * 「パフォーマンス」タブを選択 →「CPU」をクリック
+        * 「仮想化：有効」となっていればOK
+        * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
+  * Apple M1/M2チップ搭載のMac
+     * VirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
 
-* 必要なファイルのダウンロード
-  * MateriApps LIVE! 3.3 1式 2.9GB (VirtualBox 6.1, MateriApps LVIE! 3.3, setup.pdf 他)
-     * 以下のいずれかから MateriAppsLive-3.3.zip をダウンロードしてください
-     * DropBox: https://www.dropbox.com/s/d597japr0gxlky5/MateriAppsLive-3.3.zip?dl=1
-     * Google Drive: https://drive.google.com/file/d/1639lq1P03AnNjFjo9ZzQcoz0_ZKe6MIE
-     * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.3/MateriAppsLive-3.3.zip/download
+* MateriApps LIVE! VirtualBox版の準備 (Windows, Intel Mac, x86 Linux)
+  * 必要なファイルのダウンロード
+    * MateriApps LIVE! 3.3 1式 2.9GB (VirtualBox 6.1, MateriApps LVIE! 3.3, setup.pdf 他)
+       * 以下のいずれかから MateriAppsLive-3.3.zip をダウンロードしてください
+       * DropBox: https://www.dropbox.com/s/d597japr0gxlky5/MateriAppsLive-3.3.zip?dl=1
+       * Google Drive: https://drive.google.com/file/d/1639lq1P03AnNjFjo9ZzQcoz0_ZKe6MIE
+       * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.3/MateriAppsLive-3.3.zip/download
 
-* VirtualBoxのインストール
-  * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。WindowsではVirutalBox-6.1...-Win.exeファイル、macOSではVirutalBox-6.1...-OSX.dmgをダブルクリックしてインストールを実行する
-  * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
+  * VirtualBoxのインストール
+    * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。WindowsではVirutalBox-6.1...-Win.exeファイル、macOSではVirutalBox-6.1...-OSX.dmgをダブルクリックしてインストールを実行する
+    * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
 
-* MateriApps LIVE!のインポート
-  * 配布ファイルに含まれているMateriAppsLive-3.3-amd64.ovaをダブルクリック
-  * VirtualBoxが起動してインポート画面が開くので「インポート」ボタンを押す
-  * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-3.3-amd64が表示されていることを確認する
+  * MateriApps LIVE!のインポート
+    * 配布ファイルに含まれているMateriAppsLive-3.3-amd64.ovaをダブルクリック
+    * VirtualBoxが起動してインポート画面が開くので「インポート」ボタンを押す
+    * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-3.3-amd64が表示されていることを確認する
 
-* MateriApps LIVE!の起動
-  * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-3.3-amd64を選択し「起動」
-  * 新しいウィンドウが開き、MateriApps LIVE!が起動
-  * ユーザ名: user パスワード: live でログインする
-  * スタートメニュー → System Tools → LXTerminalでターミナルが立ち上がる
-  * キーボードの設定、ファイル共有等についてはsetup.pdfを参照
+  * MateriApps LIVE!の起動
+    * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-3.3-amd64を選択し「起動」
+    * 新しいウィンドウが開き、MateriApps LIVE!が起動
+    * ユーザ名: user パスワード: live でログインする
+    * スタートメニュー → System Tools → LXTerminalでターミナルが立ち上がる
+    * キーボードの設定、ファイル共有等についてはsetup.pdfを参照
+
+* MateriApps LIVE! Docker版の準備 (Apple M1/M2チップ搭載のMac)
+
+  * https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-docker に従い、Docker Desktop for Mac、XQuartz、MateriApps LIVE! Docker版起動スクリプトをインストール
+  * `malive`スクリプトを実行し、MateriApps LIVE!を起動
 
 * Web会議システム: Webex Meetings/Zoomの動作確認
   * 講習会受講者あてに届いているメールを参照して、講習会前日までにWebex Meetings (あるいはZoom)の動作確認を行う
