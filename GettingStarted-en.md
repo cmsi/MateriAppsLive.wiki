@@ -110,11 +110,11 @@ For more detailed information, please look at [DDMRG Official Page](http://www.r
 
 ### <a name="dsqss"></a>DSQSS
 
-1. Tutorials: Sample files are available in /usr/share/dsqss/sample
+1. Tutorials: Sample files are available in /usr/share/dsqss/samples
 2. Example
 
-        cp -rp /usr/share/dsqss/sample .
-        cd sample/dla/01_spindimer
+        cp -rp /usr/share/dsqss/samples .
+        cd samples/dla/01_spindimer
         dla_pre std.toml
         dla param.in
         cat sample.log | grep ene
