@@ -140,7 +140,7 @@ For more detailed information, please look at [MateriApps HPhi Page](https://ma.
         mkdir eim
         cp /usr/share/lammps/examples/eim/* eim
         cd eim
-        lammps -in in.eim
+        lmp -in in.eim
 
 For more detailed information, please look at [MateriApps LAMMPS Page](https://ma.issp.u-tokyo.ac.jp/en/app/613).
 
