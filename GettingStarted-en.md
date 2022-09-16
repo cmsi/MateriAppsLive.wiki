@@ -110,33 +110,14 @@ For more detailed information, please look at [DDMRG Official Page](http://www.r
 
 ### <a name="dsqss"></a>DSQSS
 
-1. [How to run](https://github.com/qmc/dsqss/wiki/%E5%AE%9F%E8%A1%8C%E6%96%B9%E6%B3%95) and [Examples](https://github.com/qmc/dsqss/wiki/%E8%A8%88%E7%AE%97%E4%BE%8B) are available (in Japanese) in the DSQSS official wiki.
-2. For the simplest example, perform directed loop algorithm for S=1/2 antiferromagnetic Heisenberg dimer.
+1. Tutorials: Sample files are available in /usr/share/dsqss/sample
+2. Example
 
-    1. Set up (local) Hamiltonian 
-        * S=1/2, J=-0.5 (antiferro), H=0 (zero field)
-        * Due to the periodic boundary condition, let the interaction J be -0.5 instead of -1.0.
-
-                hamgen_H 1 -0.5 0.0
-                dla_alg
-    
-    2. Set up lattice (including inverse temperature)
-        * D=1, L=2, beta=10.0
-
-                lattgene 1 2 10.0
-    
-    3. Copy an input file from `/usr/share/dsqss/samples/manual_run/qmc.inp.org`
-
-            cp /usr/share/dsqss/samples/manual_run/qmc.inp.org qmc.inp
-    
-    4. Perfome simulation
-
-            dla qmc.inp
-    
-    5. Check calculated energy per site
-        * Expectation value and statistical error will be obtained
-    
-                grep ene sample.log.000
+        cp -rp /usr/share/dsqss/sample .
+        cd sample/dla/01_spindimer
+        dla_pre std.toml
+        dla param.in
+        cat sample.log | grep ene
 
 For more detailed information, please look at "[DSQSS Information](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)" in MateriApp LIVE! wiki.
 
