@@ -216,12 +216,12 @@ For more detailed information, please look at [MateriApps RESPACK Page](https://
 
 ### <a name="salmon"></a>SALMON
 
-1. Tutorial: Sample files are available in /usr/share/salmon/examples.
+1. Tutorial: Sample files are available in /usr/share/salmon/samples.
 2. Example
 
-        cp -rp /usr/share/salmon/examples .
-        cd examples/exercise_01_C2H2_gs
-        salmon.cpu < C2H2_gs.inp
+        cp -rp /usr/share/salmon/samples .
+        cd samples/exercise_01_C2H2_gs
+        salmon < C2H2_gs.inp
 
 For more detailed information, please look at [MateriApps SALMON Page](https://ma.issp.u-tokyo.ac.jp/en/app/326).
 
