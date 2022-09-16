@@ -18,7 +18,7 @@
 
 ## MateriApps LIVE!上でのアプリの使用方法
 
-ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [TeNeS](#tenes), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
+ここでは, [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [TeNeS](#tenes), [xTAPP & TAPIOCA](#xtapp)について簡単に説明します.
 
 ### <a name="akaikkr"></a>AkaiKKR
 
@@ -121,21 +121,6 @@
         cat sample.log | grep ene
 
 より詳しい情報は MateriApp LIVE! wiki の「[DSQSSの情報](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)」をご覧ください.
-
-### <a name="fearm"></a>feram
-
-feramは強誘電体の高速分子動力学シミュレーターです．
-http://loto.sourceforge.net/feram/ がホームページです．
-
-1. /usr/share/feram/example/以下に例題が置かれています．
-2. `feram`コマンドにはパスが通っています．LXTerminalから`feram foo123.feram`と実行できます．
-3. 実行例（数十分のシミュレーションの後，ヒステリシスループを描きます．）
-
-        cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
-        cd 27example-BaTiO3-new-param-E_wave
-        feram 360cos.feram 360sin.feram
-        ./hysteresis.gp
-        evince hysteresis.eps
 
 ### <a name="hphi"></a>HPhi
 
