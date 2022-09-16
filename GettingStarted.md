@@ -125,11 +125,11 @@
 ### <a name="hphi"></a>HPhi
 
 1. チュートリアル: /usr/share/hphi/samples にサンプルファイルが格納されています.
-2. サンプルの実行: 4x4正方格子S=1/2反強磁性Heisenberg模型をLOBCG法で解く
+2. サンプルの実行: スピンダイマーを完全対角化で解く
 
-        cp -rp /usr/share/hphi/samples/CG/Heisenberg .
-        cd Heisenberg
-        HPhi -s stan.in
+        cp -rp /usr/share/hphi/samples .
+        cd samples/tutorial_1.1
+        HPhi -s stan1.in
 
 より詳しい情報は、[MateriApps HPhiページ](https://ma.issp.u-tokyo.ac.jp/app/339)をご覧ください.
 
