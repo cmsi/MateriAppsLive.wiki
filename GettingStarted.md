@@ -215,12 +215,12 @@
 
 ### <a name="salmon"></a>SALMON
 
-1. チュートリアル: /usr/share/salmon/examples にサンプルファイルが格納されています.
+1. チュートリアル: /usr/share/salmon/samples にサンプルファイルが格納されています.
 2. サンプルの実行:
 
-        cp -rp /usr/share/salmon/examples .
-        cd examples/exercise_01_C2H2_gs
-        salmon.cpu < C2H2_gs.inp
+        cp -rp /usr/share/salmon/samples .
+        cd samples/exercise_01_C2H2_gs
+        salmon < C2H2_gs.inp
 
 より詳しい情報は、[MateriApps SALMONページ](https://ma.issp.u-tokyo.ac.jp/app/321)をご覧ください.
 
