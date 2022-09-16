@@ -141,7 +141,7 @@
         mkdir eim
         cp /usr/share/lammps/examples/eim/* eim
         cd eim
-        lammps -in in.eim
+        lmp -in in.eim
 
 より詳しい情報は、[MateriApps LAMMPSページ](https://ma.issp.u-tokyo.ac.jp/app/596)をご覧ください.
 
