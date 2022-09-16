@@ -111,11 +111,11 @@
 
 ### <a name="dsqss"></a>DSQSS
 
-1. チュートリアル: /usr/share/dsqss/sample にサンプルファイルが格納されています.
+1. チュートリアル: /usr/share/dsqss/samples にサンプルファイルが格納されています.
 2. サンプルの実行
 
-        cp -rp /usr/share/dsqss/sample .
-        cd sample/dla/01_spindimer
+        cp -rp /usr/share/dsqss/samples .
+        cd samples/dla/01_spindimer
         dla_pre std.toml
         dla param.in
         cat sample.log | grep ene
