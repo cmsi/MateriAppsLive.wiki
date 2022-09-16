@@ -124,11 +124,11 @@ For more detailed information, please look at "[DSQSS Information](https://githu
 ### <a name="hphi"></a>HPhi
 
 1. Tutorials: Sample files are available in /usr/share/hphi/samples
-2. Example: Solve 4x4-square lattice S=1/2 antiferromagnetic Heisenberg model by the LOBCG method
+2. Example: Solve spin dimer by the full diagonalization method
 
-        cp -rp /usr/share/hphi/samples/CG/Heisenberg .
-        cd Heisenberg
-        HPhi -s stan.in
+        cp -rp /usr/share/hphi/samples .
+        cd samples/tutorial_1.1
+        HPhi -s stan1.in
 
 For more detailed information, please look at [MateriApps HPhi Page](https://ma.issp.u-tokyo.ac.jp/app/339).
 
