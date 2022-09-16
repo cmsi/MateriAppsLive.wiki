@@ -18,7 +18,7 @@ Please refer to "[Applications and Tools in MateriApps LIVE!](ApplicationsAndToo
 
 ## How to use MateriApps LIVE! Applications
 
-In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [feram](#feram), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [TeNeS](#tenes), [xTAPP & TAPIOCA](#xtapp).
+In this document, we explain how to run [AkaiKKR](#akaikkr), [ALPS](#alps), [BSA](#bsa), [CONQUEST](#conquest), [DCore](#dcore), [DDMRG](#ddmrg), [DSQSS](#dsqss), [HPhi](#hphi), [LAMMPS](#lammps), [mVMC](#mvmc), [OCTA](#octa), [OpenMX](#openmx), [Quantum ESPRESSO](#espresso), [RESPACK](#respack), [SALMON](#salmon), [SMASH](#smash), [TeNeS](#tenes), [xTAPP & TAPIOCA](#xtapp).
 
 ### <a name="akaikkr"></a>AkaiKKR (formerly called Machikaneyama2002)
 
@@ -120,20 +120,6 @@ For more detailed information, please look at [DDMRG Official Page](http://www.r
         cat sample.log | grep ene
 
 For more detailed information, please look at "[DSQSS Information](https://github.com/cmsi/MateriAppsLive/wiki/DSQSS)" in MateriApp LIVE! wiki.
-
-### <a name="fearm"></a>feram
-
-feram is a fast molecular dynamics (MD) simulator for ferroelectrics.  More information is available at feram homepage http://loto.sourceforge.net/feram/.
-
-1. Examples are provided in /usr/share/feram/example/.
-2. `feram` command is placed in the search path. It can be executed as `feram foo123.feram` in LXTerminal.
-3. Example (hysteresis loop will be drawn after simulation for tens of minutes)
-
-        cp -a /usr/share/feram/example/27example-BaTiO3-new-param-E_wave .
-        cd 27example-BaTiO3-new-param-E_wave
-        feram 360cos.feram 360sin.feram
-        ./hysteresis.gp
-        evince hysteresis.eps
 
 ### <a name="hphi"></a>HPhi
 
