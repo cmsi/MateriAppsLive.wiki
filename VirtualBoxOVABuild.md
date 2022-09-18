@@ -1,19 +1,16 @@
 # VirtualBox用OVAイメージの作成
 
-
-
-
 ## VirtualBox, Packerのインストール
 
 参照: [Debian Live開発・テスト環境の整備](DebianLiveSetup)
 
 ## バージョンの確認
 
-* ```packer/version.sh``` を確認する
+* ```config/version.sh``` を確認する
 
 ## Debian Installer のダウンロード
 
-* 適当なフォルダに移動し、```packe2/download.sh```を実行
+* 適当なフォルダに移動し、```packer/download-10.sh``` と ```packer/download-11.sh``` を実行
 
 ## 必要なファイルの準備
 
@@ -22,7 +19,7 @@
 ## Packerの実行
 
 ```
-sh build.sh
+sh build-all.sh
 ```
 
 ## 参考になったページ
