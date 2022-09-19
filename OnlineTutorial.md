@@ -14,34 +14,34 @@
         * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
      * Intel MacでｈVirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
 
-  * Apple M1/M2チップ搭載のMac
+  * Apple Silicon (M1/M2)搭載のMac
      * VirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
 
 * MateriApps LIVE! VirtualBox版の準備 (Windows, Intel Mac, x86 Linux)
   * 必要なファイルのダウンロード
-    * MateriApps LIVE! 3.3 1式 2.9GB (VirtualBox 6.1, MateriApps LVIE! 3.3, setup.pdf 他)
-       * 以下のいずれかから MateriAppsLive-3.3.zip をダウンロードしてください
-       * DropBox: https://www.dropbox.com/s/d597japr0gxlky5/MateriAppsLive-3.3.zip?dl=1
+    * MateriApps LIVE! 4.0 1式 3.0GB (VirtualBox 6.1, MateriApps LVIE! 4.0, setup.pdf 他)
+       * 以下のいずれかから MateriAppsLive-4.0.zip をダウンロードしてください
+       * DropBox: https://www.dropbox.com/s/rg3ry0qrgicvljf/MateriAppsLive-4.0.zip?dl=0
        * Google Drive: https://drive.google.com/file/d/1639lq1P03AnNjFjo9ZzQcoz0_ZKe6MIE
-       * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-3.3/MateriAppsLive-3.3.zip/download
+       * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-4.0/MateriAppsLive-4.0.zip/download
 
   * VirtualBoxのインストール
     * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。WindowsではVirutalBox-6.1...-Win.exeファイル、macOSではVirutalBox-6.1...-OSX.dmgをダブルクリックしてインストールを実行する
     * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
 
   * MateriApps LIVE!のインポート
-    * 配布ファイルに含まれているMateriAppsLive-3.3-amd64.ovaをダブルクリック
+    * 配布ファイルに含まれているMateriAppsLive-4.0-amd64.ovaをダブルクリック
     * VirtualBoxが起動してインポート画面が開くので「インポート」ボタンを押す
-    * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-3.3-amd64が表示されていることを確認する
+    * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-4.0-amd64が表示されていることを確認する
 
   * MateriApps LIVE!の起動
-    * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-3.3-amd64を選択し「起動」
+    * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-4.0-amd64を選択し「起動」
     * 新しいウィンドウが開き、MateriApps LIVE!が起動
     * ユーザ名: user パスワード: live でログインする
     * スタートメニュー → System Tools → LXTerminalでターミナルが立ち上がる
     * キーボードの設定、ファイル共有等についてはsetup.pdfを参照
 
-* MateriApps LIVE! Docker版の準備 (Apple M1/M2チップ搭載のMac)
+* MateriApps LIVE! Docker版の準備 (Apple Silicon (M1/M2)搭載のMac)
 
   * https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedDocker に従い、Docker Desktop for Mac、XQuartz、MateriApps LIVE! Docker版起動スクリプトをインストール
   * `malive`スクリプトを実行し、MateriApps LIVE!を起動
