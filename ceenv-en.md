@@ -18,10 +18,8 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 ## Files to be downloaded
 
-* [VirtualBox-*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows) or [VirtualBox-*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS): VirtualBox installer (110-130MB)
-* [ceenv-*-amd64.ova](https://sourceforge.net/projects/ceenv/files): ceenv virtual disk image (1.5GB)
-* If you are using a 32bit version of Windows, download [VirtualBox-5.2.*-*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2) and [ceenv-*-i386.ova](https://sourceforge.net/projects/ceenv/files).
-
+* [VirtualBox-*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows) or [VirtualBox-*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS): VirtualBox installer
+* [ceenv-*-amd64.ova](https://sourceforge.net/projects/ceenv/files): ceenv virtual disk image
 
 ## How to setup ceenv
 
@@ -49,9 +47,6 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     * check if “＠” key works correctly
 * Making characters in the window larger (smaller)
     * “View” menu on the host OS, then choose a scale in “Virtual Screen 1”
-* Browsing contents of ISO image file (* .iso) from the virtual machine
-    * click CD-ROM icon at the bottom of the virtual machine window frame, select “Choose disk image ...", and select the ISO image file
-    * contents of ISO image file are accessible via /media/cdrom0
 * File sharing between host OS and virtual machine
     * shutdown the virtual machine (ceenv), if it is running
     * choose ceenv-* in VirtualBox Manager window, then “Settings”
@@ -59,8 +54,6 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     * click “v” on the right of “Folder Path”, choose “Other…”, and select the folder to which the files have been copied from the USB stick memory
     * check “Auto-mount” box and press “OK”.  Then press “OK” again
     * the folder specified above can be accessed as /media/sf_... after restarting the virtual machine
-* Connect a USB stick memory to ceenv
-    * VirtualBox USB settings: https://www.virtualbox.org/manual/ch03.html#settings-usb
 
 ## References
 

@@ -18,9 +18,8 @@
 
 ## 必要なファイル
 
-* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ (110-130MB)
-* [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ (1.5GB)
-* 32bit版 Windowsの場合には、[VirtualBox-5.2.\*-\*-Win.exe](https://www.virtualbox.org/wiki/Download_Old_Builds_5_2)と[ceenv-\*-i386.ova](https://sourceforge.net/projects/ceenv/files)をダウンロードしてください
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ
+* [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ
 
 ## セットアップ
 
@@ -48,9 +47,6 @@
   * 「@」が正しく入力できることを確認
 * ウインドウの文字を大きく(小さく)したい
   * ホストOSの「ビュー」メニュー ⇒「仮想スクリーン 1」⇒ Scaleを変更
-* ISOイメージファイル(*.iso)の中身を仮想マシンから参照する
-  * 仮想マシンウインドウの枠の下にあるCD-ROMのアイコンをクリック、
-  * 「Choose disk image...」を選択し、ISOイメージファイルを開く • ISOイメージファイルの中身が、/media/cdrom0 の下に見える
 * ホストOSと仮想マシン間のファイル共有
   * 仮想マシンが走っている場合には終了する
   * VirtualBox マネージャー画面で ceenv-* を選択し「設定」
@@ -58,8 +54,6 @@
   * 「フォルダーのパス」の右側の「v」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
   * 「自動マウント」をチェックし「OK」⇒ さらに「OK」
   * 仮想マシンを起動すると、上で選択したフォルダが、/media/sf_... の下に見える
-* USBメモリを仮想マシンに接続する
-  * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
 
 ## 参考資料
 
