@@ -21,8 +21,8 @@
   * 必要なファイルのダウンロード
     * MateriApps LIVE! 4.0 1式 3.0GB (VirtualBox 6.1, MateriApps LVIE! 4.0, setup.pdf 他)
        * 以下のいずれかから MateriAppsLive-4.0.zip をダウンロードしてください
-       * DropBox: https://www.dropbox.com/s/rg3ry0qrgicvljf/MateriAppsLive-4.0.zip?dl=0
-       * Google Drive: https://drive.google.com/file/d/1639lq1P03AnNjFjo9ZzQcoz0_ZKe6MIE
+       * DropBox: https://www.dropbox.com/s/rg3ry0qrgicvljf/MateriAppsLive-4.0.zip?dl=1
+       * Google Drive: https://drive.google.com/file/d/1RWsOsVfG6VMYbcgFAdV3nho1YTP5Wk8L/view?usp=sharing
        * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-4.0/MateriAppsLive-4.0.zip/download
 
   * VirtualBoxのインストール
