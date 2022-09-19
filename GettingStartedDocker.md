@@ -2,7 +2,7 @@
 
 \[[English](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedDocker-en)/日本語\]
 
-MateriApps LIVE! Docker版はIntel/Apple Silicon (M1/M2)のいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
+MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
 
 ## セットアップ (macOS)
 
