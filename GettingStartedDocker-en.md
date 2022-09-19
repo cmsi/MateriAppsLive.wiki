@@ -9,7 +9,7 @@ MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Mac
 1. Docker Desktop for Mac
     1. Download the Doker Desktop for Mac installer from https://www.docker.com/products/docker-desktop/ and install Doker Desktop for Mac
 
-          Note: There are two types of installers, one for Intel Chips and one for Apple Chips
+          Note: There are two types of installers, one for Intel Chips and one for Apple Chips.
 
     2. Launch Docker Desktop
 
