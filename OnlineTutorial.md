@@ -6,7 +6,7 @@
 
 * PCの確認
   * Windows, Intel Mac, Linuxなど, VirtualBoxが動作するx86 PC
-     * MateriApps LIVE! VirtualBox版を利用します
+     * MateriApps LIVE! VirtualBox版を利用
      * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
         * Ctrl + Shift + ESCで「タスクマネージャ」を起動
         * 「パフォーマンス」タブを選択 →「CPU」をクリック
