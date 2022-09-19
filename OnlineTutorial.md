@@ -12,6 +12,8 @@
         * 「パフォーマンス」タブを選択 →「CPU」をクリック
         * 「仮想化：有効」となっていればOK
         * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
+     * Intel MacでｈVirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
+
   * Apple M1/M2チップ搭載のMac
      * VirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
 
@@ -41,7 +43,7 @@
 
 * MateriApps LIVE! Docker版の準備 (Apple M1/M2チップ搭載のMac)
 
-  * https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-docker に従い、Docker Desktop for Mac、XQuartz、MateriApps LIVE! Docker版起動スクリプトをインストール
+  * https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedDocker に従い、Docker Desktop for Mac、XQuartz、MateriApps LIVE! Docker版起動スクリプトをインストール
   * `malive`スクリプトを実行し、MateriApps LIVE!を起動
 
 * Web会議システム: Webex Meetings/Zoomの動作確認
