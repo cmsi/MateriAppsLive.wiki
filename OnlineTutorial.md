@@ -12,15 +12,14 @@
         * 「パフォーマンス」タブを選択 →「CPU」をクリック
         * 「仮想化：有効」となっていればOK
         * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
-     * Intel MacでｈVirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
 
   * Apple Silicon (M1/M2)搭載のMac
-     * VirtualBoxは動きません。MateriApps LIVE! Docker版を利用します
+     * VirtualBoxは動作しない。[MateriApps LIVE! Docker](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedDocker)版を利用
 
 * MateriApps LIVE! VirtualBox版の準備 (Windows, Intel Mac, x86 Linux)
   * 必要なファイルのダウンロード
     * MateriApps LIVE! 4.0 1式 3.0GB (VirtualBox 6.1, MateriApps LVIE! 4.0, setup.pdf 他)
-       * 以下のいずれかから MateriAppsLive-4.0.zip をダウンロードしてください
+       * 以下のいずれかから MateriAppsLive-4.0.zip をダウンロードする
        * DropBox: https://www.dropbox.com/s/rg3ry0qrgicvljf/MateriAppsLive-4.0.zip?dl=1
        * Google Drive: https://drive.google.com/file/d/1RWsOsVfG6VMYbcgFAdV3nho1YTP5Wk8L
        * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-4.0/MateriAppsLive-4.0.zip/download
