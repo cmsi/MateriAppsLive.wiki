@@ -1,12 +1,12 @@
-# MateriApps LIVE! (Docker version)
+# MateriApps LIVE! (Docker edition)
 
 \[English/[日本語](MateriAppsLive-docker)\]
 
 The latest version of this document is available at https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-docker-en
 
-[MateriApps LIVE! (Docker version)](http://cmsi.github.io/MateriAppsLive/) is a Docker image of MateriApps LIVE!. It is being developed and distributed as a hands-on environment of materials science application programs and also as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran), etc.
+[MateriApps LIVE! (Docker edition)](http://cmsi.github.io/MateriAppsLive/) is a Docker image of MateriApps LIVE!. It is being developed and distributed as a hands-on environment of materials science application programs and also as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran), etc.
 
-The VirtualBox version only works on Intel Mac/Windows, but the Docker version works on both of Intel/Apple M1 Macs. (It should also work on Windows, but the script is not yet ready.)
+The VirtualBox edition only works on Intel Mac/Windows, but the Docker edition works on both of Intel/Apple M1 Macs. (It should also work on Windows, but the script is not yet ready.)
 
  * What's [MateriApps](https://ma.issp.u-tokyo.ac.jp)?
 
@@ -62,7 +62,7 @@ The VirtualBox version only works on Intel Mac/Windows, but the Docker version w
 
 1. Create `$HOME/share` directory on the host OS before executing `malive`. It will be shared with MateriApps LIVE!
 
-## How to update the version of MateriApps LIVE!
+## How to upgrade MateriApps LIVE!
 
 Warning: Upgrading will erase all files except `/home/user`, including additionally installed Debian packages
 
@@ -72,7 +72,7 @@ Warning: Upgrading will erase all files except `/home/user`, including additiona
     ./malive list
     ```
 
-2. Update to the latest version (and launch it)
+2. Upgrade to the latest version (and launch it)
 
     ```
     ./malive update
