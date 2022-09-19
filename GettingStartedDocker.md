@@ -24,7 +24,7 @@ MateriApps LIVE! Docker版はIntel/Apple M1のいずれのMacでも動作しま�
 
 3. 起動スクリプトのダウンロード
 
-       1. ターミナルを開き、以下を実行する
+    1. ターミナルを開き、以下を実行する
 
       ```
       curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
