@@ -25,7 +25,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 * [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE! virtual disk image
 * [README-en.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova-en) : About MateriApps LIVE! VirtualBox Edition
 * [setup-en.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup-en.pdf) : How to setup MateriApps LIVE!
-* MD5SUM : Checksums
+* SHA256SUM : Checksums
 * In addition, sample files (* .tar.gz, * .zip, * .iso, etc.) used for hands-on sessions are included
 
 ## How to setup MateriApps LIVE!
