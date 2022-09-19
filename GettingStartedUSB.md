@@ -13,7 +13,7 @@
 3. ブートデバイスメニューを開きます.
     * ブートデバイスメニューを開く方法は, 各PCの環境に依存します. 多くのPCでは, BIOS起動時に画面にブートデバイスメニューを開くためのキー(F2, F12など)の説明が表示されますので, そのキーを押すことで開くことができます.
     * macOSでは, [option (alt)]キーを押し続けることで開きます.
-    * macOSでは画像の乱れ及び, ブートが出来ないバージョンが確認されています. 詳細は, [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)をご覧ください. また, 上記バージョン以外で起動・未起動の確認をされた場合は, [MateriApps](http://ma.cms-initiative.jp)の下にある「お問い合わせ」よりバージョン情報をお知らせください.
+    * macOSでは画像の乱れ及び, ブートが出来ないバージョンが確認されています. 詳細は, [https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems](https://github.com/cmsi/MateriAppsLive/wiki/KnownProblems), [https://github.com/cmsi/MateriAppsLive/wiki/MacBook](https://github.com/cmsi/MateriAppsLive/wiki/MacBook)をご覧ください. また, 上記バージョン以外で起動・未起動の確認をされた場合は, [MateriApps](https://ma.issp.u-tokyo.ac.jp)の下にある「お問い合わせ」よりバージョン情報をお知らせください.
 
 4. ブートデバイスの一覧からUSBメモリを選択し起動します.
 
