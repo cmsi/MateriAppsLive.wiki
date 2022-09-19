@@ -15,9 +15,9 @@
 ## リリース
 
 * README.md, README-ceenv.mdをアップデート、commit
-* materiappslive パッケージを更新: ```(cd $HOME/vagrant/development/ma-materiappslive && sh host-update.sh && git status)```
-* ova/ceenv版のREADME.htmlを更新: ```sh host-update-readme.sh```
-* バージョン番号の確認: ```cat packer/version.sh```
+* materiappslive パッケージを更新: ```(cd $HOME/ma/ma-materiappslive && sh update.sh)```
+* ova/ceenv版のREADME.htmlを更新: ```sh update-readme.sh```
+* バージョン番号の確認: ```cat config/version.sh```
 * MateriApps LIVE!を[ビルド](VirtualBoxOVABuild)
 * SourceForgeへアップロード
   - Webインターフェースでフォルダ(例: Release-2.0)を作成
