@@ -9,8 +9,8 @@
 * [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ
 * [README.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova) : MateriApps LIVE! VirtualBox版について
 * [setup.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup.pdf) : MateriApps LIVE!の設定
-* MD5SUM : チェックサム
-* その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれています
+* SHA256SUM : チェックサム
+* その他、講習会などで用いるサンプルファイル(*.tar.gz, *.zip, *.isoなど)が含まれている場合があります
 
 ## セットアップ
 
