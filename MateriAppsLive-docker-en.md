@@ -37,10 +37,10 @@ The VirtualBox edition only works on Intel Mac/Windows, but the Docker edition w
 3. MateriApps LIVE! script
     1. Open the Terminal application and execute the following lines
 
-      ```
-      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
-      chmod +x malive
-      ```
+        ```
+        curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
+        chmod +x malive
+        ```
 
 ## How to start MateriApps LIVE!
 
