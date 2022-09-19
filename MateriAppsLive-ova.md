@@ -18,11 +18,11 @@
 
     オープンソースの仮想化ソフトウェア。macOSやWindowsなどの、既存のオペレーティングシステム(ホストOS)の上で、別のOS (ゲストOS)を実行することができます。サポートされるホストOSはLinux、macOS、Windows、Solaris。ゲストOSとしては、FreeBSD、Linux、OpenBSD、OS/2 Warp、Windows、macOS、Solarisなど、x86/x64アーキテクチャのOSであれば基本的には動作します。GNU General Public License (GPL) Version2の下で公開・配布されています。
 
-## USBメモリに含まれるファイル
+## 配布ファイル
 
 * [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for macOS
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for Windows
-* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ(64bit版)
+* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ
 * [README.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova) : MateriApps LIVE! VirtualBox版について
 * [setup.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup.pdf) : MateriApps LIVE!の設定
 * MD5SUM : チェックサム
@@ -30,10 +30,7 @@
 
 ## セットアップ
 
-1. USBメモリの内容をハードディスクにコピー
-
-   すべてのファイルをPC(デスクトップ等)にコピーする
-
+1. 配布ファイル一式をダウンロード
 2. VirtualBoxインストーラを起動し、VirtualBoxをインストール
 3. MateriAppsLive-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 4. Oracle VM VirtualBoxマネージャー画面で「MateriAppsLive」を選択し、「起動」
@@ -43,20 +40,13 @@
 
 ## <a name="sharing"></a>MateriApps LIVE! とのファイルのやりとり
 
-1. ISOイメージファイル(*.iso)の中身を仮想マシンから参照する
-    1. 仮想マシンウインドウの枠の下にあるCD-ROMのアイコンをクリック、「Choose disk image...」を選択し、ISOイメージファイルを開く
-    2. ISOイメージファイルの中身が、/media/cdrom0 の下に見える
-
-2. ホストOSと仮想マシン間のファイル共有
+1. ホストOSと仮想マシン間のファイル共有
     1. 仮想マシンが走っている場合には終了する
     2. VirtualBox マネージャー画面で MateriAppsLive-* を選択し「設定」
     3. 「共有フォルダー」タブを開き、右側の「+」(新規共有フォルダーを追加します)をクリック
     4. 「フォルダーのパス」の右側の「ｖ」マークをクリックし、「その他」を選択。さきほどUSBメモリからコピーしたフォルダーを選択する
     5. 「自動マウント」をチェックし「OK」⇒ さらに「OK」
-    5. 仮想マシンを起動すると、上で選択したフォルダが、/media/sf_... の下に見える
-
-3. USBメモリを仮想マシンに接続する
-    * VirtualBoxのUSBセットアップ: https://sites.google.com/site/owlnetvista/virtualpc200725
+    6. 仮想マシンを起動すると、上で選択したフォルダが、/media/sf_... の下に見える
 
 ## 参考資料
 
