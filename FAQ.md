@@ -60,3 +60,7 @@
   * キーボードの CapsLock と Control を入れ替えたい
 
     * 「スタートメニュー」⇒「System Tools」⇒「Swap CapsLock and Control」 (あるいはターミナルで「setxkbmap -option ctrl:swapcaps」を実行)
+
+  * MateriApps LIVE!を再起動すると、キーボードの設定がもとに戻ってしまう
+
+    * ホームディレクトリにある `~/.bashrc` というファイルの最後に `setxkbmap -layout jp` などを書いておく
