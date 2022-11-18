@@ -31,6 +31,10 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
       chmod +x malive
       ```
 
+## MateriApps LIVE!とのファイルのやりとり
+
+1. `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
+
 ## MateriApps LIVE!の実行
 
 1. ターミナルを開き、以下を実行する
@@ -46,10 +50,6 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 3. MateriApps LIVE!上でシミュレーション等を実行
 
 4. `exit`でMateriApps LIVE!からログアウトする。MateriApps LIVE!上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
-
-## MateriApps LIVE!とのファイルのやりとり
-
-1. `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
 
 ## MateriApps LIVE!のバージョンアップ
 
