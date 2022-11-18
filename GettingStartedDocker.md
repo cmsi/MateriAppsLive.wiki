@@ -33,7 +33,8 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 
 ## MateriApps LIVE!とのファイルのやりとり
 
-1. `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
+- `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
+  - すでに `malive` を実行していた場合は、 後述するアンインストール方法 (`malive remove`) で一度アンインストールしてやりなおす
 
 ## MateriApps LIVE!の実行
 
