@@ -30,6 +30,10 @@ MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Mac
       chmod +x malive
       ```
 
+## How to transfer files from/to MateriApps LIVE!
+
+1. Create `$HOME/share` directory on the host OS before executing `malive`. It will be shared with MateriApps LIVE!
+
 ## How to start MateriApps LIVE!
 
 1. Open the Terminal application and execute the following line
@@ -45,10 +49,6 @@ MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Mac
 3. Run simulations, etc. on MateriApps LIVE!
 
 4. Log out of MateriApps LIVE! with `exit`. All the files created on MateriApps LIVE! will be kept at the next login unless the container is removed
-
-## How to transfer files files from/to MateriApps LIVE!
-
-1. Create `$HOME/share` directory on the host OS before executing `malive`. It will be shared with MateriApps LIVE!
 
 ## How to upgrade MateriApps LIVE!
 
