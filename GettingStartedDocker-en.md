@@ -20,7 +20,7 @@ MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Mac
 
     3. Open "Preferences..." from "XQuartz" menu,  choose "Security" tab, and check "Authenticate connections" and "Allow connections from network clients"
 
-    4. Exit XQuartz
+    4. Quit XQuartz
 
 3. MateriApps LIVE! script
     1. Open the Terminal application and execute the following lines
