@@ -7,7 +7,7 @@
    git checkout -b release-2.0 develop
    ```
 * config/version.shにバージョン番号を設定し、commit (```git commit -m "Bump version to 2.0"```)
-* MateriApps LIVE! (64bit, 32bit)を[ビルド](VirtualBoxOVABuild)し、テスト・修正を行う
+* MateriApps LIVE! (VirtualBox版)を[ビルド](VirtualBoxOVABuild)し、テスト・修正を行う
   - 必要であれば何度かBeta版 or RC (Release Candidate)を作成 & 公開する
   - ```wget -O - https://github.com/cmsi/MateriAppsLive/raw/develop/packer/script/96_check.sh | sh```
   - ```wget -O - https://github.com/cmsi/MateriAppsLive/raw/develop/packer/script/97_check-ma.sh | sh```
