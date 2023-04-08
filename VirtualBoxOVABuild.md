@@ -10,7 +10,7 @@
 
 ## Debian Installer のダウンロード
 
-* 適当なフォルダに移動し、```packer/download-10.sh``` と ```packer/download-11.sh``` を実行
+* 適当なフォルダに移動し、```packer/download-debian11.sh``` を実行
 
 ## 必要なファイルの準備
 
