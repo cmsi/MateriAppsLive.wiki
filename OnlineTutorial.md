@@ -18,23 +18,23 @@
 
 * MateriApps LIVE! VirtualBox版の準備 (Windows, Intel Mac, x86 Linux)
   * 必要なファイルのダウンロード
-    * MateriApps LIVE! 4.0 1式 3.0GB (VirtualBox 6.1, MateriApps LVIE! 4.0, setup.pdf 他)
-       * 以下のいずれかから MateriAppsLive-4.0.zip をダウンロードする
-       * DropBox: https://www.dropbox.com/s/rg3ry0qrgicvljf/MateriAppsLive-4.0.zip?dl=1
-       * Google Drive: https://drive.google.com/file/d/1RWsOsVfG6VMYbcgFAdV3nho1YTP5Wk8L
-       * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-4.0/MateriAppsLive-4.0.zip/download
+    * MateriApps LIVE! 4.1 1式 3.1GB (VirtualBox 7.0, MateriApps LVIE! 4.1, setup.pdf 他)
+       * 以下のいずれかから MateriAppsLive-4.1.zip をダウンロードする
+       * DropBox: https://www.dropbox.com/...
+       * Box: https://box.com/...
+       * SourceForge: https://sourceforge.net/projects/materiappslive/files/Release-4.1/MateriAppsLive-4.1.zip/download
 
   * VirtualBoxのインストール
-    * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。WindowsではVirutalBox-6.1...-Win.exeファイル、macOSではVirutalBox-6.1...-OSX.dmgをダブルクリックしてインストールを実行する
+    * ダウンロードしたzipファイルを展開すると、VirtualBoxインストーラが含まれている。WindowsではVirutalBox-7.0...-Win.exeファイル、macOSではVirutalBox-7.0...-OSX.dmgをダブルクリックしてインストールを実行する
     * macOSではOSのセキュリティー機能により、VirtualBoxが正しくインストールできない場合がある。インストール後、「システム環境設定」の「セキュリティーとプライバシー」を開いて、Oracleのソフトウェアがブロックされている場合には、「許可」した後、VirtualBoxを再インストールする (参考: https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-1)
 
   * MateriApps LIVE!のインポート
-    * 配布ファイルに含まれているMateriAppsLive-4.0-amd64.ovaをダブルクリック
+    * 配布ファイルに含まれているMateriAppsLive-4.1-amd64.ovaをダブルクリック
     * VirtualBoxが起動してインポート画面が開くので「インポート」ボタンを押す
-    * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-4.0-amd64が表示されていることを確認する
+    * 2〜3分でインポートが完了する。VirtualBoxマネージャーの仮想マシン一覧にMateriAppsLive-4.1-amd64が表示されていることを確認する
 
   * MateriApps LIVE!の起動
-    * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-4.0-amd64を選択し「起動」
+    * VirtualBoxマネージャーの仮想マシン一覧からMateriAppsLive-4.1-amd64を選択し「起動」
     * 新しいウィンドウが開き、MateriApps LIVE!が起動
     * ユーザ名: user パスワード: live でログインする
     * スタートメニュー → System Tools → LXTerminalでターミナルが立ち上がる
