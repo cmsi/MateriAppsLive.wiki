@@ -31,6 +31,14 @@
   - リリースノート(README.md)をWebインターフェースを用いてアップロード
   - Default Download を変更
 
+* Docker版のbuild & upload
+
+   ```sh
+   cd docker
+   sh build-upload-image-malive.sh
+   sh build-upload-image-ceenv.sh
+   ```
+
 * masterにマージしtagを付ける. 例)
 
    ```sh
