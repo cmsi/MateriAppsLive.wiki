@@ -42,7 +42,7 @@
 * masterにマージしtagを付ける. 例)
 
    ```sh
-   git checkout master
+   git switch master
    git merge --no-ff release-1.0
    git tag -a 1.0
    ```
@@ -50,7 +50,7 @@
 * developにマージした後, リリースブランチを削除. 例)
 
    ```sh
-   git checkout develop
+   git switch develop
    git merge --no-ff release-1.0
    git branch -d release-1.0
    ```
