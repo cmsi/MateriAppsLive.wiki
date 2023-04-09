@@ -6,7 +6,7 @@
 
 [MateriApps LIVE! (Docker版)](http://cmsi.github.io/MateriAppsLive/)はDocker上で動作するMateriApps LIVE!イメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
-VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIntel/Apple M1のいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
+VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIntel/Apple SiliconのいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
 
  * [MateriApps](https://ma.issp.u-tokyo.ac.jp)とは?
 
