@@ -2,9 +2,9 @@
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedDocker)\]
 
-MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Macs. (It should also work on Windows, but the script is not yet ready.)
+MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. (It should also work on Windows, but the script is not yet ready.)
 
-## How to setup MateriApps LIVE! (macOS)
+## How to set up MateriApps LIVE! (macOS)
 
 1. Docker Desktop for Mac
     1. Download the Docker Desktop for Mac installer from https://www.docker.com/products/docker-desktop/ and install Docker Desktop for Mac
@@ -21,6 +21,12 @@ MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Mac
     3. Open "Preferences..." from "XQuartz" menu,  choose "Security" tab, and check "Authenticate connections" and "Allow connections from network clients"
 
     4. Quit XQuartz
+
+3. Check of XQuartz installation
+
+    1. Open the Terminal application, run `xeyes`, and confirm that the eyes are displayed.
+
+        Tip: If it does not show up, reboot your PC to make sure.
 
 3. MateriApps LIVE! script
     1. Open the Terminal application and execute the following lines
@@ -44,9 +50,9 @@ MateriApps LIVE! Docker edition works on both of Apple Silicon (M1/M2)/Intel Mac
     
     N.B.: The first time will take a while as the Docker image is downloaded and the container is created.
     
-2. Login to MateriApps LIVE! is automatically performed and the prompt (`user@malive:~$ `) will be displayed.
+2. Log in to MateriApps LIVE! is automatically performed, and the prompt (`user@malive:~$ `) will be displayed.
 
-3. Run simulations, etc. on MateriApps LIVE!
+3. Run simulations, etc., on MateriApps LIVE!
 
 4. Log out of MateriApps LIVE! with `exit`. All the files created on MateriApps LIVE! will be kept at the next login unless the container is removed
 
@@ -84,7 +90,7 @@ Warning: Uninstallation process will erase all files except for `/home/user
     ./malive remove 4.0
     ```
     
-The above operation does not erase the contents under `/home/user`. When a new version of MateriApps LIVE! is installed, the previous contents of `/home/user` are preserved. To completely delete the contents of `/home/user`, execute the following
+The above operation does not erase the contents under `/home/user`. When a new version of MateriApps LIVE! is installed, the previous contents of `/home/user` are preserved. To completely delete the contents of `/home/user`, execute the following:
 
 ```
 docker volume rm malive-vol
