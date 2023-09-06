@@ -53,5 +53,5 @@
 
 ## 講習会資料
 
-* 「MateriApps LIVE!の設定/How to setup MateriApps LIVE!」 ([setup.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup.pdf)/[setup-en.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup-en.pdf)): ダウンロードしたzipファイル(MateriApps LIVE! 一式)に含まれている
+* 「MateriApps LIVE!の設定/How to setup MateriApps LIVE!」 ([setup.pdf](https://speakerdeck.com/wistaria/materiapps-live-noshe-ding)/[setup-en.pdf](https://speakerdeck.com/wistaria/how-to-setup-materiapps-live)): ダウンロードしたzipファイル(MateriApps LIVE! 一式)に含まれている
 * その他、当日使用する講習会資料はSlack等で配布
