@@ -11,7 +11,11 @@ MateriAppsアプリケーションをDebian (Bullseye/Buster/Stretch), Ubuntu (J
    sudo sh setup.sh
    ```
 
-1. MateriAppsアプリケーション・ツールのインストール
+   基本となる重要なインストールが上記のコマンドで完了する。下記の2.は導入したいアプリをインストールするためのコマンド
+
+2. MateriAppsアプリケーション・ツールのインストール　
+
+   導入したいアプリを選択して:の後のコマンドを入力してインストールする。sudo 以降をコピー&ペーストすればよい
 
     * Abinit: `sudo apt -y install abinit`
     * AkaiKKR: `sudo apt -y install akaikkr`
@@ -45,7 +49,9 @@ MateriAppsアプリケーションをDebian (Bullseye/Buster/Stretch), Ubuntu (J
     * Xcrysden: `sudo apt -y install xcrysden`
     * XTAPP: `sudo apt -y install xtapp xtapp-ps xtapp-util`
 
-### 参考: スクリプトの中では以下を実行している
+   上記でインストールは済んでいるため問題が生じていない場合は下記の"参考"を行う必要はない（WSL2でのUbuntu 22.04.1 LTSで検証済み。別件だがliblammpsは上手くいかないのを確認）
+
+### 参考: 上記のスクリプト（setup.sh）の中では以下を実行している
 
 1. /etc/apt/sources.list.d/ の下に以下のいずれかのファイルを配置する
 
