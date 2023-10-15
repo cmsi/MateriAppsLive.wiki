@@ -14,7 +14,7 @@
 
 ## リリース
 
-* README.md, README-ceenv.mdをアップデート、commit
+* README-new.mdをREAME.mdに移動, README-ceenv.mdをアップデート、commit
 * materiappslive パッケージを更新: ```(cd $HOME/ma/ma-materiappslive && sh update.sh)```
 * ova/ceenv版のREADME.htmlを更新: ```sh update-readme.sh```
 * バージョン番号の確認: ```cat config/version.sh```
