@@ -7,27 +7,13 @@
   1. 「MateriApps」メニューから「GAMESS Setup」を実行 (ターミナルでgamess-setupを直接実行しても良い)
   1. ユーザ名(```source```)とパスワードを入力し、「Install」をクリック
   1. インストール完了のダイアログが出るまで5〜10分程度待つ(実行状況はウィンドウに表示される)
-  1. スクリプトrungsが$HOME/binの下に、サンプル入力ファイルは$HOME/share/gamess/testsの下にインストールされる
+  1. スクリプトrungsが$HOME/binの下に、サンプル入力ファイルは$HOME/gamess/testsの下にインストールされる
 
 # GAMESSの実行例
-
-  1. スクラッチディレクトリの作成
-
-     ```sh
-     mkdir $HOME/scr
-     ```
-
-  1. 以前の実行結果の削除
-
-     ```sh
-     rm $HOME/scr/exam01.*
-     ```
 
   1. 入力ファイルの準備と実行(1プロセスでの実行)
 
      ```sh
-     mkdir gamess
-     cd gamess
-     cp $HOME/share/gamess/tests/standard/exam01.inp .
+     cp $HOME/gamess/tests/standard/exam01.inp .
      rungms exam01.inp 00 1
      ```
