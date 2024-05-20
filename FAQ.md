@@ -4,6 +4,7 @@
 * [Login and Logout / ログイン・ログアウト](#login)
 * [Display / ディスプレイ](#display)
 * [Keyboard / キーボード](#keyboard)
+* [Debian/Ubuntuパッケージ](#package)
 
 ***
 
@@ -64,3 +65,14 @@
   * MateriApps LIVE!を再起動すると、キーボードの設定がもとに戻ってしまう
 
     * ホームディレクトリにある `~/.bashrc` というファイルの最後に `setxkbmap -layout jp` などを書いておく
+
+*** 
+
+* <a name="package"></a>Debian/Ubuntuパッケージ
+  * `sudo apt-get update`すると`An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error...`というメッセージが表示される
+
+    * MateriApps LIVE!リポジトリの証明書の期限が切れているのが原因。以下を実行して証明書を更新する (参考: https://github.com/cmsi/MateriAppsLive/issues/327)
+
+      ```
+      curl -fsSL https://sf.net/projects/materiappslive/files/Debian/sources/update.sh | sudo bash
+      ```
