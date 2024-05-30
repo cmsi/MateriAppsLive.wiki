@@ -86,3 +86,10 @@
       ```
       curl -fsSL https://sf.net/projects/materiappslive/files/Debian/sources/update.sh | sudo bash
       ```
+      
+      `curl`でSSL証明書関係のエラーが出る場合には、代わりに以下を試してみる
+
+      ```
+      wget -q --no-check-certificate -O - https://sf.net/projects/materiappslive/files/Debian/sources/update.sh | sudo bash
+      ```
+      
