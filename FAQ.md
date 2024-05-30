@@ -1,6 +1,7 @@
 # FAQ Frequently Asked Questions / よくある質問
 
 * [VirtualBox関連](#virtualbox)
+* [Docker関連](#docker)
 * [Login and Logout / ログイン・ログアウト](#login)
 * [Display / ディスプレイ](#display)
 * [Keyboard / キーボード](#keyboard)
@@ -28,6 +29,15 @@
     VirtualBox 6.1.4/6.1.6に付属のVirtualBox Guest Additionsにはバグがあり、ホストとゲストの間で「クリップボードの共有」や「共有フォルダ」がうまく働かない
 
     [2020/08/01 更新] VirtualBox 6.1.12 付属のVirtualBox Guest Additionsではクリップボード共有、共有フォルダともに正常動作することを確認
+
+***
+
+* <a name="docker"></a>Docker関連
+  * `sudo`が実行できない
+    * `sudo`から始まるコマンドを実行した際に`[sudo] password for user:`と表示されたらパスワードの`live`を入力しエンターを押す。
+      * なお、入力したパスワードは画面には表示されないので注意。パスワードを間違えてエンターを押すと`Sorry, try again.`と表示されるので再度正しいパスワード`live`を入力しエンターを押す。
+      * 正しく入力しているはずなのに`Sorry, try again.`と表示される場合はキーボードからの入力が英数字になっているか確認するなど、意図通りに入力されているか確認する。
+      * 3回パスワードを間違えるとコマンドが終了するため、再度`sudo`を含むコマンドを実行し、やり直す。
 
 ***
 
