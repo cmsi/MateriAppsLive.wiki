@@ -5,7 +5,7 @@
 * [Login and Logout / ログイン・ログアウト](#login)
 * [Display / ディスプレイ](#display)
 * [Keyboard / キーボード](#keyboard)
-* [Debian/Ubuntuパッケージ](#package)
+* [Debian/Ubuntu Repository / リポジトリ](#package)
 
 ***
 
