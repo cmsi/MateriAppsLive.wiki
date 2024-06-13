@@ -78,16 +78,16 @@
 
 *** 
 
-* <a name="package"></a>Debian/Ubuntuパッケージ
-  * `sudo apt-get update`すると`An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error...`というメッセージが表示される
+* <a name="package"></a>Debian/Ubuntu Repository / リポジトリ
+  * An error occurred when executing `sudo apt-get update`: `An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error...` / `sudo apt-get update`すると`An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error...`というメッセージが表示される
 
-    * MateriApps LIVE!リポジトリの証明書の期限が切れているのが原因。以下を実行して証明書を更新する (参考: https://github.com/cmsi/MateriAppsLive/issues/327)
+    * The reason is that the certificate in the MateriApps LIVE! repository has expired. Renew the certificate by doing the following. / MateriApps LIVE!リポジトリの証明書の期限が切れているのが原因。以下を実行して証明書を更新する (See https://github.com/cmsi/MateriAppsLive/issues/327)
 
       ```
       curl -fsSL https://sf.net/projects/materiappslive/files/Debian/sources/update.sh | sudo bash
       ```
       
-      `curl`でSSL証明書関係のエラーが出る場合には、代わりに以下を試してみる
+      If you get an SSL certificate-related error with `curl`, try the following instead. / `curl`でSSL証明書関係のエラーが出る場合には、代わりに以下を試してみる
 
       ```
       wget -q --no-check-certificate -O - https://sf.net/projects/materiappslive/files/Debian/sources/update.sh | sudo bash
