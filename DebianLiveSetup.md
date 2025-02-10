@@ -2,9 +2,9 @@
 
 ## Versions of Software/ソフトウェアのバージョン
 
-- VirtualBox 6.1.32
-- Vagrant 2.2.19
-- Packer 1.7.9
+- VirtualBox 7.1.4
+- Vagrant 2.4.3
+- Packer 1.12.0
 - Check versions/バージョン確認
   ```sh
   VBoxManage -v; vagrant --version; packer --version
@@ -14,28 +14,29 @@
 
 ### VirtualBox, Vagrant, Packerのインストール (macOS)
 
-1. Homebrewを使う場合
+1. Homebrewを使う場合 (packerはインストールできない)
    ```
    brew install --cask virtualbox
    brew install --cask vagrant
-   brew install packer
    ```
 
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Vagrant のインストール https://www.vagrantup.com/downloads.html
    ```sh
-   VERSION=2.2.19
-   curl -L -o $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_x86_64.dmg
-   open $HOME/Downloads/vagrant_${VERSION}_x86_64.dmg
+   VERSION=2.4.3
+   ARCH=arm64 (あるいは amd64)
+   curl -L -o $HOME/Downloads/vagrant_${VERSION}_${ARCH}.dmg https://releases.hashicorp.com/vagrant/${VERSION}/vagrant_${VERSION}_${ARCH}.dmg
+   open $HOME/Downloads/vagrant_${VERSION}_${ARCH}.dmg
    vagrant plugin install vagrant-vbguest
    ```
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.7.9
-   curl -L -o $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_amd64.zip
-   open $HOME/Downloads/packer_${VERSION}_darwin_amd64.zip
+   VERSION=1.12.0
+   ARCH=arm64 (あるいは amd64)
+   curl -L -o $HOME/Downloads/packer_${VERSION}_darwin_${ARCH}.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_${ARCH}.zip
+   open $HOME/Downloads/packer_${VERSION}_darwin_${ARCH}.zip
    sudo mkdir -p /opt/packer-${VERSION}
-   sudo cp $HOME/Downloads/packer /opt/packer-${VERSION}
+   sudo cp $HOME/Downloads/packer_${VERSION}_darwin_${ARCH}/packer /opt/packer-${VERSION}
    sudo rm -f /opt/packer
    sudo ln -s packer-${VERSION} /opt/packer
    ```
