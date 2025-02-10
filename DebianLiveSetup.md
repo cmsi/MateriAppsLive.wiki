@@ -18,6 +18,7 @@
    ```
    brew install --cask virtualbox
    brew install --cask vagrant
+   vagrant plugin install vagrant-vbguest
    ```
 
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
@@ -39,6 +40,7 @@
    sudo cp $HOME/Downloads/packer_${VERSION}_darwin_${ARCH}/packer /opt/packer-${VERSION}
    sudo rm -f /opt/packer
    sudo ln -s packer-${VERSION} /opt/packer
+   /opt/packer/packer plugins install github.com/hashicorp/virtualbox
    ```
 
    環境変数PATHに /opt/packer を追加
