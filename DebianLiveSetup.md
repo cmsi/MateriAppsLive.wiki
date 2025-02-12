@@ -2,7 +2,7 @@
 
 ## Versions of Software/ソフトウェアのバージョン
 
-- VirtualBox 7.1.4
+- VirtualBox 7.1.6
 - Packer 1.12.0
 - Check versions/バージョン確認
   ```sh
