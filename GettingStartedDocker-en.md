@@ -32,20 +32,19 @@ MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. (It s
     1. Open the Terminal application and execute the following lines
 
       ```
-      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
-      chmod +x malive
+      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
       ```
 
 ## How to transfer files from/to MateriApps LIVE!
 
-1. Create `$HOME/share` directory on the host OS before executing `malive`. It will be shared with MateriApps LIVE!
+1. Create `$HOME/share` directory on the host OS before executing `sh malive.sh`. It will be shared with MateriApps LIVE!
 
 ## How to start MateriApps LIVE!
 
 1. Open the Terminal application and execute the following line
 
     ```
-    ./malive
+    sh malive.sh
     ```
     
     N.B.: The first time will take a while as the Docker image is downloaded and the container is created.
@@ -63,13 +62,13 @@ Warning: Upgrading will erase all files except `/home/user`, including additiona
 1. Check the published version and the currently installed version
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
 2. Upgrade to the latest version (and launch it)
 
     ```
-    ./malive update
+    sh malive.sh update
     ```
 
 ## How to uninstall MateriApps LIVE!
@@ -79,7 +78,7 @@ Warning: Uninstallation process will erase all files except for `/home/user
 1. Check the currently installed version
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
     In the following, we assume the version number to be deleted is 4.0
@@ -87,7 +86,7 @@ Warning: Uninstallation process will erase all files except for `/home/user
 2. Uninstall MateriApps LIVE!
 
     ```
-    ./malive remove 4.0
+    sh malive.sh remove 4.0
     ```
     
 The above operation does not erase the contents under `/home/user`. When a new version of MateriApps LIVE! is installed, the previous contents of `/home/user` are preserved. To completely delete the contents of `/home/user`, execute the following:
