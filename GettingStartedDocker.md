@@ -32,21 +32,20 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
     1. ターミナルを開き、以下を実行する
 
       ```
-      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
-      chmod +x malive
+      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
       ```
 
 ## MateriApps LIVE!とのファイルのやりとり
 
-- `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
-  - すでに `malive` を実行していた場合は、 後述するアンインストール方法 (`malive remove`) で一度アンインストールしてやりなおす
+- `malive.sh`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
+  - すでに `malive.sh` を実行していた場合は、 後述するアンインストール方法 (`sh malive.sh remove`) で一度アンインストールしてやりなおす
 
 ## MateriApps LIVE!の実行
 
 1. ターミナルを開き、以下を実行する
 
     ```
-    ./malive
+    sh malive.sh
     ```
     
     注: 初回はDockerイメージのダウンロード・コンテナの作成が行われるため、しばらく時間かかる
@@ -64,13 +63,13 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 1. 公開されているバージョンと現在インストールされているバージョンの確認
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
 2. 最新版へのアップデート(と起動)
 
     ```
-    ./malive update
+    sh malive.sh update
     ```
 
 ## MateriApps LIVE!のアンインストール
@@ -80,7 +79,7 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 1. 現在インストールされているバージョンの確認
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
     以下では、削除するバージョン番号を 4.0 と仮定する
@@ -88,7 +87,7 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 2. MateriApps LIVE!のアンインストール
 
     ```
-    ./malive remove 4.0
+    sh malive.sh remove 4.0
     ```
     
 上記の操作を行っても、`/home/user` 以下は消えない。新しいバージョンのMateriApps LIVE!をインストールすると、以前の`/home/user`の内容が保存されている。`/home/user`の内容も完全に削除するには以下を実行する
