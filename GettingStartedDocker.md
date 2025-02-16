@@ -22,6 +22,8 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 
     4. いったん、XQuartzを終了する
 
+    5. ターミナルを開き、`defaults write org.xquartz.X11 enable_iglx -bool true` を実行する
+
 3. XQuartzの動作確認
     1. ターミナルを開き、`xeyes` を実行し、眼が表示されることを確認する
 
