@@ -55,6 +55,8 @@
    cd /opt/packer-${VERSION}
    sudo curl -L -o packer_${VERSION}_linux_amd64.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_linux_amd64.zip
    sudo unzip packer_${VERSION}_linux_amd64.zip
+   ```
+   ```sh
    sudo rm -f packer_${VERSION}_linux_amd64.zip
    sudo rm -f /opt/packer
    sudo ln -s packer-${VERSION} /opt/packer
