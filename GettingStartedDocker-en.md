@@ -57,14 +57,13 @@ MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. It al
 
 ## How to start MateriApps LIVE!
 
-3. Download MateriApps LIVE! script
-    1. Open the Terminal application and execute the following lines
+1. Open the Terminal application and execute the following lines
 
       ```
       curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
       ```
 
-1. Open the Terminal application and execute the following line
+2. Open the Terminal application and execute the following line
 
     ```
     sh malive.sh
@@ -72,11 +71,11 @@ MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. It al
     
     N.B.: The first time will take a while as the Docker image is downloaded and the container is created.
     
-2. Log in to MateriApps LIVE! is automatically performed, and the prompt (`user@malive:~$ `) will be displayed.
+3. Log in to MateriApps LIVE! is automatically performed, and the prompt (`user@malive:~$ `) will be displayed.
 
-3. Run simulations, etc., on MateriApps LIVE!
+4. Run simulations, etc., on MateriApps LIVE!
 
-4. Log out of MateriApps LIVE! with `exit`. All the files created on MateriApps LIVE! will be kept at the next login unless the container is removed
+5. Log out of MateriApps LIVE! with `exit`. All the files created on MateriApps LIVE! will be kept at the next login unless the container is removed
 
 ## How to upgrade MateriApps LIVE!
 
