@@ -93,6 +93,12 @@ Warning: Upgrading will erase all files except `/home/user`, including additiona
     sh malive.sh update
     ```
 
+3. Upgrade to the specified version (and launch it)
+
+    ```
+    sh malive.sh version [version]
+    ```
+
 ## How to uninstall MateriApps LIVE!
 
 Warning: Uninstallation process will erase all files except for `/home/user
