@@ -2,9 +2,9 @@
 
 \[English/[日本語](https://github.com/cmsi/MateriAppsLive/wiki/GettingStartedDocker)\]
 
-MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. (It should also work on Windows, but the script is not yet ready.)
+MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. It also works in WSL2 (Windows Subsystem for Linux 2) on Windows 11.
 
-## How to set up MateriApps LIVE! (macOS)
+## Preparation (macOS)
 
 1. Docker Desktop for Mac
     1. Download the Docker Desktop for Mac installer from https://www.docker.com/products/docker-desktop/ and install Docker Desktop for Mac
@@ -30,18 +30,39 @@ MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. (It s
 
         Tip: If it does not show up, reboot your PC to make sure.
 
-3. MateriApps LIVE! script
-    1. Open the Terminal application and execute the following lines
+## Preparation (Windows 11)
 
-      ```
-      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
-      ```
+1. Install WSL2
+    1. Open the command prompt with administrator privileges and execute `wsl --install`
+    2. Open Ubuntu and set your username and password
+
+2. Install Docker
+    1. Open Ubuntu and execute the following lines
+    
+        ```
+        sudo apt-get install ca-certificates curl
+        sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(lsb_release -sc) stable" | sudo tee /etc/apt/sources.list.d/docker.list
+        sudo apt-get update
+        sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+        sudo usermod -aG docker $USER
+        ```
+
+    2. Close Ubuntu and restart
 
 ## How to transfer files from/to MateriApps LIVE!
 
 1. Create `$HOME/share` directory on the host OS before executing `sh malive.sh`. It will be shared with MateriApps LIVE!
 
 ## How to start MateriApps LIVE!
+
+3. Download MateriApps LIVE! script
+    1. Open the Terminal application and execute the following lines
+
+      ```
+      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
+      ```
 
 1. Open the Terminal application and execute the following line
 
