@@ -29,13 +29,26 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 
         ヒント: 表示されない場合は、一度PCを再起動して確かめてみる
 
-3. 起動スクリプトのダウンロード
+## セットアップ (Windows 11)
 
-    1. ターミナルを開き、以下を実行する
+1. WSL2 のインストール
+    1. コマンドプロンプトを管理者権限で開き、`wsl --install`を実行
+    2. Ubuntuを開き、ユーザ名とパスワードを設定
 
-      ```
-      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
-      ```
+2. Dockerのインストール
+    1. Ubuntuを開き、以下を実行する
+    
+        ```
+        sudo apt-get install ca-certificates curl
+        sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(lsb_release -sc) stable" | sudo tee /etc/apt/sources.list.d/docker.list
+        sudo apt-get update
+        sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+        sudo usermod -aG docker $USER
+        ```
+
+    2. Ubuntu閉じて再起動する
 
 ## MateriApps LIVE!とのファイルのやりとり
 
@@ -47,16 +60,22 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 1. ターミナルを開き、以下を実行する
 
     ```
+    curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
+    ```
+
+2. MateriApps LIVE!を起動
+
+    ```
     sh malive.sh
     ```
     
     注: 初回はDockerイメージのダウンロード・コンテナの作成が行われるため、しばらく時間かかる
     
-2. MateriApps LIVE!へのログインが自動的に行われ、プロンプト(`user@malive:~$ `)が表示される
+3. MateriApps LIVE!へのログインが自動的に行われ、プロンプト(`user@malive:~$ `)が表示される
 
-3. MateriApps LIVE!上でシミュレーション等を実行
+4. MateriApps LIVE!上でシミュレーション等を実行
 
-4. `exit`でMateriApps LIVE!からログアウトする。MateriApps LIVE!上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
+5. `exit`でMateriApps LIVE!からログアウトする。MateriApps LIVE!上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
 
 ## MateriApps LIVE!のバージョンアップ
 
@@ -72,6 +91,12 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 
     ```
     sh malive.sh update
+    ```
+
+3. バージョンを指定した更新(と起動)
+
+    ```
+    sh malive.sh version [バージョン番号]
     ```
 
 ## MateriApps LIVE!のアンインストール
