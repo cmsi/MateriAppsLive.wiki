@@ -6,7 +6,7 @@
 
 [MateriApps LIVE! (Docker版)](http://cmsi.github.io/MateriAppsLive/)はDocker上で動作するMateriApps LIVE!イメージです。計算物質科学アプリケーションのハンズオン環境としてだけでなく、UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)、プログラミング(C, C++, Fortran)などの実習環境として使うことも想定して製作・配布しています。
 
-VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIntel/Apple SiliconのいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
+MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも動作します。Windows 11上のWSL2 (Windows Subsystem for Linux 2)でも動作します。
 
  * [MateriApps](https://ma.issp.u-tokyo.ac.jp)とは?
 
@@ -21,7 +21,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 1. Docker Desktop for Macのインストール
     1. https://www.docker.com/products/docker-desktop/ から、Doker Desktop for Macインストーラをダウンロード・インストール
 
-          注: インストーラには、Intel Chip用、Apple Chip用の二種類あるが、使用しているMacに対応したものをダウンロードすること
+          注: インストーラには、Intel Chip用、Apple Silicon用の二種類あるが、使用しているMacに対応したものをダウンロードすること
 
     2. Docker Desktopを起動する
 
@@ -34,34 +34,55 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 
     4. いったん、XQuartzを終了する
 
-3. 起動スクリプトのダウンロード
+    5. ターミナルを開き、`defaults write org.xquartz.X11 enable_iglx -bool true` を実行する
 
-    1. ターミナルを開き、以下を実行する
+## セットアップ (Windows 11)
 
+1. WSL2 のインストール
+    1. コマンドプロンプトを管理者権限で開き、`wsl --install`を実行
+    2. Ubuntuを開き、ユーザ名とパスワードを設定
+
+2. Dockerのインストール
+    1. Ubuntuを開き、以下を実行する
+    
         ```
-        curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
-        chmod +x malive
+        sudo apt-get install ca-certificates curl
+        sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(lsb_release -sc) stable" | sudo tee /etc/apt/sources.list.d/docker.list
+        sudo apt-get update
+        sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+        sudo usermod -aG docker $USER
         ```
+
+    2. Ubuntu閉じて再起動する
+
+## MateriApps LIVE!とのファイルのやりとり
+
+- `malive.sh`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
+  - すでに `malive.sh` を実行していた場合は、 後述するアンインストール方法 (`sh malive.sh remove`) で一度アンインストールしてやりなおす
 
 ## MateriApps LIVE!の実行
 
 1. ターミナルを開き、以下を実行する
 
     ```
-    ./malive
+    curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
+    ```
+
+2. MateriApps LIVE!を起動
+
+    ```
+    sh malive.sh
     ```
     
     注: 初回はDockerイメージのダウンロード・コンテナの作成が行われるため、しばらく時間かかる
-    
-2. MateriApps LIVE!へのログインが自動的に行われ、プロンプト(`user@malive:~$ `)が表示される
 
-3. MateriApps LIVE!上でシミュレーション等を実行
+3. MateriApps LIVE!へのログインが自動的に行われ、プロンプト(`user@malive:~$ `)が表示される
 
-4. `exit`でMateriApps LIVE!からログアウトする。MateriApps LIVE!上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
+4. MateriApps LIVE!上でシミュレーション等を実行
 
-## MateriApps LIVE!とのファイルのやりとり
-
-1. `malive`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、MateriApps LIVE!と共有される
+5. `exit`でMateriApps LIVE!からログアウトする。MateriApps LIVE!上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
 
 ## MateriApps LIVE!のバージョンアップ
 
@@ -76,7 +97,13 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 2. 最新版へのアップデート(と起動)
 
     ```
-    ./malive update
+    sh malive.s update
+    ```
+
+3. バージョンを指定した更新(と起動)
+
+    ```
+    sh malive.sh version [バージョン番号]
     ```
 
 ## MateriApps LIVE!のアンインストール
@@ -86,7 +113,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 1. 現在インストールされているバージョンの確認
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
     以下では、削除するバージョン番号を 4.0 と仮定する
@@ -94,7 +121,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 2. MateriApps LIVE!のアンインストール
 
     ```
-    ./malive remove 4.0
+    sh malive.sh remove 4.0
     ```
     
 上記の操作を行っても、`/home/user` 以下は消えない。新しいバージョンのMateriApps LIVE!をインストールすると、以前の`/home/user`の内容が保存されている。`/home/user`の内容も完全に削除するには以下を実行する
@@ -106,4 +133,3 @@ docker volume rm malive-vol
 ## 参考資料
 
 * MateriApps LIVE!: FAQ よくある質問 https://github.com/cmsi/MateriAppsLive/wiki/FAQ
-* MateriApps LIVE!: はじめの一歩 https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted
