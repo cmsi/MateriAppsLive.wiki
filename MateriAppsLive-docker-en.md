@@ -34,6 +34,14 @@ MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. It al
 
     4. Exit XQuartz
 
+    5. Open the Terminal application and run `defaults write org.xquartz.X11 enable_iglx -bool true`.
+
+3. Check of XQuartz installation
+
+    1. Open the Terminal application, run `xeyes`, and confirm that the eyes are displayed.
+
+        Tip: If it does not show up, reboot your PC to make sure.
+
 ## Preparation (Windows 11)
 
 1. Install WSL2
