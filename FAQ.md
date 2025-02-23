@@ -24,12 +24,6 @@
     * Lenovo ThinkPadでのBIOSの設定変更
 の例: https://support.lenovo.com/se/ja/solutions/ht500006
 
-  * <a name="virtualbox-3"></a>VirtualBox Guest Additionsをアップデートしたら、MateriApps LIVE!とホストOSとの間で、クリップボード共有や共有フォルダの機能が使えなくなった
-
-    VirtualBox 6.1.4/6.1.6に付属のVirtualBox Guest Additionsにはバグがあり、ホストとゲストの間で「クリップボードの共有」や「共有フォルダ」がうまく働かない
-
-    [2020/08/01 更新] VirtualBox 6.1.12 付属のVirtualBox Guest Additionsではクリップボード共有、共有フォルダともに正常動作することを確認
-
 ***
 
 * <a name="docker"></a>Docker関連
@@ -84,12 +78,12 @@
     * The reason is that the certificate in the MateriApps LIVE! repository has expired. Renew the certificate by doing the following. / MateriApps LIVE!リポジトリの証明書の期限が切れているのが原因。以下を実行して証明書を更新する (See https://github.com/cmsi/MateriAppsLive/issues/327)
 
       ```
-      curl -fksSL https://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/setup.sh | sudo sh
+      curl -fksSL https://malive.s3.amazonaws.com/repos/setup.sh | sudo sh
       ```
       
       If you get an SSL certificate-related error with `curl`, try the following instead. / `curl`でSSL証明書関係のエラーが出る場合には、代わりに以下を試してみる
 
       ```
-      wget -q --no-check-certificate -O - curl -fksSL https://exa.phys.s.u-tokyo.ac.jp/archive/MateriApps/apt/setup.sh | sudo sh
+      wget -q --no-check-certificate -O - https://malive.s3.amazonaws.com/repos/setup.sh | sudo sh
       ```
       
