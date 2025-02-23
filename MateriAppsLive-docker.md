@@ -91,13 +91,13 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 1. 公開されているバージョンと現在インストールされているバージョンの確認
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
 2. 最新版へのアップデート(と起動)
 
     ```
-    sh malive.s update
+    sh malive.sh update
     ```
 
 3. バージョンを指定した更新(と起動)
