@@ -6,7 +6,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 [MateriApps LIVE! (Docker edition)](http://cmsi.github.io/MateriAppsLive/) is a Docker image of MateriApps LIVE!. It is being developed and distributed as a hands-on environment of materials science application programs and also as a training environment of UNIX (UNIX commands, network, Emacs, Gnuplot), programming language (C, C++, Fortran), etc.
 
-The VirtualBox edition only works on Intel Mac/Windows, but the Docker edition works on both of Intel/Apple M1 Macs. (It should also work on Windows, but the script is not yet ready.)
+MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. It also works in WSL2 (Windows Subsystem for Linux 2) on Windows 11.
 
  * What's [MateriApps](https://ma.issp.u-tokyo.ac.jp)?
 
@@ -16,7 +16,7 @@ The VirtualBox edition only works on Intel Mac/Windows, but the Docker edition w
 
     In the meantime, when trying to try out open-source software, installation of software itself often becomes a serious obstacle.  MateriApps LIVE! offers an environment where one can try out computational materials science simulation freely, using a notebook PC, etc. All environment required to begin tutorials, such as MateriApps applications, OS (Debian GNU/Linux), editors, and visualization tools, is provided in a signgle image.
 
-## How to setup MateriApps LIVE! (macOS)
+## Preparation (macOS)
 
 1. Docker Desktop for Mac
     1. Download the Doker Desktop for Mac installer from https://www.docker.com/products/docker-desktop/ and install Doker Desktop for Mac
@@ -34,33 +34,52 @@ The VirtualBox edition only works on Intel Mac/Windows, but the Docker edition w
 
     4. Exit XQuartz
 
-3. MateriApps LIVE! script
-    1. Open the Terminal application and execute the following lines
+## Preparation (Windows 11)
 
+1. Install WSL2
+    1. Open the command prompt with administrator privileges and execute `wsl --install`
+    2. Open Ubuntu and set your username and password
+
+2. Install Docker
+    1. Open Ubuntu and execute the following lines
+    
         ```
-        curl -L -O https://sf.net/projects/materiappslive/files/docker/malive
-        chmod +x malive
+        sudo apt-get install ca-certificates curl
+        sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(lsb_release -sc) stable" | sudo tee /etc/apt/sources.list.d/docker.list
+        sudo apt-get update
+        sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+        sudo usermod -aG docker $USER
         ```
 
-## How to start MateriApps LIVE!
+    2. Close Ubuntu and restart
 
-1. Open the Terminal application and execute the following line
+## How to transfer files from/to MateriApps LIVE!
+
+1. Create `$HOME/share` directory on the host OS before executing `sh malive.sh`. It will be shared with MateriApps LIVE!
+
+ start MateriApps LIVE!
+
+1. Open the Terminal application and execute the following lines
+
+      ```
+      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
+      ```
+
+2. Open the Terminal application and execute the following line
 
     ```
-    ./malive
+    sh malive.sh
     ```
     
     N.B.: The first time will take a while as the Docker image is downloaded and the container is created.
     
-2. Login to MateriApps LIVE! is automatically performed and the prompt (`user@malive:~$ `) will be displayed.
+3. Log in to MateriApps LIVE! is automatically performed and the prompt (`user@malive:~$ `) will be displayed.
 
-3. Run simulations, etc. on MateriApps LIVE!
+4. Run simulations, etc. on MateriApps LIVE!
 
-4. Log out of MateriApps LIVE! with `exit`. All the files created on MateriApps LIVE! will be kept at the next login unless the container is removed
-
-## How to transfer files files from/to MateriApps LIVE!
-
-1. Create `$HOME/share` directory on the host OS before executing `malive`. It will be shared with MateriApps LIVE!
+5. Log out of MateriApps LIVE! with `exit`. All the files created on MateriApps LIVE! will be kept at the next login unless the container is removed
 
 ## How to upgrade MateriApps LIVE!
 
@@ -69,13 +88,19 @@ Warning: Upgrading will erase all files except `/home/user`, including additiona
 1. Check the published version and the currently installed version
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
 2. Upgrade to the latest version (and launch it)
 
     ```
-    ./malive update
+    sh malive.sh update
+    ```
+
+3. Upgrade to the specified version (and launch it)
+
+    ```
+    sh malive.sh version [version]
     ```
 
 ## How to uninstall MateriApps LIVE!
@@ -85,7 +110,7 @@ Warning: Uninstallation process will erase all files except for `/home/user
 1. Check the currently installed version
 
     ```
-    ./malive list
+    sh malive.sh list
     ```
 
     In the following, we assume the version number to be deleted is 4.0
@@ -93,7 +118,7 @@ Warning: Uninstallation process will erase all files except for `/home/user
 2. Uninstall MateriApps LIVE!
 
     ```
-    ./malive remove 4.0
+    sh malive.sh remove 4.0
     ```
     
 The above operation does not erase the contents under `/home/user`. When a new version of MateriApps LIVE! is installed, the previous contents of `/home/user` are preserved. To completely delete the contents of `/home/user`, execute the following
@@ -105,4 +130,3 @@ docker volume rm malive-vol
 ## References
 
 * MateriApps LIVE!: FAQ Frequently Asked Questions https://github.com/cmsi/MateriAppsLive/wiki/FAQ
-* MateriApps LIVE!: Getting Started https://github.com/cmsi/MateriAppsLive/wiki/GettingStarted-en
