@@ -9,7 +9,7 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 1. Docker Desktop for Macのインストール
     1. https://www.docker.com/products/docker-desktop/ から、Docker Desktop for Macインストーラをダウンロード・インストール
 
-          注: インストーラには、Intel Chip用、Apple Chip用の二種類あるが、使用しているMacに対応したものをダウンロードすること
+          注: インストーラには、Intel Chip用、Apple Silicon用の二種類あるが、使用しているMacに対応したものをダウンロードすること
 
     2. Docker Desktopを起動する
 
