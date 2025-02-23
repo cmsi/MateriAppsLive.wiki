@@ -1,4 +1,4 @@
-How to Install MateriApps Applications on Debian Bullseye/Buster/Stretch, Ubuntu Jammy/Focal/Bionic
+How to Install MateriApps Applications on Debian Trixie/Bookworm/Bullseye, Ubuntu Noble/Jammy/Focal
 ===================================================================================================
 
 \[English/[日本語(https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
@@ -6,9 +6,7 @@ How to Install MateriApps Applications on Debian Bullseye/Buster/Stretch, Ubuntu
 1. Download the setup script ([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh)) and run it as a superuser.
 
    ```
-   sudo apt -y install wget
-   wget https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh
-   sudo sh setup.sh
+   curl -L https://malive.s3.amazonaws.com/repos/setup.sh | /bin/sh
    ```
 
 1. Installation of MateriApps applications/tools
@@ -44,58 +42,3 @@ How to Install MateriApps Applications on Debian Bullseye/Buster/Stretch, Ubuntu
     * VMD (setup tool): `sudo apt -y install vmd-setup`
     * Xcrysden: `sudo apt -y install xcrysden`
     * XTAPP: `sudo apt -y install xtapp xtapp-ps xtapp-util`
-
-### FYI: What ```setup.sh``` does?
-
-1. Put one of the following files in /etc/apt/sources.list.d/
-
-   * [materiapps-bullseye.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-bullseye.list): MateriApps LIVE! repository for Debian 11 (bullseye)
-   * [materiapps-buster.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list): MateriApps LIVE! repository for Debian 10 (buster)
-   * [materiapps-stretch.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-stretch.list): MateriApps LIVE! repository for Debian 9 (stretch)
-   * [materiapps-jammy.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-jammy.list): MateriApps LIVE! repository for Ubuntu 22 (jammy)
-   * [materiapps-focal.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-focal.list): MateriApps LIVE! repository for Ubuntu 20 (focal)
-   * [materiapps-bionic.list](https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-bionic.list): MateriApps LIVE! repository for Ubuntu 18 (bionic)
-
-   e.g.) for Debian 10 (buster)
-   ```sh
-   wget https://sourceforge.net/projects/materiappslive/files/Debian/sources/materiapps-buster.list
-   sudo cp materiapps-buster.list /etc/apt/sources.list.d
-   ```
-
-1. Update Debian package list
-
-   * Debian 9 (stretch), Ubuntu 16 (Xenial) or later
-
-      ```sh
-      sudo apt-get -o Acquire::AllowInsecureRepositories=true update
-      ```
-
-   * Debian 8 (jessie)
-
-      ```sh
-      sudo apt-get update
-      ```
-
-   For the moment you can safely ignore warning "No GPG Public Key".
-
-1. Install MateriApps LIVE! GPG public key package
-
-   * Debian 9 (stretch), Ubuntu 16 (Xenial) or later
-
-      ```sh
-      sudo apt-get -y --allow-unauthenticated install materiapps-keyring
-      ```
-
-   * Debian 8 (jessie)
-
-      ```sh
-      apt-get -y --force-yes install materiapps-keyring
-      ```
-
-1. Update Debian package list again
-
-   ```sh
-   sudo apt-get update
-   ```
-
-   There should appear no warning message this time.
