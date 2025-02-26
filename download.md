@@ -8,8 +8,7 @@
 
 * Version 5.0 [[Windows / macOS Intel](https://malive.s3.amazonaws.com/vb/MateriAppsLive-5.0-amd64.ova)] [[macOS Apple Silicon](https://malive.s3.amazonaws.com/vb/MateriAppsLive-5.0-arm64.ova)]
 * Version 4.2 [[Windows / macOS Intel](https://malive.s3.amazonaws.com/vb/MateriAppsLive-4.2-amd64.ova)] [[macOS Apple Silicon](https://malive.s3.amazonaws.com/vb/MateriAppsLive-4.2-arm64.ova)]
-* Version 4.1 [[Windows / macOS Intel](https://malive.s3.amazonaws.com/vb/MateriAppsLive-4.1-amd64.ova)]
-* Version 4.0 [[Windows / macOS Intel](https://malive.s3.amazonaws.com/vb/MateriAppsLive-4.0-amd64.ova)]
+* [Previous versions](https://app.box.com/s/55pwcomhkgm0jlht5cx3886d14wh9n9r)
 
 ## Docker Edition
 
