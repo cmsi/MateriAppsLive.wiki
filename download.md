@@ -1,4 +1,4 @@
-# MateriApps LIVE! Download
+# MateriApps LIVE! Downloads
 
 * How to setup MateriApps LIVE! [[English](https://speakerdeck.com/wistaria/how-to-setup-materiapps-live)] [[Japanese](https://speakerdeck.com/wistaria/materiapps-live-noshe-ding)]
 
