@@ -6,7 +6,7 @@ MateriAppsアプリケーションをDebian (Trixie/Bookworm/Bullseye), Ubuntu (
 1. セットアップ用スクリプト([setup.sh](https://malive.s3.amazonaws.com/repos/setup.sh))をダウンロードして管理者権限で実行する
 
    ```
-   curl -L https://malive.s3.amazonaws.com/repos/setup.sh | /bin/sh
+   curl -L https://malive.s3.amazonaws.com/repos/setup.sh | sudo /bin/sh
    ```
 
    基本となる重要なインストールが上記のコマンドで完了する。下記の2.は導入したいアプリをインストールするためのコマンド
