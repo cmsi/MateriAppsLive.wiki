@@ -78,12 +78,12 @@
     * The reason is that the certificate in the MateriApps LIVE! repository has expired. Renew the certificate by doing the following. / MateriApps LIVE!リポジトリの証明書の期限が切れているのが原因。以下を実行して証明書を更新する (See https://github.com/cmsi/MateriAppsLive/issues/327)
 
       ```
-      curl -fksSL https://malive.s3.amazonaws.com/repos/setup.sh | sudo sh
+      curl -L https://malive.s3.amazonaws.com/repos/setup.sh | sudo /bin/sh
       ```
       
       If you get an SSL certificate-related error with `curl`, try the following instead. / `curl`でSSL証明書関係のエラーが出る場合には、代わりに以下を試してみる
 
       ```
-      wget -q --no-check-certificate -O - https://malive.s3.amazonaws.com/repos/setup.sh | sudo sh
+      wget -q --no-check-certificate -O - https://malive.s3.amazonaws.com/repos/setup.sh | sudo /bin/sh
       ```
       
