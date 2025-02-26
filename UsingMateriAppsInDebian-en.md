@@ -6,7 +6,7 @@ How to Install MateriApps Applications on Debian Trixie/Bookworm/Bullseye, Ubunt
 1. Download the setup script ([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh)) and run it as a superuser.
 
    ```
-   curl -L https://malive.s3.amazonaws.com/repos/setup.sh | /bin/sh
+   curl -L https://malive.s3.amazonaws.com/repos/setup.sh | sudo /bin/sh
    ```
 
 1. Installation of MateriApps applications/tools
