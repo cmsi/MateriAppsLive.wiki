@@ -1,7 +1,7 @@
 How to Install MateriApps Applications on Debian Trixie/Bookworm/Bullseye, Ubuntu Noble/Jammy/Focal
 ===================================================================================================
 
-\[English/[日本語(https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
+\[English/[[日本語](https://github.com/cmsi/MateriAppsLive/wiki/UsingMateriAppsInDebian)\]
 
 1. Download the setup script ([setup.sh](https://sf.net/projects/materiappslive/files/Debian/sources/setup.sh)) and run it as a superuser.
 
