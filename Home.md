@@ -5,10 +5,9 @@ Welcome to the MateriApps LIVE! wiki!
     * [Getting Started](wiki/GettingStarted-en) / [はじめの一歩](wiki/GettingStarted)
     * [How to start MateriApps LIVE! VirtualBox Edition](wiki/GettingStartedOVA-en) / [MateriApps LIVE! VirtualBox版の起動方法](wiki/GettingStartedOVA)
     * [How to start MateriApps LIVE! Docker Edition](wiki/GettingStartedDocker-en) / [MateriApps LIVE! Docker版の起動方法](wiki/GettingStartedDocker)
-
+    * [Downloads / ダウンロード](wiki/download)
     * [Applications and Tools in MateriApps LIVE!](ApplicationsAndTools-en) / [MateriApps LIVE! に含まれるアプリケーションとツール](ApplicationsAndTools)
     * [MateriApps LIVE! による物質科学シミュレーション --- チュートリアル資料](MaLiveTutorial)
-    * [バージョンアップ](wiki/versionup)
     * [FAQ Frequently Asked Questions / よくある質問](wiki/FAQ)
     * Information of each application / アプリケーション毎の情報
       * [AkaiKKR](wiki/AkaiKKR) (Machikaneyama2002)
