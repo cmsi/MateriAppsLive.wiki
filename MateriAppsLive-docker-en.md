@@ -72,7 +72,7 @@ MateriApps LIVE! Docker edition works on Apple Silicon (M1/M2)/Intel Macs. It al
 1. Open the Terminal application and execute the following lines
 
       ```
-      curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
+      curl -L -O https://malive.s3.amazonaws.com/malive.sh
       ```
 
 2. Open the Terminal application and execute the following line
