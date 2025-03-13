@@ -60,7 +60,7 @@ MateriApps LIVE! Docker版はApple Silicon (M1/M2)/IntelのいずれのMacでも
 1. ターミナルを開き、以下を実行する
 
     ```
-    curl -L -O https://sf.net/projects/materiappslive/files/docker/malive.sh
+    curl -L -O https://malive.s3.amazonaws.com/malive.sh
     ```
 
 2. MateriApps LIVE!を起動
