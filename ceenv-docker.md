@@ -6,7 +6,7 @@
 
 [ceenv (Computer Experiment Environment) (Docker版)](https://github.com/cmsi/MateriAppsLive/wiki/ceenv-docker)は、Docker上で動作するceenvイメージです。UNIX全般(UNIXコマンド, ネットワーク, Emacs, Gnuplot)やプログラミング(C, C++, Fortran, Python2/3, MPI, OpenMP, BLAS/LAPACKなど)の実習環境として使うことを想定して製作・配布しています。
 
-VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIntel/Apple SiliconのいずれのMacでも動作します。(Windowsでも動作するはずですが、スクリプト未整備です)
+ceenv Docker版はApple Silicon/IntelのいずれのMacでも動作します。Windows 11上のWSL2 (Windows Subsystem for Linux 2)でも動作します。
 
 * ceenvと[MateriApps LIVE!](https://cmsi.github.io/MateriAppsLive/)との関係
 
@@ -17,7 +17,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 1. Docker Desktop for Macのインストール
     1. https://www.docker.com/products/docker-desktop/ から、Doker Desktop for Macインストーラをダウンロード・インストール
 
-          注: インストーラには、Intel Chip用、Apple Chip用の二種類あるが、使用しているMacに対応したものをダウンロードすること
+          注: インストーラには、Intel Chip用、Apple Silicon用の二種類あるが、使用しているMacに対応したものをダウンロードすること
 
     2. Docker Desktopを起動する
 
@@ -30,32 +30,58 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 
     4. いったん、XQuartzを終了する
 
-3. 起動スクリプトのダウンロード
+    5. ターミナルを開き、`defaults write org.xquartz.X11 enable_iglx -bool true` を実行する
 
-    1. ターミナルを開き、以下を実行する
+3. XQuartzの動作確認
+    1. ターミナルを開き、`xeyes` を実行し、眼が表示されることを確認する
 
+        ヒント: 表示されない場合は、一度PCを再起動して確かめてみる
+
+## セットアップ (Windows 11)
+
+1. WSL2 のインストール
+    1. コマンドプロンプトを管理者権限で開き、`wsl --install`を実行
+    2. Ubuntuを開き、ユーザ名とパスワードを設定
+
+2. Dockerのインストール
+    1. Ubuntuを開き、以下を実行する
+    
         ```
-        curl -L -O https://sf.net/projects/ceenv/files/docker/ceenv
-        chmod +x ceenv
+        sudo apt-get install ca-certificates curl
+        sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(lsb_release -sc) stable" | sudo tee /etc/apt/sources.list.d/docker.list
+        sudo apt-get update
+        sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+        sudo usermod -aG docker $USER
         ```
+
+    2. Ubuntu閉じて再起動する
+
+## ceenvとのファイルのやりとり
+
+- `ceenv.sh`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、ceenvと共有される
+  - すでに `ceenv.sh` を実行していた場合は、 後述するアンインストール方法 (`sh ceenv.sh remove`) で一度アンインストールしてやりなおす
 
 ## ceenvの実行
 
 1. ターミナルを開き、以下を実行する
 
     ```
-    ./ceenv
+    curl -L -O https://malive.s3.amazonaws.com/ceenv.sh
+    ```
+
+2. ceenvを起動
+
+    ```
+    sh ceenv.sh
     ```
     
     注: 初回はDockerイメージのダウンロード・コンテナの作成が行われるため、しばらく時間かかる
     
-2. ceenvへのログインが自動的に行われ、プロンプト(`user@ceenv:~$ `)が表示される
+3. ceenvへのログインが自動的に行われ、プロンプト(`user@ceenv:~$ `)が表示される
 
-3. `exit`でceenvからログアウトする。ceenv上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
-
-## ceenvとのファイルのやりとり
-
-1. `ceenv`の実行前に、ホストOSで `$HOME/share` ディレクトリを作成しておくと、ceenvと共有される
+4. `exit`でceenvからログアウトする。ceenv上で作成したファイル等は、コンテナを削除しない限り、次回ログイン時にも保持されている
 
 ## ceenvのバージョンアップ
 
@@ -64,13 +90,19 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 1. 公開されているバージョンと現在インストールされているバージョンの確認
 
     ```
-    ./ceenv list
+    sh ceenv.sh list
     ```
 
 2. 最新版へのアップデート(と起動)
 
     ```
-    ./ceenv update
+    sh ceenv.sh update
+    ```
+
+3. バージョンを指定した更新(と起動)
+
+    ```
+    sh ceenv.sh version [バージョン番号]
     ```
 
 ## ceenvのアンインストール
@@ -80,7 +112,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 1. 現在インストールされているバージョンの確認
 
     ```
-    ./ceenv list
+    sh ceenv.sh list
     ```
 
     以下では、削除するバージョン番号を 4.0 と仮定する
@@ -88,7 +120,7 @@ VirtualBox版はIntel Mac/Windowsでしか動作しませんが、Docker版はIn
 2. ceenvのアンインストール
 
     ```
-    ./ceenv remove 4.0
+    sh ceenv.sh remove 4.0
     ```
     
 上記の操作を行っても、`/home/user` 以下は消えない。新しいバージョンのceenvをインストールすると、以前の`/home/user`の内容が保存されている。`/home/user`の内容も完全に削除するには以下を実行する

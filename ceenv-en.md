@@ -18,14 +18,14 @@ The latest version of this document is available at https://github.com/cmsi/Mate
 
 ## Files to be downloaded
 
-* [VirtualBox-*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows) or [VirtualBox-*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS): VirtualBox installer
-* [ceenv-*-amd64.ova](https://sourceforge.net/projects/ceenv/files): ceenv virtual disk image
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (for Windows), [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS / Intel), [VirtualBox-\*-OSXArm64.dmg](https://www.virtualbox.org/wiki/Downloads) (for macOS / Apple Silicon): VirtualBox installer
+* [ceenv-\*-amd64.ova](https://github.com/cmsi/MateriAppsLive/wiki/download#ceenv-downloads) (for Windows, macOS / Intel), [ceenv-\*-arm64.ova](https://github.com/cmsi/MateriAppsLive/wiki/download#ceenv-downloads) (for macOS / Apple Silicon): ceenv virtual disk image
 
 ## How to setup ceenv
 
 1. Download filed listed above.
 1. Start VirtualBox Installer and install VirtualBox software.
-1. Start VirtualBox by double clicking ceenv-*-amd64.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
+1. Start VirtualBox by double clicking ceenv-\*-.ova Virtual Disk Image. Click "Import" button in VirtualBox import window.
 
 ## How to start ceenv
 
@@ -43,7 +43,7 @@ The latest version of this document is available at https://github.com/cmsi/Mate
     * right click on terminal window ⇒ “Paste” (or press “V” with “shift” and “control” keys)
     * right click ⇒ “Copy”, or “shift + control + C” to copy a string
 * Using Japanese keyboard
-    * start menu ⇒ “System Tools” ⇒ “Switch to Japanese Keyboard Layout”  (or execute “setxkbmap -layout jp” in terminal window)
+    * start menu ⇒ “System Tools” ⇒ “Switch to Japanese Keyboard Layout” (or execute “setxkbmap -layout jp” in terminal window)
     * check if “＠” key works correctly
 * Making characters in the window larger (smaller)
     * “View” menu on the host OS, then choose a scale in “Virtual Screen 1”

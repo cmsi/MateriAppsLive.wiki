@@ -18,14 +18,14 @@
 
 ## 必要なファイル
 
-* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用) あるいは [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS用): VirtualBoxインストーラ
-* [ceenv-\*-amd64.ova](https://sourceforge.net/projects/ceenv/files) : ceenv仮想ディスクイメージ
+* [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) (Windows用), [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS / Intel用), [VirtualBox-\*-OSXArm64.dmg](https://www.virtualbox.org/wiki/Downloads) (macOS / Apple Silicon用): VirtualBoxインストーラ
+* [ceenv-\*-amd64.ova](https://github.com/cmsi/MateriAppsLive/wiki/download#ceenv-downloads) (Windows, macOS / Intel用), [ceenv-\*-arm64.ova](https://github.com/cmsi/MateriAppsLive/wiki/download#ceenv-downloads) (macOS / Apple Silicon用): ceenv仮想ディスクイメージ
 
 ## セットアップ
 
 1. 上記のファイルをダウンロード
 1. VirtualBoxインストーラを起動し、VirtualBoxをインストール
-1. ceenv-\*-amd64.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
+1. ceenv-\*.ova をダブルクリックして仮想ディスクイメージを開くと、VirtualBoxが立ち上がる。「インポート」をクリック
 
 ## スタート
 
