@@ -1,5 +1,7 @@
 # MateriApps LIVE! における Python 環境設定
 
+\[[English](pythonenv-en)/日本語\]
+
 ## 概要
 
 MateriApps LIVE! の標準環境では、ユーザが `pip3 install` により追加パッケージをインストールすることはできない。追加のパッケージをインストールするためには **仮想環境** を構築する必要がある。  
