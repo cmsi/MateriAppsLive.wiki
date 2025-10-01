@@ -8,16 +8,17 @@ In the default environment of MateriApps LIVE!, users cannot install additional 
 
 By using a virtual environment, one can safely prepare a personal Python setup without affecting the entire system. Below, we introduce two methods for creating a virtual environment:
 
-- venv virtual environment  
-- Miniforge virtual environment  
+- [venv virtual environment]()
+    - Uses the Python version that is pre-installed in MateriApps LIVE!
+    - Recommended if you do not need to switch Python versions
 
+- [Miniforge virtual environment]()
+    - Useful when you need to work with multiple different versions of Python
+    - Provides flexible environment management using the `conda` command
+    
 ---
 
 ## 1. venv Virtual Environment
-
-### Features
-- Uses the Python version that is pre-installed in MateriApps LIVE!.  
-- Recommended if you do not need to switch Python versions.  
 
 ### Steps
 
@@ -61,10 +62,6 @@ By using a virtual environment, one can safely prepare a personal Python setup w
 ---
 
 ## 2. Miniforge Virtual Environment
-
-### Features
-- Useful when you need to work with multiple different versions of Python.  
-- Provides flexible environment management using the `conda` command.  
 
 ### Steps
 
