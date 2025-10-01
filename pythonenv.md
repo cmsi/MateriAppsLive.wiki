@@ -24,13 +24,13 @@ MateriApps LIVE! (最近のDebianやUbuntu)の標準環境では、ユーザが 
 
 1. 仮想環境の作成
    ```bash
-   python3 -m venv $HOME/venv-example
+   python3 -m venv $HOME/venv/myenv
    ```
-   * `venv-example` は任意の名前に置き換えてよい。  
+   * `venv/myenv` は任意の名前に置き換えてよい。  
 
 2. 仮想環境の有効化
    ```bash
-   source $HOME/venv-example/bin/activate
+   source $HOME/venv/myenv/bin/activate
    ```
 
 3. パッケージのインストール
@@ -56,7 +56,7 @@ MateriApps LIVE! (最近のDebianやUbuntu)の標準環境では、ユーザが 
 
 6. 仮想環境の削除
    ```bash
-   rm -rf $HOME/venv-example
+   rm -rf $HOME/venv/myenv
    ```
 
 ---
