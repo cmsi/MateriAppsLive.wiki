@@ -12,7 +12,7 @@ MateriApps LIVE! の標準環境では、ユーザが `pip3 install` により�
     - MateriApps LIVE! に標準でインストールされている Python を利用する
     - Pythonのバージョンを特に切り替える必要がない場合に推奨する
 
-- [Miniforge仮想環境]()
+- [Miniforge仮想環境](#2-miniforge-%E4%BB%AE%E6%83%B3%E7%92%B0%E5%A2%83)
     - 複数の異なる Python バージョンを使い分けたい場合に有効である
     - conda コマンドにより柔軟に環境を管理できる
 
