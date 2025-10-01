@@ -4,7 +4,7 @@
 
 ## Overview
 
-In the default environment of MateriApps LIVE!, users cannot install additional packages using `pip3 install`. To install extra packages, it is necessary to build a virtual environment.
+In the default environment of MateriApps LIVE! (recent Debian and Ubuntu), users cannot install additional packages using `pip3 install`. To install extra packages, it is necessary to build a virtual environment.
 
 By using a virtual environment, one can safely prepare a personal Python setup without affecting the entire system. Below, we introduce two methods for creating a virtual environment:
 
