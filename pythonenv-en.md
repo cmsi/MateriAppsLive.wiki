@@ -12,7 +12,7 @@ By using a virtual environment, one can safely prepare a personal Python setup w
     - Uses the Python version that is pre-installed in MateriApps LIVE!
     - Recommended if you do not need to switch Python versions
 
-- [Miniforge virtual environment]()
+- [Miniforge virtual environment](#2-miniforge-virtual-environment)
     - Useful when you need to work with multiple different versions of Python
     - Provides flexible environment management using the `conda` command
     
