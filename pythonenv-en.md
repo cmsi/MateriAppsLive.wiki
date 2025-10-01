@@ -1,5 +1,7 @@
 # Python Environment Setup in MateriApps LIVE!
 
+\[English/[日本語](pythonenv)\]
+
 ## Overview
 
 In the default environment of MateriApps LIVE!, users cannot install additional packages using `pip3 install`. To install extra packages, it is necessary to build a virtual environment.
