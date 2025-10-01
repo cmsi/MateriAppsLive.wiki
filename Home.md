@@ -24,7 +24,7 @@ Welcome to the MateriApps LIVE! wiki!
     * [About MateriApps LIVE! Docker Edition](wiki/MateriAppsLive-docker-en) / [MateriApps LIVE! Docker版について](wiki/MateriAppsLive-docker)
     * [About ceenv for MateriApps LIVE!](wiki/ceenv-en) / [ceenv for MateriApps LIVE!について](wiki/ceenv)
     * [About ceenv Docker Edition](wiki/ceenv-docker-en) / [ceenv Docker版について](wiki/ceenv-docker)
-
+    * [Python environment settings](wiki/pythonenv-en) / [Pythonの環境設定](wiki/pythonenv)
 * For Developers / 開発者向け情報
     * [Debian Live開発環境の整備](wiki/DebianLiveSetup)
     * [Debian Liveのカスタマイズ内容](wiki/DebianLiveCustomization)
