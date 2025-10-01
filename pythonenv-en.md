@@ -24,13 +24,13 @@ By using a virtual environment, one can safely prepare a personal Python setup w
 
 1. Create a virtual environment
    ```bash
-   python3 -m venv $HOME/venv-example
+   python3 -m venv $HOME/venv/myenv
    ```
-   * `venv-example` can be replaced with any name of your choice.  
+   * `venv/myenv` can be replaced with any name of your choice.  
 
 2. Activate the virtual environment
    ```bash
-   source $HOME/venv-example/bin/activate
+   source $HOME/venv/myenv/bin/activate
    ```
 
 3. Install packages
@@ -56,7 +56,7 @@ By using a virtual environment, one can safely prepare a personal Python setup w
 
 6. Delete the virtual environment
    ```bash
-   rm -rf $HOME/venv-example
+   rm -rf $HOME/venv/myenv
    ```
 
 ---
