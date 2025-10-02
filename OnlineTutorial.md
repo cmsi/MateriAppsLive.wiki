@@ -5,20 +5,17 @@
 ## 講習会前日までの準備
 
 * PCの確認
-  * Windows, Intel Mac, Linuxなど, VirtualBoxが動作するx86 PC
-     * MateriApps LIVE! VirtualBox版 (最新の[Windows/macOS Intel]版)を利用
-     * Windowsの場合、あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
+  * 講習会で利用するPCのOSを確認 (Windows, Intel Mac, Linux, Apple Silicon Macなど)
+  * Windowsの場合
+     * あらかじめCPUの仮想化機能(VT-x)がオンになっているかどうかを確認する
         * Ctrl + Shift + ESCで「タスクマネージャ」を起動
         * 「パフォーマンス」タブを選択 →「CPU」をクリック
         * 「仮想化：有効」となっていればOK
         * 仮想化機能がOFFになっている場合、https://github.com/cmsi/MateriAppsLive/wiki/FAQ#virtualbox-2 を参考にBIOSの設定を変更する(注: 32bit版のMateriApps LIVE!の配布はバージョン3.1で終了)
 
-  * Apple Silicon (M1/M2)搭載のMac
-     * MateriApps LIVE! VirtualBox版 (最新の[macOS Apple Silicon]版)を利用
-
 * MateriApps LIVE! VirtualBox版の準備 (Windows, Intel Mac, x86 Linux)
   * 必要なファイルのダウンロード
-    * 下記のページから MateriApps LIVE! 一式(VirtualBox, MateriApps LVIE! 4.1) をダウンロードする
+    * 下記のページから、利用するPCのOSに合った MateriApps LIVE! 一式(VirtualBox, MateriApps LVIE!の最新版) をダウンロードする
        * MateriApps LIVE!: https://github.com/cmsi/MateriAppsLive/wiki/download
        * VirtualBox Platform Packages: https://www.virtualbox.org/wiki/Downloads
 
