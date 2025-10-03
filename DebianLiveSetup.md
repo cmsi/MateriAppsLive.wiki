@@ -2,8 +2,8 @@
 
 ## Versions of Software/ソフトウェアのバージョン
 
-- VirtualBox 7.1.8
-- Packer 1.12.0
+- VirtualBox 7.2.2
+- Packer 1.14.2
 - Check versions/バージョン確認
   ```sh
   VBoxManage -v; packer --version
@@ -21,7 +21,7 @@
 1. VirtualBox のインストール https://www.virtualbox.org/wiki/Downloads
 1. Packer のインストール https://www.packer.io/downloads.html
    ```sh
-   VERSION=1.12.0
+   VERSION=1.14.2
    ARCH=$(arch | sed 's/i386/amd64/')
    curl -L -o $HOME/Downloads/packer_${VERSION}_darwin_${ARCH}.zip https://releases.hashicorp.com/packer/${VERSION}/packer_${VERSION}_darwin_${ARCH}.zip
    open $HOME/Downloads/packer_${VERSION}_darwin_${ARCH}.zip
@@ -44,12 +44,12 @@
    sudo cp oracle_vbox_2016.asc /etc/apt/keyrings/
    rm -f virtualbox.list oracle_vbox_2016.asc
    sudo apt update
-   sudo apt -y install virtualbox-7.1
+   sudo apt -y install virtualbox-7.2
    ```
 
 1. Packer のインストール
    ```sh
-   VERSION=1.12.0
+   VERSION=1.14.2
    sudo apt install unzip
    sudo mkdir -p /opt/packer-${VERSION}
    cd /opt/packer-${VERSION}
