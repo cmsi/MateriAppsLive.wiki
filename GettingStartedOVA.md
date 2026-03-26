@@ -6,7 +6,7 @@
 
 * [VirtualBox-\*-OSX.dmg](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for macOS
 * [VirtualBox-\*-Win.exe](https://www.virtualbox.org/wiki/Downloads) : VirtualBoxインストーラ for Windows
-* [MateriAppsLive-\*-amd64.ova](https://sourceforge.net/projects/materiappslive/files) : MateriApps LIVE!仮想ディスクイメージ
+* [MateriAppsLive-\*-amd64.ova](https://github.com/cmsi/MateriAppsLive/wiki/download#virtualbox-edition) : MateriApps LIVE!仮想ディスクイメージ
 * [README.html](https://github.com/cmsi/MateriAppsLive/wiki/MateriAppsLive-ova) : MateriApps LIVE! VirtualBox版について
 * [setup.pdf](https://github.com/cmsi/malive-tutorial/raw/master/setup/setup.pdf) : MateriApps LIVE!の設定
 * SHA256SUM : チェックサム
